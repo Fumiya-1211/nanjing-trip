@@ -1,0 +1,2003 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>html{color-scheme:light}:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}.lang-switch{margin:0;text-align:right;font-size:.875rem;padding-top:16px}.lang-switch a{font-weight:700;text-decoration:none}</style>
+<title>南京発 冬の旅</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=IBM+Plex+Mono:wght@500;600&family=Noto+Sans+SC:wght@400;500&display=swap">
+<style>
+/* Hallmark · macrostructure: Map / Diagram · tone: utilitarian · anchor hue: 245 (rail-ticket blue) + seal red
+ * nav: sticky section index · footer: sources + confidence · enrichment: none (typography + to-scale bars)
+ * pre-emit critique: P4 H4 E4 S5 R4 V4
+ * Layout: 「時刻表と切符」— 所要時間と予算を同じ物差しのバーで並べ、行き先ごとに 切符→できること→1日の流れ→内訳 の同じ型で積む
+ */
+:root{
+  --paper: oklch(98.4% 0.005 240);
+  --surface: oklch(100% 0 0);
+  --ink: oklch(24% 0.03 255);
+  --muted: oklch(50% 0.02 255);
+  --line: oklch(90.5% 0.012 245);
+  --rail: oklch(50% 0.13 248);
+  --rail-soft: oklch(94.5% 0.028 240);
+  --rail-faint: oklch(85% 0.06 242);
+  --seal: oklch(54% 0.17 28);
+  --focus: oklch(55% 0.16 248);
+
+  --font-display: "Shippori Mincho B1","Hiragino Mincho ProN","Yu Mincho",serif;
+  --font-body: "Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Yu Gothic","Meiryo",system-ui,sans-serif;
+  --font-num: "IBM Plex Mono","Consolas","Menlo",monospace;
+  --font-zh: "Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;
+
+  --fs-xs:.75rem; --fs-sm:.875rem; --fs-base:1rem; --fs-lg:1.25rem; --fs-xl:1.563rem; --fs-2xl:1.953rem; --fs-3xl:2.441rem; --fs-4xl:3.052rem;
+  --sp-1:4px; --sp-2:8px; --sp-3:12px; --sp-4:16px; --sp-5:24px; --sp-6:32px; --sp-7:48px; --sp-8:64px; --sp-9:96px;
+  --radius-sm:8px; --radius:14px;
+  --shadow:0 2px 8px oklch(24% 0.03 255 / .06), 0 1px 2px oklch(24% 0.03 255 / .04);
+  --measure:720px; --container:1080px;
+  --ease-out:cubic-bezier(.2,.7,.2,1);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme: dark;
+    --paper: oklch(19% 0.02 255);
+    --surface: oklch(23% 0.022 255);
+    --ink: oklch(93% 0.01 245);
+    --muted: oklch(71% 0.02 250);
+    --line: oklch(33% 0.022 255);
+    --rail: oklch(74% 0.11 240);
+    --rail-soft: oklch(29% 0.05 248);
+    --rail-faint: oklch(44% 0.08 245);
+    --seal: oklch(69% 0.15 28);
+    --focus: oklch(78% 0.11 240);
+    --shadow:0 2px 10px oklch(0% 0 0 / .35);
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme: dark;
+  --paper: oklch(19% 0.02 255);
+  --surface: oklch(23% 0.022 255);
+  --ink: oklch(93% 0.01 245);
+  --muted: oklch(71% 0.02 250);
+  --line: oklch(33% 0.022 255);
+  --rail: oklch(74% 0.11 240);
+  --rail-soft: oklch(29% 0.05 248);
+  --rail-faint: oklch(44% 0.08 245);
+  --seal: oklch(69% 0.15 28);
+  --focus: oklch(78% 0.11 240);
+  --shadow:0 2px 10px oklch(0% 0 0 / .35);
+}
+
+html,body{overflow-x:clip}
+body{
+  background:var(--paper); color:var(--ink);
+  font-family:var(--font-body); font-size:var(--fs-base); line-height:1.8;
+  padding-left:max(16px, env(safe-area-inset-left, 0px));
+  padding-right:max(16px, env(safe-area-inset-right, 0px));
+  -webkit-font-smoothing:antialiased;
+}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--paper)}
+.wrap{max-width:var(--container);margin-inline:auto}
+h1,h2,h3,h4{font-family:var(--font-display);font-style:normal;line-height:1.3;text-wrap:balance;margin:0}
+p{margin:0}
+[lang="zh-CN"]{font-family:var(--font-zh)}
+.num{font-family:var(--font-num);font-variant-numeric:tabular-nums;letter-spacing:0}
+a{color:var(--rail)}
+a:focus-visible{outline:2px solid var(--focus);outline-offset:2px;border-radius:4px}
+
+/* ---------- 冒頭 ---------- */
+.top{padding-block:var(--sp-8) var(--sp-7);display:grid;gap:var(--sp-5)}
+.top h1{font-size:clamp(2.2rem, 6vw, var(--fs-4xl));font-weight:800;letter-spacing:.02em;overflow-wrap:anywhere;min-width:0}
+.top h1 .seal-inline{color:var(--seal)}
+.lead{max-width:var(--measure);font-size:var(--fs-lg);line-height:1.7;color:var(--ink)}
+.facts{display:flex;flex-wrap:wrap;gap:var(--sp-2)}
+.facts span{font-size:var(--fs-sm);background:var(--rail-soft);color:var(--ink);padding:var(--sp-1) var(--sp-3);border-radius:999px}
+
+/* ---------- 目次（固定） ---------- */
+.index{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--paper);border-bottom:1px solid var(--line);
+  margin-inline:calc(-1 * max(16px, env(safe-area-inset-left, 0px)));padding-inline:max(16px, env(safe-area-inset-left, 0px))}
+.index ul{max-width:var(--container);margin:0 auto;padding:0;list-style:none;display:flex;gap:var(--sp-5);overflow-x:auto;scrollbar-width:thin}
+.index a{display:block;white-space:nowrap;padding-block:var(--sp-3);font-size:var(--fs-sm);font-weight:700;color:var(--muted);text-decoration:none;border-bottom:2px solid transparent}
+.index a:hover{color:var(--ink);border-bottom-color:var(--rail)}
+
+/* ---------- 部 ---------- */
+.part{padding-block:var(--sp-8) var(--sp-6);scroll-margin-top:56px}
+.part > h2{font-size:clamp(1.7rem, 4.4vw, var(--fs-3xl));font-weight:800}
+.part > .sub{margin-top:var(--sp-3);max-width:var(--measure);color:var(--muted)}
+.block{margin-top:var(--sp-7)}
+.block h3{font-size:var(--fs-xl);font-weight:700}
+.block .cap{margin-top:var(--sp-2);font-size:var(--fs-sm);color:var(--muted);max-width:var(--measure)}
+
+/* ---------- 物差しバー（所要時間・予算・気温で共用） ---------- */
+.board{margin-top:var(--sp-5);background:var(--surface);border-radius:var(--radius);box-shadow:var(--shadow);padding:var(--sp-5)}
+.row{display:grid;grid-template-columns:6.5rem minmax(0,1fr) 8.5rem;align-items:center;gap:var(--sp-4);padding-block:var(--sp-2)}
+.row + .row{border-top:1px solid var(--line)}
+.row .name{font-weight:700}
+.row .name a{color:var(--ink);text-decoration:none}
+.row .name a:hover{color:var(--rail);text-decoration:underline}
+.row .val{text-align:right;font-size:var(--fs-sm)}
+.track{position:relative;height:14px;background:var(--rail-soft);border-radius:999px}
+.track .rng{position:absolute;top:0;bottom:0;border-radius:999px;background:var(--rail);
+  left:calc((var(--a) - var(--min)) / (var(--max) - var(--min)) * 100%);
+  width:max(6px, calc((var(--b) - var(--a)) / (var(--max) - var(--min)) * 100%))}
+.axis{display:grid;grid-template-columns:6.5rem minmax(0,1fr) 8.5rem;gap:var(--sp-4);margin-top:var(--sp-2)}
+.axis .ticks{position:relative;height:1.4em;font-size:var(--fs-xs);color:var(--muted)}
+.axis .ticks span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.axis .ticks span:first-child{transform:none}
+.axis .ticks span:last-child{transform:translateX(-100%)}
+.zero{position:absolute;top:-6px;bottom:-6px;width:1px;background:var(--muted);left:calc((0 - var(--min)) / (var(--max) - var(--min)) * 100%)}
+
+/* ---------- 行き先カード ---------- */
+.plan{margin-top:var(--sp-8);scroll-margin-top:64px;display:grid;gap:var(--sp-5)}
+.ticket{position:relative;display:grid;grid-template-columns:auto auto auto 1fr;align-items:center;gap:var(--sp-2) var(--sp-5);
+  background:var(--rail-soft);border-radius:var(--radius-sm);padding:var(--sp-4) var(--sp-5)}
+.ticket .st{display:block;font-family:var(--font-zh);font-size:var(--fs-xl);font-weight:500;line-height:1.2}
+.ticket .stjp{display:block;font-size:var(--fs-xs);color:var(--muted)}
+.ticket .via{display:grid;justify-items:center;font-size:var(--fs-xs);color:var(--muted)}
+.ticket .via b{font-family:var(--font-num);font-size:var(--fs-sm);color:var(--ink);font-weight:600}
+.ticket .via i{font-style:normal;display:block;width:56px;height:2px;background:var(--rail);position:relative;margin-block:var(--sp-1)}
+.ticket .via i::after{content:"";position:absolute;right:-1px;top:-4px;border:5px solid transparent;border-left:7px solid var(--rail);border-right:0}
+.ticket .fare{justify-self:end;text-align:right;font-size:var(--fs-sm)}
+.ticket .fare b{display:block;font-family:var(--font-num);font-size:var(--fs-lg);font-weight:600}
+.ticket .fare small{color:var(--muted);font-size:var(--fs-xs)}
+
+.plan-head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:var(--sp-4) var(--sp-6);align-items:end}
+.plan-head h3{font-size:clamp(1.9rem, 5vw, var(--fs-3xl));font-weight:800;overflow-wrap:anywhere;min-width:0}
+.plan-head h3 small{font-family:var(--font-zh);font-size:var(--fs-base);font-weight:400;color:var(--muted);margin-left:var(--sp-3)}
+.plan-head .hook{grid-column:1 / -1;max-width:var(--measure);font-size:var(--fs-lg);line-height:1.7}
+.total{text-align:right}
+.total .lbl{display:block;font-size:var(--fs-xs);color:var(--muted);letter-spacing:.06em}
+.total b{font-family:var(--font-num);font-size:var(--fs-2xl);font-weight:600;line-height:1.2}
+.total .yen{display:block;font-size:var(--fs-sm);color:var(--muted)}
+.stamp{display:inline-block;margin-right:var(--sp-3);vertical-align:middle;font-family:var(--font-display);font-weight:800;font-size:var(--fs-sm);
+  color:var(--seal);border:2px solid var(--seal);border-radius:6px;padding:0 var(--sp-2);transform:rotate(-4deg);line-height:1.6}
+.fit{display:flex;flex-wrap:wrap;gap:var(--sp-2);grid-column:1 / -1;padding:0;margin:0;list-style:none}
+.fit li{font-size:var(--fs-sm);padding:2px var(--sp-3);border:1px solid var(--line);border-radius:999px;color:var(--muted)}
+
+/* できること */
+.acts{display:grid;grid-template-columns:repeat(3, minmax(0,1fr));gap:var(--sp-3);padding:0;margin:0;list-style:none}
+.act{display:grid;grid-template-columns:auto minmax(0,1fr);gap:var(--sp-3);align-items:start;background:var(--surface);border-radius:var(--radius-sm);padding:var(--sp-4);box-shadow:var(--shadow)}
+.seal{font-style:normal;display:grid;place-items:center;width:2.2rem;height:2.2rem;border-radius:6px;background:var(--rail);color:var(--surface);
+  font-family:var(--font-display);font-weight:800;font-size:var(--fs-lg);line-height:1}
+.seal.s-night{background:var(--ink)}
+.seal.s-food{background:var(--seal)}
+.act b{display:block;line-height:1.4}
+.act .zh{display:block;font-family:var(--font-zh);font-size:var(--fs-xs);color:var(--muted)}
+.act p{margin-top:var(--sp-1);font-size:var(--fs-sm);line-height:1.65}
+.act .cost{display:block;margin-top:var(--sp-2);font-family:var(--font-num);font-size:var(--fs-xs);color:var(--rail);font-weight:600}
+
+/* 1日の流れ＋内訳 */
+.split{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:var(--sp-5)}
+.panel{background:var(--surface);border-radius:var(--radius);box-shadow:var(--shadow);padding:var(--sp-5)}
+.panel h4{font-family:var(--font-body);font-size:var(--fs-sm);font-weight:700;letter-spacing:.06em;color:var(--muted)}
+.days{display:grid;gap:var(--sp-4);margin-top:var(--sp-3)}
+.day h5{margin:0;font-size:var(--fs-sm);font-weight:700;color:var(--rail)}
+.day ol{margin:var(--sp-1) 0 0;padding:0;list-style:none;display:grid;gap:2px}
+.day li{display:grid;grid-template-columns:3.4rem minmax(0,1fr);gap:var(--sp-3);font-size:var(--fs-sm);line-height:1.6}
+.day li > span{display:contents}
+.day li time{font-family:var(--font-num);color:var(--muted);font-size:var(--fs-xs);padding-top:2px}
+.money{margin-top:var(--sp-3);display:grid;gap:var(--sp-3)}
+.m{display:grid;grid-template-columns:5.5rem minmax(0,1fr);gap:var(--sp-1) var(--sp-3);align-items:center;font-size:var(--fs-sm)}
+.m .amt{grid-column:2;font-family:var(--font-num);font-size:var(--fs-xs);color:var(--muted)}
+.m .bar{position:relative;height:8px;border-radius:999px;background:var(--rail-soft)}
+.m .bar::before{content:"";position:absolute;left:0;top:0;bottom:0;border-radius:999px;background:var(--rail-faint);width:calc(var(--hi) / var(--scale) * 100%)}
+.m .bar::after{content:"";position:absolute;left:0;top:0;bottom:0;border-radius:999px;background:var(--rail);width:calc(var(--lo) / var(--scale) * 100%)}
+.m-legend{margin-top:var(--sp-3);font-size:var(--fs-xs);color:var(--muted)}
+.m-legend i{display:inline-block;width:14px;height:8px;border-radius:999px;vertical-align:middle;margin-right:4px}
+.m-legend .k1{background:var(--rail)} .m-legend .k2{background:var(--rail-faint);margin-left:var(--sp-3)}
+
+.note{max-width:var(--measure);font-size:var(--fs-sm);line-height:1.75;padding-left:var(--sp-4);border-left:3px solid var(--seal)}
+.note b{color:var(--seal)}
+
+/* 凡例 */
+.legend{display:flex;flex-wrap:wrap;gap:var(--sp-4);margin-top:var(--sp-5);font-size:var(--fs-sm);color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:var(--sp-2)}
+.legend .seal{width:1.6rem;height:1.6rem;font-size:var(--fs-sm)}
+
+/* 迷ったら */
+.pick{margin-top:var(--sp-5);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--sp-3)}
+.pick div{background:var(--surface);border-radius:var(--radius-sm);padding:var(--sp-4) var(--sp-5);box-shadow:var(--shadow)}
+.pick dt{font-size:var(--fs-sm);color:var(--muted)}
+.pick dd{margin:0;font-family:var(--font-display);font-weight:800;font-size:var(--fs-lg)}
+.pick dd small{font-family:var(--font-body);font-weight:400;font-size:var(--fs-sm);color:var(--ink)}
+
+/* 温泉の入り方 */
+.ways{margin-top:var(--sp-5);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--sp-3)}
+.way{background:var(--surface);border-radius:var(--radius-sm);box-shadow:var(--shadow);padding:var(--sp-5);display:grid;gap:var(--sp-2);align-content:start}
+.way b{font-family:var(--font-display);font-weight:800;font-size:var(--fs-lg);line-height:1.4}
+.way .zh{font-family:var(--font-zh);font-size:var(--fs-xs);color:var(--muted)}
+.way p{font-size:var(--fs-sm);line-height:1.7}
+.way .who{font-size:var(--fs-xs);font-weight:700;color:var(--rail)}
+.has{margin-top:var(--sp-5);overflow-x:auto;background:var(--surface);border-radius:var(--radius);box-shadow:var(--shadow)}
+.has table{width:100%;min-width:560px;border-collapse:collapse;font-size:var(--fs-sm)}
+.has th,.has td{padding:var(--sp-3) var(--sp-4);text-align:left;border-bottom:1px solid var(--line)}
+.has tr:last-child td{border-bottom:0}
+.has thead th{font-size:var(--fs-xs);color:var(--muted);font-weight:700;letter-spacing:.04em}
+.has td.y{color:var(--rail);font-weight:700}
+.has td.n{color:var(--muted)}
+.cands{margin:0;padding:0;list-style:none;display:grid;gap:var(--sp-2);font-size:var(--fs-sm)}
+.cands li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:var(--sp-3);padding-block:var(--sp-1);border-top:1px solid var(--line)}
+.cands li:first-child{border-top:0}
+.cands .zh{display:block;font-family:var(--font-zh);font-size:var(--fs-xs);color:var(--muted)}
+.cands .num{font-size:var(--fs-xs);color:var(--rail);font-weight:600;text-align:right}
+.pair{font-size:var(--fs-sm);color:var(--muted);text-align:right}
+@media (max-width: 900px){ .ways{grid-template-columns:minmax(0,1fr)} }
+@media (max-width: 560px){ .pair{text-align:left} }
+
+/* くわしく調べた情報（開閉） */
+.deep{background:var(--surface);border-radius:var(--radius);box-shadow:var(--shadow)}
+.deep > summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:var(--sp-4);
+  padding:var(--sp-4) var(--sp-5);font-weight:700;border-radius:var(--radius)}
+.deep > summary::-webkit-details-marker{display:none}
+.deep > summary::after{content:"＋";font-family:var(--font-num);color:var(--rail);font-size:var(--fs-lg);line-height:1}
+.deep[open] > summary::after{content:"－"}
+.deep > summary:hover{color:var(--rail)}
+.deep > summary:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+.deep > summary small{font-weight:400;font-size:var(--fs-xs);color:var(--muted);margin-left:var(--sp-2)}
+.deep-body{padding:0 var(--sp-5) var(--sp-5);display:grid;gap:var(--sp-6)}
+.deep h4{font-family:var(--font-body);font-size:var(--fs-sm);font-weight:700;letter-spacing:.06em;color:var(--muted);margin:0 0 var(--sp-2)}
+.deep ul{margin:0;padding:0;list-style:none}
+.deep .go li{font-size:var(--fs-sm);line-height:1.7;padding-block:var(--sp-2);border-top:1px solid var(--line)}
+.deep .go li:first-child{border-top:0}
+.spots{display:grid;gap:0}
+.spot{display:grid;grid-template-columns:minmax(0,11rem) minmax(0,1fr);gap:var(--sp-1) var(--sp-5);padding-block:var(--sp-3);border-top:1px solid var(--line);font-size:var(--fs-sm)}
+.spot:first-child{border-top:0}
+.spot > b{line-height:1.45}
+.spot > b .zh{display:block;font-family:var(--font-zh);font-weight:400;font-size:var(--fs-xs);color:var(--muted)}
+.spot dl{margin:0;display:grid;grid-template-columns:4.2rem minmax(0,1fr);gap:2px var(--sp-3);line-height:1.6}
+.spot dt{color:var(--muted);font-size:var(--fs-xs);padding-top:2px}
+.spot dd{margin:0}
+.links{display:flex;flex-wrap:wrap;gap:var(--sp-2);margin-top:var(--sp-2)}
+.links a{font-size:var(--fs-xs);font-weight:700;text-decoration:none;padding:2px var(--sp-3);border-radius:999px;background:var(--rail-soft);color:var(--rail);white-space:nowrap}
+.links a:hover{text-decoration:underline}
+.links a.map{background:transparent;border:1px solid var(--line);color:var(--muted)}
+.chk{display:inline-block;font-size:var(--fs-xs);color:var(--seal);font-weight:700}
+.places{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--sp-5)}
+.places li{padding-block:var(--sp-3);border-top:1px solid var(--line);font-size:var(--fs-sm);line-height:1.65}
+.places li:first-child{border-top:0}
+.places li > b:first-child{display:block}
+.places li .zh{font-family:var(--font-zh);font-size:var(--fs-xs);color:var(--muted)}
+.places li .num{font-size:var(--fs-xs);color:var(--rail);font-weight:600}
+.warn li{font-size:var(--fs-sm);line-height:1.7;padding:var(--sp-2) 0 var(--sp-2) var(--sp-4);border-left:3px solid var(--seal);margin-top:var(--sp-2)}
+.deep .src{font-size:var(--fs-xs);color:var(--muted);line-height:1.8}
+.deep .src a{color:var(--muted)}
+@media (max-width: 760px){
+  .spot{grid-template-columns:minmax(0,1fr)}
+  .places{grid-template-columns:minmax(0,1fr)}
+}
+
+/* 予約のコツ */
+.tips{margin-top:var(--sp-5);display:grid;gap:var(--sp-3);padding:0;list-style:none;max-width:860px}
+.tips li{display:grid;grid-template-columns:7.5rem minmax(0,1fr);gap:var(--sp-4);padding-block:var(--sp-3);border-top:1px solid var(--line);font-size:var(--fs-sm)}
+.tips li b{font-size:var(--fs-base)}
+
+footer{padding-block:var(--sp-7) var(--sp-8);margin-top:var(--sp-7);border-top:1px solid var(--line);font-size:var(--fs-sm);color:var(--muted)}
+footer h2{font-family:var(--font-body);font-size:var(--fs-sm);font-weight:700;color:var(--ink);letter-spacing:.06em}
+footer ul{padding-left:1.2em;margin:var(--sp-2) 0 var(--sp-5)}
+footer p{max-width:var(--measure)}
+
+@media (max-width: 900px){
+  .acts{grid-template-columns:repeat(2, minmax(0,1fr))}
+  .split{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width: 560px){
+  .acts{grid-template-columns:minmax(0,1fr)}
+  .row{grid-template-columns:minmax(0,1fr) auto;gap:var(--sp-1) var(--sp-3)}
+  .row .track{grid-column:1 / -1;grid-row:2}
+  .axis{grid-template-columns:minmax(0,1fr)}
+  .axis > span{display:none}
+  .ticket{grid-template-columns:auto auto auto;padding:var(--sp-4)}
+  .ticket .fare{grid-column:1 / -1;justify-self:start;text-align:left}
+  .plan-head{grid-template-columns:minmax(0,1fr)}
+  .total{text-align:left}
+  .pick{grid-template-columns:minmax(0,1fr)}
+  .tips li{grid-template-columns:minmax(0,1fr);gap:var(--sp-1)}
+}
+@media (prefers-reduced-motion: no-preference){
+  .index a{transition:color .15s var(--ease-out), border-color .15s var(--ease-out)}
+}
+</style>
+</head>
+<body>
+
+
+<div class="wrap">
+
+<p class="lang-switch"><a href="ko.html" hreflang="ko">한국어</a> · <a href="./">トップ</a></p>
+<header class="top">
+  <h1>南京発 冬の旅<span class="seal-inline">。</span></h1>
+  <p class="lead">高鉄で2時間以内に行ける1泊2日を5つ。温泉に入れる宿に泊まる1泊を4つ。12月下旬の2泊3日で「中国に来たらここ」という行き先を4つ。どれも「何ができるか」「1日の流れ」「いくらかかるか」を同じ形で並べました。</p>
+  <div class="facts">
+    <span>金額は1人分・人民元（¥＝元）</span>
+    <span>円は 1元≒21円 で概算</span>
+    <span>2026年11月29日時点の目安</span>
+    <span>家（金马路）→南京南駅 地下鉄 約50分</span>
+    <span>各プランの「くわしく」を開くと、時間・予約・宿・店がリンク付きで見られます</span>
+  </div>
+</header>
+
+<nav class="index" aria-label="目次">
+  <ul>
+    <li><a href="#p1">1泊2日（高鉄2時間以内）</a></li>
+    <li><a href="#onsen">温泉つきの1泊</a></li>
+    <li><a href="#p2">12月下旬 2泊3日</a></li>
+    <li><a href="#pick">迷ったら</a></li>
+    <li><a href="#tips">予約のコツ</a></li>
+    <li><a href="#src">出典と確度</a></li>
+  </ul>
+</nav>
+
+<!-- ================= PART 1 ================= -->
+<section class="part" id="p1">
+  <h2>1泊2日　高鉄で2時間以内</h2>
+  <p class="sub">南京南駅（または南京駅）から乗り換えなしで行ける5か所です。金马路から2号線で大行宫へ行き、3号線に乗り換えると南京南駅にも南京駅にも行けます。</p>
+
+  <div class="block">
+    <h3>どれくらい近いか</h3>
+    <p class="cap">高鉄の乗車時間です。棒の左端が一番速い列車、右端がよくある列車。右の数字は二等座の片道料金です。</p>
+    <div class="board" style="--min:0;--max:120">
+      <div class="row"><span class="name"><a href="#yangzhou">揚州</a></span><div class="track"><span class="rng" style="--a:50;--b:60"></span></div><span class="val num">50〜60分 · ¥40〜75</span></div>
+      <div class="row"><span class="name"><a href="#suzhou">蘇州</a></span><div class="track"><span class="rng" style="--a:56;--b:90"></span></div><span class="val num">56〜90分 · ¥98〜112</span></div>
+      <div class="row"><span class="name"><a href="#shanghai">上海</a></span><div class="track"><span class="rng" style="--a:60;--b:100"></span></div><span class="val num">60〜100分 · ¥135〜170</span></div>
+      <div class="row"><span class="name"><a href="#hangzhou">杭州</a></span><div class="track"><span class="rng" style="--a:69;--b:90"></span></div><span class="val num">69〜90分 · ¥112〜141</span></div>
+      <div class="row"><span class="name"><a href="#huangshan">黄山</a></span><div class="track"><span class="rng" style="--a:117;--b:120"></span></div><span class="val num">117分〜 · ¥141〜155</span></div>
+      <div class="axis"><span></span><div class="ticks"><span style="left:0">0分</span><span style="left:25%">30</span><span style="left:50%">60</span><span style="left:75%">90</span><span style="left:100%">120分</span></div><span></span></div>
+    </div>
+  </div>
+
+  <div class="block">
+    <h3>1泊2日の合計（1人）</h3>
+    <p class="cap">往復の高鉄・宿1泊・入場料・食事・市内の移動を全部足した幅です。左端が節約した場合、右端が少しよい宿と食事にした場合。</p>
+    <div class="board" style="--min:0;--max:2400">
+      <div class="row"><span class="name"><a href="#yangzhou">揚州</a></span><div class="track"><span class="rng" style="--a:580;--b:1150"></span></div><span class="val num">¥580〜1,150</span></div>
+      <div class="row"><span class="name"><a href="#suzhou">蘇州</a></span><div class="track"><span class="rng" style="--a:660;--b:1110"></span></div><span class="val num">¥660〜1,110</span></div>
+      <div class="row"><span class="name"><a href="#hangzhou">杭州</a></span><div class="track"><span class="rng" style="--a:710;--b:1345"></span></div><span class="val num">¥710〜1,345</span></div>
+      <div class="row"><span class="name"><a href="#shanghai">上海</a></span><div class="track"><span class="rng" style="--a:900;--b:1730"></span></div><span class="val num">¥900〜1,730</span></div>
+      <div class="row"><span class="name"><a href="#huangshan">黄山</a></span><div class="track"><span class="rng" style="--a:960;--b:2390"></span></div><span class="val num">¥960〜2,390</span></div>
+      <div class="axis"><span></span><div class="ticks"><span style="left:0">¥0</span><span style="left:25%">600</span><span style="left:50%">1,200</span><span style="left:75%">1,800</span><span style="left:100%">¥2,400</span></div><span></span></div>
+    </div>
+  </div>
+
+  <div class="legend" aria-label="できることの印">
+    <span><i class="seal" aria-hidden="true">見</i>見る</span>
+    <span><i class="seal" aria-hidden="true">歩</i>歩く・街歩き</span>
+    <span><i class="seal" aria-hidden="true">体</i>体験</span>
+    <span><i class="seal s-food" aria-hidden="true">食</i>食べる</span>
+    <span><i class="seal s-night" aria-hidden="true">夜</i>夜の楽しみ</span>
+    <span>灰色の字は、中国の地図アプリで検索するときの名前</span>
+  </div>
+
+  <!-- 蘇州 -->
+  <article class="plan" id="suzhou" style="--scale:1200">
+    <div class="ticket">
+      <div><span class="st">南京南</span><span class="stjp">南京南駅</span></div>
+      <div class="via"><b>約1時間</b><i></i>G列車</div>
+      <div><span class="st">苏州北</span><span class="stjp">蘇州北駅／蘇州駅</span></div>
+      <div class="fare"><b>¥98〜112</b><small>二等座・片道</small></div>
+    </div>
+    <header class="plan-head">
+      <h3><span class="stamp">初めてなら</span>蘇州<small lang="zh-CN">苏州</small></h3>
+      <div class="total"><span class="lbl">1泊2日の合計</span><b>¥660〜1,110</b><span class="yen">約1.4〜2.3万円</span></div>
+      <p class="hook">庭園と運河の町。見どころが近くに集まっていて、歩いて回れます。近い・安い・迷わないの三拍子で、最初の1泊に向いています。</p>
+      <ul class="fit"><li>のんびり歩きたい</li><li>写真を撮りたい</li><li>予算を抑えたい</li></ul>
+    </header>
+    <ul class="acts">
+      <li class="act"><span class="seal">見</span><div><b>拙政園</b><span class="zh" lang="zh-CN">拙政园</span><p>中国四大名園の一つ。池と回廊と窓の切り取り方が見どころ。</p><span class="cost">12月は ¥70 · 2時間</span></div></li>
+      <li class="act"><span class="seal">見</span><div><b>蘇州博物館</b><span class="zh" lang="zh-CN">苏州博物馆</span><p>ルーブルのピラミッドを作った建築家の設計。拙政園の隣。</p><span class="cost">無料・要予約 · 1.5時間</span></div></li>
+      <li class="act"><span class="seal">歩</span><div><b>平江路</b><span class="zh" lang="zh-CN">平江路</span><p>運河沿いの石畳の通り。茶店と小さな店が並ぶ。</p><span class="cost">無料 · 1〜2時間</span></div></li>
+      <li class="act"><span class="seal s-night">夜</span><div><b>山塘街の夜景</b><span class="zh" lang="zh-CN">山塘街</span><p>赤い提灯が運河に映る。遊覧船に乗ると見え方が変わる。</p><span class="cost">散歩無料・船 ¥60前後</span></div></li>
+      <li class="act"><span class="seal s-food">食</span><div><b>蘇州の朝の麺</b><span class="zh" lang="zh-CN">苏式汤面</span><p>澄んだスープの細麺。地元の人は朝に食べる。</p><span class="cost">¥20〜40</span></div></li>
+      <li class="act"><span class="seal">体</span><div><b>評弾を聞く茶館</b><span class="zh" lang="zh-CN">苏州评弹</span><p>三味線のような楽器で語る蘇州の語り物。お茶を飲みながら聞く。</p><span class="cost">¥30〜80 · 1時間</span></div></li>
+    </ul>
+    <div class="split">
+      <div class="panel"><h4>1日の流れ（例）</h4>
+        <div class="days">
+          <div class="day"><h5>1日目</h5><ol>
+            <li><time>8:30</time>南京南駅を出発</li>
+            <li><time>10:00</time>拙政園（朝のほうが空いている）</li>
+            <li><time>12:30</time>昼ごはん・隣の蘇州博物館</li>
+            <li><time>15:30</time>平江路をぶらぶら・評弾の茶館</li>
+            <li><time>18:30</time>山塘街で夜景と夕食</li>
+          </ol></div>
+          <div class="day"><h5>2日目</h5><ol>
+            <li><time>8:00</time>蘇州の朝の麺</li>
+            <li><time>9:30</time>留園（<span lang="zh-CN">留园</span> ¥45〜55）か寒山寺</li>
+            <li><time>12:00</time>昼ごはん</li>
+            <li><time>14:00</time>蘇州から南京へ戻る</li>
+          </ol></div>
+        </div>
+      </div>
+      <div class="panel"><h4>お金の内訳（1人）</h4>
+        <div class="money">
+          <div class="m"><span>高鉄 往復</span><div class="bar" style="--lo:200;--hi:230"></div><span class="amt">¥200〜230</span></div>
+          <div class="m"><span>宿 1泊</span><div class="bar" style="--lo:200;--hi:400"></div><span class="amt">¥200〜400</span></div>
+          <div class="m"><span>入場・体験</span><div class="bar" style="--lo:80;--hi:180"></div><span class="amt">¥80〜180</span></div>
+          <div class="m"><span>食事</span><div class="bar" style="--lo:150;--hi:250"></div><span class="amt">¥150〜250</span></div>
+          <div class="m"><span>市内移動</span><div class="bar" style="--lo:30;--hi:50"></div><span class="amt">¥30〜50</span></div>
+        </div>
+        <p class="m-legend"><i class="k1"></i>節約した場合<i class="k2"></i>少しよくした場合</p>
+      </div>
+    </div>
+    <p class="note"><b>冬の注意</b>　庭園は冬でも見られますが、花はほぼありません。蘇州博物館は月曜休館で、前もってネット予約が必要です。</p>
+  <details class="deep" data-deep="suzhou"><summary>くわしく調べた情報<small>リンク付き・2026-11-29 調べ</small></summary>
+<div class="deep-body">
+<section><h4>行き方</h4><ul class="go">
+<li><b>列車</b>：南京→蘇州は1日300本以上あり、高鉄は数分〜十数分おき。G列車で約1時間、二等座 ¥94〜125（例：G7505 ¥98）。時刻は <a href="https://kyfw.12306.cn/" target="_blank" rel="noopener">12306</a> か <a href="https://trains.ctrip.com/trainbooking/nanjing-suzhou" target="_blank" rel="noopener">Trip.com の南京→蘇州</a> で、その日の便を選ぶ。</li>
+<li><b>着く駅</b>：<b>苏州站（蘇州駅）に着く便が楽</b>。旧市街のすぐ北にあります。苏州北は郊外の駅で、地下鉄2号線で中心まで来られます。</li>
+<li><b>仙林から乗れるかも</b>：上海〜南京の都市間鉄道には「仙林」駅があり、蘇州を通ります。12306 で出発駅を「仙林」にして探すと、南京南まで行かずに済むかもしれません（本数は未確認）。</li>
+<li><b>苏州站→拙政園</b>：地下鉄2号線で「平河路」→6号線に乗り換え「拙政园苏博」1番出口。20〜30分・¥2。<b>苏州站→山塘街</b>：2号線で1駅「山塘街」。</li>
+<li><b>地下鉄の払い方</b>：Alipay の「出行（交通）」の乗車コード。お店で払うときのQRとは別の画面です。</li>
+</ul></section>
+
+<section><h4>スポットごとの時間・料金・予約</h4><div class="spots">
+<div class="spot"><b>拙政園<span class="zh" lang="zh-CN">拙政园</span></b><div><dl>
+<dt>冬の時間</dt><dd>7:30〜17:00。<b>16:30で入場締め切り</b></dd>
+<dt>料金</dt><dd>12月は閑散期で <span class="num">¥70</span>（¥80は春と夏秋だけ）</dd>
+<dt>予約</dt><dd>実名制・1〜7日前まで。<b>パスポートで予約できる</b>。WeChat「<span lang="zh-CN">苏州园林旅游</span>」か「<span lang="zh-CN">君到苏州</span>」で。入口で同じパスポートの実物を見せる</dd>
+<dt>コツ</dt><dd>開いてすぐの7:30が空いている</dd></dl>
+<div class="links"><a href="https://ylj.suzhou.gov.cn/szsylj/mpjg/wztt.shtml" target="_blank" rel="noopener">公式の料金表</a><a href="https://homegroundchina.com/guides/humble-administrators-garden-tickets-entry/" target="_blank" rel="noopener">入り方の案内（英語）</a><a class="map" href="https://uri.amap.com/search?keyword=%E8%8B%8F%E5%B7%9E%20%E6%8B%99%E6%94%BF%E5%9B%AD&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+
+<div class="spot"><b>蘇州博物館<span class="zh" lang="zh-CN">苏州博物馆 本馆</span></b><div><dl>
+<dt>冬の時間</dt><dd>9:00〜17:00（入館16:00まで）。<b>毎週月曜休み</b></dd>
+<dt>料金</dt><dd>無料</dd>
+<dt>予約</dt><dd>時間指定の実名予約が必須。7日前から。WeChat小程序「<span lang="zh-CN">苏州博物馆全预约</span>」で証件を「<span lang="zh-CN">护照</span>」にして、パスポートどおりのローマ字と番号を入れる</dd>
+<dt>注意</dt><dd>別の場所の「西馆」と選び間違えない</dd></dl>
+<div class="links"><a href="https://www.szmuseum.com/" target="_blank" rel="noopener">公式サイト</a><a href="https://www.wanderinchina.com/ja/destinations/suzhou/suzhou-museum/" target="_blank" rel="noopener">日本語の案内</a><a class="map" href="https://uri.amap.com/search?keyword=%E8%8B%8F%E5%B7%9E%E5%8D%9A%E7%89%A9%E9%A6%86%20%E6%9C%AC%E9%A6%86&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+
+<div class="spot"><b>平江路<span class="zh" lang="zh-CN">平江历史文化街区</span></b><div><dl>
+<dt>時間</dt><dd>通りは出入り自由・無料（店は店ごと）</dd>
+<dt>行き方</dt><dd>1号線「相门」から近い。夕方〜夜が雰囲気よし</dd></dl>
+<div class="links"><a class="map" href="https://uri.amap.com/search?keyword=%E8%8B%8F%E5%B7%9E%20%E5%B9%B3%E6%B1%9F%E8%B7%AF&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+
+<div class="spot"><b>山塘街と夜の遊覧船<span class="zh" lang="zh-CN">山塘街 · 山塘河游船</span></b><div><dl>
+<dt>料金</dt><dd>通りは無料。夜の船は大人 <span class="num">¥48〜50</span>（2025〜26年の案内。今の資料の¥60より少し安い）</dd>
+<dt>時間</dt><dd>船の時刻は案内によってばらばら（夜は18:00〜20:30の例）。<span class="chk">冬の便は現地で確認</span></dd>
+<dt>買い方</dt><dd>現金が使えない乗り場が多い。「<span lang="zh-CN">君到苏州</span>」などで買う。12月は17時ごろには暗くなる</dd></dl>
+<div class="links"><a href="https://gs.ctrip.com/html5/you/sight/suzhou11/5711882.html" target="_blank" rel="noopener">携程 白居易码头の船</a><a class="map" href="https://uri.amap.com/search?keyword=%E8%8B%8F%E5%B7%9E%20%E5%B1%B1%E5%A1%98%E8%A1%97%20%E7%99%BD%E5%B1%85%E6%98%93%E7%A0%81%E5%A4%B4&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+
+<div class="spot"><b>評弾の茶館<span class="zh" lang="zh-CN">评弹书场</span></b><div><dl>
+<dt>例</dt><dd>「<span lang="zh-CN">品味山塘评弹书苑</span>」（山塘街180号）13:00〜23:00・お茶つき¥55（2025年1月の情報）。茶館の評弾はお茶つきで¥78前後が多い</dd>
+<dt>注意</dt><dd>蘇州の方言で語るので、聞き取りは中国語が分かっても難しい。雰囲気を楽しむもの</dd></dl>
+<div class="links"><a href="https://www.dahepiao.com/lvyounews1/20250124503091.html" target="_blank" rel="noopener">評弾の書場まとめ（中国語）</a><a class="map" href="https://uri.amap.com/search?keyword=%E8%8B%8F%E5%B7%9E%20%E5%93%81%E5%91%B3%E5%B1%B1%E5%A1%98%E8%AF%84%E5%BC%B9%E4%B9%A6%E8%8B%91&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+
+<div class="spot"><b>2日目：留園<span class="zh" lang="zh-CN">留园</span></b><div><dl>
+<dt>時間・料金</dt><dd>7:30〜17:00ごろ。12月は <span class="num">¥45</span></dd>
+<dt>行き方</dt><dd>6号線「留园西门」</dd>
+<dt>注意</dt><dd>去年は11月末〜1月に前の道路が工事で一部通行止めだった（園は開いていた）</dd></dl>
+<div class="links"><a href="https://gs.ctrip.com/html5/you/sight/gusudistrict2015750/1830.html" target="_blank" rel="noopener">携程 留园</a><a class="map" href="https://uri.amap.com/search?keyword=%E8%8B%8F%E5%B7%9E%20%E7%95%99%E5%9B%AD&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+
+<div class="spot"><b>2日目：寒山寺<span class="zh" lang="zh-CN">寒山寺</span></b><div><dl>
+<dt>料金</dt><dd>大人¥20・学生¥10（2024年の情報）</dd>
+<dt>注意</dt><dd><b>12月31日の夜は除夜の鐘の行事</b>で特別料金（2024年は¥100）・昼の時間も短くなる。大晦日に行くなら要確認</dd></dl>
+<div class="links"><a href="https://gs.ctrip.com/html5/you/sight/Jiangsu100066/48378.html" target="_blank" rel="noopener">携程 寒山寺</a><a class="map" href="https://uri.amap.com/search?keyword=%E8%8B%8F%E5%B7%9E%20%E5%AF%92%E5%B1%B1%E5%AF%BA&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+</div></section>
+
+<section><div class="places">
+<div><h4>宿の候補（Trip.com に「どの国の人も泊まれる」と表示あり）</h4><ul>
+<li><b>远香雅院</b><span class="zh" lang="zh-CN">远香雅院(苏州博物馆拙政园苏博地铁站店)</span><br>拙政園のすぐそば。朝いちばんに入れる。評価9.4 <span class="num">1泊 約¥490〜</span><div class="links"><a href="https://au.trip.com/hotels/suzhou-hotel-detail-131716712/suzhou-yuanxiang-yayuan-hostel" target="_blank" rel="noopener">Trip.com</a></div></li>
+<li><b>汉庭酒店 観前街店</b><span class="zh" lang="zh-CN">汉庭酒店(苏州观前街察院场地铁站店)</span><br>繁華街・駅まで90m。大手チェーンで安心。平江路まで歩いて15分 <span class="num">1泊 約¥420〜</span><div class="links"><a href="https://ph.trip.com/hotels/suzhou-hotel-detail-68091728/hanting-hotel" target="_blank" rel="noopener">Trip.com</a></div></li>
+<li><b>巷子里的阳光民宿</b><span class="zh" lang="zh-CN">巷子里的阳光民宿(苏州观前街平江路店)</span><br>平江路の通りの中。夜の平江路を歩ける。前日に電話で入り方の連絡が要る <span class="num">1泊 約¥850〜</span><div class="links"><a href="https://au.trip.com/hotels/suzhou-hotel-detail-19891538/alley-sunshine-hostel-suzhou-pingjiang-road/" target="_blank" rel="noopener">Trip.com</a></div></li>
+</ul></div>
+<div><h4>食べる店</h4><ul>
+<li><b>同得兴 十全街店</b><span class="zh" lang="zh-CN">同得兴 传统苏式面馆</span><br>白いスープの豚肉のせ麺（<span lang="zh-CN">枫镇大肉面</span>）。朝7時ごろ〜13時ごろ。<b>昼すぎに閉まる</b> <span class="num">¥50〜61</span><div class="links"><a href="https://you.ctrip.com/food/11/5124073.html" target="_blank" rel="noopener">携程</a><a class="map" href="https://uri.amap.com/search?keyword=%E8%8B%8F%E5%B7%9E%20%E5%90%8C%E5%BE%97%E5%85%B4%20%E5%8D%81%E5%85%A8%E8%A1%97&callnative=1" target="_blank" rel="noopener">地図</a></div></li>
+<li><b>松鶴楼</b><span class="zh" lang="zh-CN">松鹤楼</span><br>揚げた魚の甘酢あん（<span lang="zh-CN">松鼠桂鱼</span>）。観前・山塘街・平江路に店。昼と夜の間は閉まる <span class="num">¥140〜170</span><div class="links"><a href="https://www.travelchinaguide.com/cityguides/jiangsu/suzhou-restaurants.htm" target="_blank" rel="noopener">店の案内（英語）</a><a class="map" href="https://uri.amap.com/search?keyword=%E8%8B%8F%E5%B7%9E%20%E6%9D%BE%E9%B9%A4%E6%A5%BC&callnative=1" target="_blank" rel="noopener">地図</a></div></li>
+<li><b>哑巴生煎</b><span class="zh" lang="zh-CN">哑巴生煎</span><br>底を焼いた小さな肉まんとワンタン。临顿路の店 6:00〜19:30 <span class="num">約¥20</span><div class="links"><a class="map" href="https://uri.amap.com/search?keyword=%E8%8B%8F%E5%B7%9E%20%E5%93%91%E5%B7%B4%E7%94%9F%E7%85%8E%20%E4%B8%B4%E9%A1%BF%E8%B7%AF&callnative=1" target="_blank" rel="noopener">地図</a></div></li>
+</ul></div>
+</div></section>
+
+<section><h4>冬の注意・最新情報</h4><ul class="warn">
+<li>拙政園は<b>16:30で入場締め切り</b>。午後遅く着く日は2日目の朝に回す。</li>
+<li>蘇州博物館は<b>月曜休み</b>。日〜月の旅なら日曜に入る。</li>
+<li>12月31日の夜〜1月3日（元旦の3連休）は混む。</li>
+<li>2026年12月の休館・工事のお知らせは見つかりませんでした（無いとは言い切れません）。</li>
+</ul></section>
+<p class="src">出典：<a href="https://ylj.suzhou.gov.cn/szsylj/mpjg/wztt.shtml" target="_blank" rel="noopener">苏州市园林和绿化管理局 料金表</a> · <a href="https://www.wanderinchina.com/destinations/suzhou/transport/metro/" target="_blank" rel="noopener">Wander in China 蘇州の地下鉄（2026-08）</a> · <a href="https://simplechinatrip.com/zh-hant/suzhou/humble-administrators-garden/" target="_blank" rel="noopener">拙政園の案内（2026-10）</a> · <a href="https://m.thepaper.cn/newsDetail_forward_33471958" target="_blank" rel="noopener">澎湃新聞 蘇州博物館の予約</a> · <a href="https://www.travelchinaguide.com/cityguides/jiangsu/suzhou-restaurants.htm" target="_blank" rel="noopener">Travel China Guide 蘇州の店（2025-08）</a></p>
+</div></details>
+  </article>
+
+  <!-- 杭州 -->
+  <article class="plan" id="hangzhou" style="--scale:1200">
+    <div class="ticket">
+      <div><span class="st">南京南</span><span class="stjp">南京南駅</span></div>
+      <div class="via"><b>約1時間10分</b><i></i>G列車</div>
+      <div><span class="st">杭州东</span><span class="stjp">杭州東駅</span></div>
+      <div class="fare"><b>¥112〜141</b><small>二等座・片道</small></div>
+    </div>
+    <header class="plan-head">
+      <h3>杭州<small lang="zh-CN">杭州</small></h3>
+      <div class="total"><span class="lbl">1泊2日の合計</span><b>¥710〜1,345</b><span class="yen">約1.5〜2.8万円</span></div>
+      <p class="hook">西湖をぐるっと回る旅。湖の周りに古いお寺と茶畑があり、街と自然の両方を1泊で味わえます。</p>
+      <ul class="fit"><li>景色が好き</li><li>お茶が好き</li><li>自転車で回りたい</li></ul>
+    </header>
+    <ul class="acts">
+      <li class="act"><span class="seal">歩</span><div><b>西湖の堤を歩く</b><span class="zh" lang="zh-CN">西湖 白堤 / 苏堤</span><p>湖の上に伸びる2本の堤。堤の上は歩く（自転車は禁止）。湖のまわりの道ならシェア自転車で走れる。</p><span class="cost">無料（自転車 ¥2〜5）· 2〜3時間</span></div></li>
+      <li class="act"><span class="seal">見</span><div><b>霊隠寺と飛来峰</b><span class="zh" lang="zh-CN">灵隐寺 / 飞来峰</span><p>1700年近い歴史の大寺。岩に彫られた仏像が並ぶ。2025年12月から無料。前日までの予約が必要。</p><span class="cost">無料・前日までに予約 · 2時間</span></div></li>
+      <li class="act"><span class="seal">体</span><div><b>龍井村でお茶</b><span class="zh" lang="zh-CN">龙井村</span><p>龍井茶の産地。茶畑を見ながら農家の店で一杯。</p><span class="cost">¥50〜150 · 1.5時間</span></div></li>
+      <li class="act"><span class="seal">見</span><div><b>雷峰塔の夕日</b><span class="zh" lang="zh-CN">雷峰塔</span><p>上から西湖全体が見える。夕方に行くと湖が赤く染まる。</p><span class="cost">¥40 · 1時間</span></div></li>
+      <li class="act"><span class="seal s-night">夜</span><div><b>河坊街</b><span class="zh" lang="zh-CN">河坊街</span><p>古い町並みの商店街。屋台と土産物で夜も明るい。</p><span class="cost">無料</span></div></li>
+      <li class="act"><span class="seal s-food">食</span><div><b>杭州料理</b><span class="zh" lang="zh-CN">东坡肉 / 龙井虾仁</span><p>とろとろの豚の角煮と、お茶の葉で炒めたエビが定番。</p><span class="cost">¥60〜120</span></div></li>
+    </ul>
+    <div class="split">
+      <div class="panel"><h4>1日の流れ（例）</h4>
+        <div class="days">
+          <div class="day"><h5>1日目</h5><ol>
+            <li><time>8:00</time>南京南駅を出発</li>
+            <li><time>10:00</time>霊隠寺と飛来峰</li>
+            <li><time>13:00</time>龍井村で昼ごはんとお茶</li>
+            <li><time>16:00</time>雷峰塔で夕日</li>
+            <li><time>18:30</time>河坊街で夕食</li>
+          </ol></div>
+          <div class="day"><h5>2日目</h5><ol>
+            <li><time>7:30</time>朝の西湖を散歩（白堤・断橋）</li>
+            <li><time>9:30</time>蘇堤を歩く（片道約3km）</li>
+            <li><time>12:00</time>杭州料理の昼ごはん</li>
+            <li><time>14:30</time>杭州東駅から南京へ</li>
+          </ol></div>
+        </div>
+      </div>
+      <div class="panel"><h4>お金の内訳（1人）</h4>
+        <div class="money">
+          <div class="m"><span>高鉄 往復</span><div class="bar" style="--lo:230;--hi:290"></div><span class="amt">¥230〜290</span></div>
+          <div class="m"><span>宿 1泊</span><div class="bar" style="--lo:250;--hi:500"></div><span class="amt">¥250〜500</span></div>
+          <div class="m"><span>入場・体験</span><div class="bar" style="--lo:40;--hi:175"></div><span class="amt">¥40〜175</span></div>
+          <div class="m"><span>食事</span><div class="bar" style="--lo:150;--hi:300"></div><span class="amt">¥150〜300</span></div>
+          <div class="m"><span>市内移動</span><div class="bar" style="--lo:40;--hi:80"></div><span class="amt">¥40〜80</span></div>
+        </div>
+        <p class="m-legend"><i class="k1"></i>節約した場合<i class="k2"></i>少しよくした場合</p>
+      </div>
+    </div>
+    <p class="note"><b>冬の注意</b>　湖の上は風が冷たいので、自転車なら手袋を。週末の西湖周りは道が混むので、移動は地下鉄が確実です。</p>
+  <details class="deep" data-deep="hangzhou"><summary>くわしく調べた情報<small>リンク付き・2026-11-29 調べ</small></summary>
+<div class="deep-body">
+<section><h4>行き方</h4><ul class="go">
+<li><b>列車</b>：南京→杭州は1日120〜150本。速いG列車で約1時間〜1時間20分、二等座 ¥108〜141。朝の例：D3239 南京南 6:04→杭州东 7:22（¥114・2026年夏の表示）。<b>停車の多い便や遠回りの便は¥200を超え、2時間かかる</b>ので、所要時間と値段を見比べて買う。<a href="https://trains.ctrip.com/trainbooking/nanjing-hangzhou" target="_blank" rel="noopener">Trip.com 南京→杭州</a></li>
+<li><b>杭州東駅→西湖</b>：地下鉄1号線（湘湖方面）で乗り換えなし。「龙翔桥」まで約17分・¥4。断桥（白堤の入口）なら1駅手前の「凤起路」。<b>龙翔桥は大混雑するので、凤起路か定安路で降りるのがおすすめ</b>。</li>
+<li><b>タクシー</b>：杭州東→西湖 約30〜45分・¥25〜30。週末は道が混むので地下鉄が速い。</li>
+</ul></section>
+
+<section><h4>スポットごとの時間・料金・予約</h4><div class="spots">
+<div class="spot"><b>西湖の堤<span class="zh" lang="zh-CN">白堤 · 苏堤</span></b><div><dl>
+<dt>料金</dt><dd>無料・出入り自由</dd>
+<dt>自転車</dt><dd><b>苏堤と白堤の上は自転車禁止</b>（シェア自転車も・2018年から）。堤は歩いて、自転車は湖のまわりの北山街・杨公堤・南山路を走る。苏堤は片道約3km・歩いて40分〜1時間</dd></dl>
+<div class="links"><a href="https://hznews.hangzhou.com.cn/chengshi/content/2018-05/02/content_6862048_0.htm" target="_blank" rel="noopener">杭州網 自転車禁止のお知らせ</a><a class="map" href="https://uri.amap.com/search?keyword=%E6%9D%AD%E5%B7%9E%20%E8%A5%BF%E6%B9%96%20%E6%96%AD%E6%A1%A5&callnative=1" target="_blank" rel="noopener">地図</a><a class="map" href="https://uri.amap.com/search?keyword=%E6%9D%AD%E5%B7%9E%20%E8%8B%8F%E5%A0%A4&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+
+<div class="spot"><b>霊隠寺と飛来峰<span class="zh" lang="zh-CN">灵隐飞来峰景区</span></b><div><dl>
+<dt>料金</dt><dd><b>2025年12月から無料</b>（前の¥45＋線香代¥30はなくなった）</dd>
+<dt>予約</dt><dd><b>前日までの予約が必須・当日は不可</b>。Alipay か WeChat で小程序「<span lang="zh-CN">杭州灵隐飞来峰</span>」。パスポートで予約できる。7日前の朝8:00から。満員ならキャンセル待ちに前日20:00まで。現地の窓口は2026年2月に廃止</dd>
+<dt>時間</dt><dd>7:30〜17:30（17:00入場締め切り）。午前の枠と午後の枠がある</dd>
+<dt>注意</dt><dd>予約して行かず、キャンセルもしないと30日間予約できなくなる。キャンセルは前日17:00まで</dd></dl>
+<div class="links"><a href="https://en.lingyinsi.org/detail_15105.html" target="_blank" rel="noopener">霊隠寺 公式のお知らせ</a><a href="https://www.ehangzhou.gov.cn/2025-11/21/c_295693.htm" target="_blank" rel="noopener">杭州市 無料化の発表</a><a href="https://my.trip.com/guide/attraction/lingyin-temple.html" target="_blank" rel="noopener">Trip.com ガイド</a><a class="map" href="https://uri.amap.com/search?keyword=%E6%9D%AD%E5%B7%9E%20%E7%81%B5%E9%9A%90%E5%AF%BA&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+
+<div class="spot"><b>龍井村でお茶<span class="zh" lang="zh-CN">龙井村</span></b><div><dl>
+<dt>料金</dt><dd>村は無料。茶屋で1杯 ¥10〜15 から。<b>座る前に「1人いくら？1ポットいくら？」を聞く</b>。茶葉は「1両（50g）あたり」で言う店がある</dd>
+<dt>行き方</dt><dd>バス27番か87番で「<span lang="zh-CN">龙井村</span>」へ・¥2前後。帰りは DiDi（配車アプリ）を早めに呼ぶ</dd>
+<dt>近く</dt><dd>中国茶葉博物館（無料・9:00〜16:30・<b>火曜休み</b>）</dd></dl>
+<div class="links"><a href="https://www.trip.com/guide/attraction/longjing-tea.html" target="_blank" rel="noopener">Trip.com ガイド</a><a class="map" href="https://uri.amap.com/search?keyword=%E6%9D%AD%E5%B7%9E%20%E9%BE%99%E4%BA%95%E6%9D%91&callnative=1" target="_blank" rel="noopener">地図</a><a class="map" href="https://uri.amap.com/search?keyword=%E4%B8%AD%E5%9B%BD%E8%8C%B6%E5%8F%B6%E5%8D%9A%E7%89%A9%E9%A6%86%20%E9%BE%99%E4%BA%95%E9%A6%86%E5%8C%BA&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+
+<div class="spot"><b>雷峰塔<span class="zh" lang="zh-CN">雷峰塔景区</span></b><div><dl>
+<dt>冬の時間</dt><dd>8:00〜17:30。<b>17:00で入場締め切り</b>（夕日なら16時台に入る）</dd>
+<dt>料金</dt><dd>大人 <span class="num">¥40</span>・学生¥20</dd>
+<dt>予約</dt><dd>7日前から。WeChat公式アカウント「<span lang="zh-CN">西湖旅游</span>」。パスポートで予約できるかは<span class="chk">未確認</span></dd></dl>
+<div class="links"><a href="https://you.ctrip.com/sight/hangzhou14/2033.html" target="_blank" rel="noopener">携程 雷峰塔</a><a class="map" href="https://uri.amap.com/search?keyword=%E6%9D%AD%E5%B7%9E%20%E9%9B%B7%E5%B3%B0%E5%A1%94&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+
+<div class="spot"><b>河坊街<span class="zh" lang="zh-CN">清河坊历史文化街区</span></b><div><dl>
+<dt>時間</dt><dd>通りは出入り自由・無料。呉山のふもと。夕方〜夜</dd>
+<dt>行き方</dt><dd>1号線「定安路」から歩ける</dd></dl>
+<div class="links"><a class="map" href="https://uri.amap.com/search?keyword=%E6%9D%AD%E5%B7%9E%20%E6%B2%B3%E5%9D%8A%E8%A1%97&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+</div></section>
+
+<section><div class="places">
+<div><h4>宿の候補（Trip.com に「どの国の人も泊まれる」と表示あり）</h4><ul>
+<li><b>汉庭酒店 杭州西湖店</b><span class="zh" lang="zh-CN">汉庭酒店(杭州西湖店)</span><br>凤起路駅まで110m。断桥まで歩ける。評価9.4 <span class="num">1泊 約¥420〜</span><div class="links"><a href="https://www.trip.com/hotels/hangzhou-hotel-detail-1485593/hanting-premium-hotel/" target="_blank" rel="noopener">Trip.com</a></div></li>
+<li><b>旅小二青旅酒店</b><span class="zh" lang="zh-CN">旅小二青旅酒店(西湖湖滨定安路地铁站店)</span><br>定安路駅から1分。湖と河坊街の間。相部屋もあり最安。<b>18〜45歳のみ</b> <span class="num">1泊 約¥140〜</span><div class="links"><a href="https://ph.trip.com/hotels/hangzhou-hotel-detail-115931812/lv-xiao-er-qing-nian-jiu-dian" target="_blank" rel="noopener">Trip.com</a></div></li>
+<li><b>全季酒店 湖滨步行街店</b><span class="zh" lang="zh-CN">全季酒店(杭州西湖湖滨步行街店)</span><br>湖滨の繁華街。少しよい宿にしたいとき。評価9.5 <span class="num">1泊 約¥750〜</span><div class="links"><a href="https://ph.trip.com/hotels/hangzhou-hotel-detail-57250579/ji-hotel" target="_blank" rel="noopener">Trip.com</a></div></li>
+</ul></div>
+<div><h4>食べる店</h4><ul>
+<li><b>楼外楼 孤山本店</b><span class="zh" lang="zh-CN">楼外楼</span><br>甘酢の魚（<span lang="zh-CN">西湖醋鱼</span>）・龍井エビ・東坡肉。白堤を渡った先の湖のほとり。10:30〜20:30 <span class="num">¥100〜200</span><div class="links"><a href="https://www.travelchinaguide.com/cityguides/zhejiang/hangzhou/restaurants.htm" target="_blank" rel="noopener">店の案内（英語）</a><a class="map" href="https://uri.amap.com/search?keyword=%E6%9D%AD%E5%B7%9E%20%E6%A5%BC%E5%A4%96%E6%A5%BC%20%E5%AD%A4%E5%B1%B1%E8%B7%AF&callnative=1" target="_blank" rel="noopener">地図</a></div></li>
+<li><b>知味观 仁和路本店</b><span class="zh" lang="zh-CN">知味观</span><br>東坡肉・もち米を詰めたレンコン・点心。7:00〜21:00で朝ごはんにも <span class="num">¥60〜120</span><div class="links"><a class="map" href="https://uri.amap.com/search?keyword=%E6%9D%AD%E5%B7%9E%20%E7%9F%A5%E5%91%B3%E8%A7%82%20%E4%BB%81%E5%92%8C%E8%B7%AF&callnative=1" target="_blank" rel="noopener">地図</a></div></li>
+<li><b>奎元馆</b><span class="zh" lang="zh-CN">奎元馆</span><br>杭州名物のエビとウナギの麺（<span lang="zh-CN">虾爆鳝面</span>）。解放路154号。9:30〜20:30 <span class="num">¥30〜50</span><div class="links"><a class="map" href="https://uri.amap.com/search?keyword=%E6%9D%AD%E5%B7%9E%20%E5%A5%8E%E5%85%83%E9%A6%86&callnative=1" target="_blank" rel="noopener">地図</a></div></li>
+</ul></div>
+</div></section>
+
+<section><h4>冬の注意・最新情報</h4><ul class="warn">
+<li><b>霊隠寺は前日までに予約</b>。当日は入れません。</li>
+<li>西湖まわりは週末・祝日にナンバー規制があり、霊隠寺へはタクシーが入れないことがある（2026年秋の決まり。12月も続くかは未確認）。バスか地下鉄が確実。</li>
+<li>雷峰塔は冬は17:00で入場締め切り。中国茶葉博物館は火曜休み。</li>
+<li>1月1〜3日（元旦の3連休）は混む。</li>
+</ul></section>
+<p class="src">出典：<a href="https://en.lingyinsi.org/detail_15105.html" target="_blank" rel="noopener">霊隠寺 公式（2025-11）</a> · <a href="https://hznews.hangzhou.com.cn/chengshi/content/2026-01/27/content_9169146.htm" target="_blank" rel="noopener">杭州網 予約の決まり（2026-01）</a> · <a href="https://chinafortravelers.com/guides/hangzhou-east-railway-station/" target="_blank" rel="noopener">杭州東駅の案内（2026-08）</a> · <a href="https://www.travelchinaguide.com/cityguides/zhejiang/hangzhou/restaurants.htm" target="_blank" rel="noopener">Travel China Guide 杭州の店（2025-08）</a></p>
+</div></details>
+  </article>
+
+  <!-- 上海 -->
+  <article class="plan" id="shanghai" style="--scale:1200">
+    <div class="ticket">
+      <div><span class="st">南京南</span><span class="stjp">南京南駅／南京駅</span></div>
+      <div class="via"><b>1時間〜1時間40分</b><i></i>G列車</div>
+      <div><span class="st">上海虹桥</span><span class="stjp">上海虹橋駅</span></div>
+      <div class="fare"><b>¥135〜170</b><small>二等座・片道（目安）</small></div>
+    </div>
+    <header class="plan-head">
+      <h3>上海<small lang="zh-CN">上海</small></h3>
+      <div class="total"><span class="lbl">1泊2日の合計</span><b>¥900〜1,730</b><span class="yen">約1.9〜3.6万円</span></div>
+      <p class="hook">外灘の夜景と、洋館の並ぶ並木道。古い中国と新しい中国が川をはさんで向かい合う、都会の1泊です。</p>
+      <ul class="fit"><li>夜景が見たい</li><li>カフェ巡りが好き</li><li>都会が好き</li></ul>
+    </header>
+    <ul class="acts">
+      <li class="act"><span class="seal s-night">夜</span><div><b>外灘の夜景</b><span class="zh" lang="zh-CN">外滩</span><p>川沿いの古い洋館群と、対岸の浦東の高層ビル。上海と言えばこの景色。</p><span class="cost">無料 · 1時間</span></div></li>
+      <li class="act"><span class="seal">体</span><div><b>¥2の渡し船</b><span class="zh" lang="zh-CN">轮渡 东复线</span><p>地元の人が使う黄浦江のフェリー。夜景を見るなら东复线（冬は21時まで）。东金线は18:30で終わる。</p><span class="cost">¥2 · 10分</span></div></li>
+      <li class="act"><span class="seal">見</span><div><b>豫園と城隍廟</b><span class="zh" lang="zh-CN">豫园 / 城隍庙</span><p>明の時代の庭園と、その周りのにぎやかな門前町。庭園は月曜休み。</p><span class="cost">12月は庭園 ¥30 · 1.5時間</span></div></li>
+      <li class="act"><span class="seal">見</span><div><b>上海中心の展望台</b><span class="zh" lang="zh-CN">上海中心 上海之巅</span><p>中国で一番高いビル。日没の時間に入ると昼と夜の両方が見える。</p><span class="cost">¥180前後 · 1時間</span></div></li>
+      <li class="act"><span class="seal">歩</span><div><b>武康路・安福路</b><span class="zh" lang="zh-CN">武康路 / 安福路</span><p>旧フランス租界。プラタナス並木と洋館、小さなカフェ。</p><span class="cost">無料 · 2時間</span></div></li>
+      <li class="act"><span class="seal s-food">食</span><div><b>小籠包</b><span class="zh" lang="zh-CN">小笼包 / 生煎</span><p>本場の小籠包と、底をカリッと焼いた生煎。</p><span class="cost">¥30〜80</span></div></li>
+    </ul>
+    <div class="split">
+      <div class="panel"><h4>1日の流れ（例）</h4>
+        <div class="days">
+          <div class="day"><h5>1日目</h5><ol>
+            <li><time>9:00</time>南京南駅を出発</li>
+            <li><time>11:30</time>豫園・城隍廟で小籠包</li>
+            <li><time>14:30</time>南京東路を歩いて外灘へ</li>
+            <li><time>16:30</time>上海中心の展望台（日没に合わせる）</li>
+            <li><time>19:00</time>渡し船で外灘へ渡り、夜景</li>
+          </ol></div>
+          <div class="day"><h5>2日目</h5><ol>
+            <li><time>9:30</time>武康路・安福路を散歩</li>
+            <li><time>11:00</time>カフェで休憩</li>
+            <li><time>12:30</time>生煎の昼ごはん</li>
+            <li><time>15:00</time>上海虹橋駅から南京へ</li>
+          </ol></div>
+        </div>
+      </div>
+      <div class="panel"><h4>お金の内訳（1人）</h4>
+        <div class="money">
+          <div class="m"><span>高鉄 往復</span><div class="bar" style="--lo:270;--hi:340"></div><span class="amt">¥270〜340</span></div>
+          <div class="m"><span>宿 1泊</span><div class="bar" style="--lo:350;--hi:700"></div><span class="amt">¥350〜700</span></div>
+          <div class="m"><span>入場・体験</span><div class="bar" style="--lo:40;--hi:260"></div><span class="amt">¥40〜260</span></div>
+          <div class="m"><span>食事</span><div class="bar" style="--lo:200;--hi:350"></div><span class="amt">¥200〜350</span></div>
+          <div class="m"><span>市内移動</span><div class="bar" style="--lo:40;--hi:80"></div><span class="amt">¥40〜80</span></div>
+        </div>
+        <p class="m-legend"><i class="k1"></i>節約した場合<i class="k2"></i>少しよくした場合</p>
+      </div>
+    </div>
+    <p class="note"><b>冬の注意</b>　宿は5か所の中で一番高めです。外灘の近くは高いので、地下鉄の駅に近い少し離れた宿にすると安くなります。</p>
+  <details class="deep" data-deep="shanghai"><summary>くわしく調べた情報<small>リンク付き・2026-11-29 調べ</small></summary>
+<div class="deep-body">
+<section><h4>行き方</h4><ul class="go">
+<li><b>列車</b>：南京→上海は1日約300本。速い便が多いのは<b>南京南→上海虹桥</b>。最短約1時間（例：G7175 1時間03分）。二等座 G列車 ¥110〜212・D列車 ¥104〜144。南京発は6:00ごろ〜22:51ごろ。朝の例：G3059 南京南 6:14→上海虹桥 7:29（2026年10月の時刻）。<a href="https://www.travelchinaguide.com/china-trains/high-speed/shanghai-nanjing.htm" target="_blank" rel="noopener">時刻と料金の一覧（英語）</a></li>
+<li><b>虹橋駅→外灘</b>：地下鉄2号線で「南京东路」まで11駅・35〜45分・¥5。タクシーは約40分・¥80前後。</li>
+<li><b>地下鉄の払い方</b>：Alipay の「出行」で上海地铁の乗車コードを有効にして改札にかざす。<a href="https://sg.trip.com/guide/transport/shanghai-metro.html" target="_blank" rel="noopener">Trip.com 上海地下鉄ガイド（2026-11）</a></li>
+</ul></section>
+
+<section><h4>スポットごとの時間・料金・予約</h4><div class="spots">
+<div class="spot"><b>外灘の夜景<span class="zh" lang="zh-CN">外滩</span></b><div><dl>
+<dt>時間</dt><dd>遊歩道はいつでも・無料。12月は17時ごろに暗くなる</dd>
+<dt>注意</dt><dd>12月31日は大混雑で入場規制がありうる。去年の大晦日はライトアップ 18:00〜翌0:15</dd>
+<dt>行き方</dt><dd>2号線・10号線「南京东路」から歩く</dd></dl>
+<div class="links"><a class="map" href="https://uri.amap.com/search?keyword=%E4%B8%8A%E6%B5%B7%20%E5%A4%96%E6%BB%A9&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+
+<div class="spot"><b>¥2の渡し船<span class="zh" lang="zh-CN">黄浦江轮渡 东复线</span></b><div><dl>
+<dt>時間</dt><dd><b>东金线は18:30で終わる</b>。夜は <b>东复线</b>（东昌路↔复兴东路）。冬は21:00までと考える</dd>
+<dt>料金</dt><dd>歩きの人 <span class="num">¥2</span>・予約不要</dd>
+<dt>コツ</dt><dd>浦東側の东昌路（2号線「陆家嘴」の近く）から乗ると、外灘を正面に見ながら渡れる。19時以降が夜景向き</dd>
+<dt>注意</dt><dd>人が多い日は運休することがある（2026年の中秋節に実例）</dd></dl>
+<div class="links"><a href="https://m.gmw.cn/2026-09/14/content_1304563765.htm" target="_blank" rel="noopener">運休のお知らせの例</a><a href="https://www.dahepiao.com/lvyounews1/20250709520314.html" target="_blank" rel="noopener">渡し船の時刻（中国語）</a><a class="map" href="https://uri.amap.com/search?keyword=%E4%B8%8A%E6%B5%B7%20%E4%B8%9C%E6%98%8C%E8%B7%AF%E6%B8%A1%E5%8F%A3&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+
+<div class="spot"><b>豫園<span class="zh" lang="zh-CN">豫园</span></b><div><dl>
+<dt>時間</dt><dd>火〜日 8:30〜16:30（入場16:00まで）。<b>月曜休み</b></dd>
+<dt>料金</dt><dd>12月は閑散期で <span class="num">¥30</span></dd>
+<dt>予約</dt><dd>Trip.com でパスポートの情報で前もって買える</dd>
+<dt>コツ</dt><dd>開門直後が団体より先に入れる。まわりの商店街（城隍廟）は夜のライトアップがきれい</dd></dl>
+<div class="links"><a href="https://wanderinchina.com/zh/destinations/shanghai/yu-garden/" target="_blank" rel="noopener">豫園の案内（2026-02）</a><a href="https://my.trip.com/travel-guide/attraction/shanghai/yu-garden-75615" target="_blank" rel="noopener">Trip.com</a><a class="map" href="https://uri.amap.com/search?keyword=%E4%B8%8A%E6%B5%B7%20%E8%B1%AB%E5%9B%AD&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+
+<div class="spot"><b>上海之巅（上海中心）<span class="zh" lang="zh-CN">上海中心大厦 上海之巅观光厅</span></b><div><dl>
+<dt>時間</dt><dd>毎日 8:30〜22:00（最終入場21:30）</dd>
+<dt>料金</dt><dd>大人 <span class="num">¥180</span>・学生 ¥120（22歳まで・証明書が要る）</dd>
+<dt>予約</dt><dd>Trip.com で前日までに買うと少し安い。公式の小程序は中国の電話番号が要る。<b>パスポートの実物が必須</b></dd>
+<dt>コツ</dt><dd>17:00ごろに入ると、昼→夕焼け→夜景を全部見られる。晴れた日に</dd></dl>
+<div class="links"><a href="https://uk.trip.com/travel-guide/attraction/shanghai/shanghai-tower-24591219/" target="_blank" rel="noopener">Trip.com</a><a href="https://www.wanderinchina.com/destinations/shanghai/shanghai-tower/" target="_blank" rel="noopener">入り方の案内（英語）</a><a class="map" href="https://uri.amap.com/search?keyword=%E4%B8%8A%E6%B5%B7%E4%B8%AD%E5%BF%83%E5%A4%A7%E5%8E%A6%20%E4%B8%8A%E6%B5%B7%E4%B9%8B%E5%B7%85&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+
+<div class="spot"><b>武康路・安福路<span class="zh" lang="zh-CN">武康路 · 武康大楼 · 安福路</span></b><div><dl>
+<dt>時間</dt><dd>街歩き・無料。最寄り駅は<span class="chk">未確認</span>（地図で「武康大楼」を探す）</dd></dl>
+<div class="links"><a class="map" href="https://uri.amap.com/search?keyword=%E4%B8%8A%E6%B5%B7%20%E6%AD%A6%E5%BA%B7%E5%A4%A7%E6%A5%BC&callnative=1" target="_blank" rel="noopener">地図</a><a class="map" href="https://uri.amap.com/search?keyword=%E4%B8%8A%E6%B5%B7%20%E5%AE%89%E7%A6%8F%E8%B7%AF&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+</div></section>
+
+<section><div class="places">
+<div><h4>宿の候補（Trip.com に「どの国の人も泊まれる」と表示あり）</h4><ul>
+<li><b>大隠国際ユースホステル</b><span class="zh" lang="zh-CN">大隐国际青年旅舍(南京东路人民广场外滩店)</span><br>人民広場駅530m・外灘まで約800m。相部屋と専用バスつき個室。18〜60歳 <span class="num">一番安い</span><div class="links"><a href="https://uk.trip.com/hotels/shanghai-hotel-detail-83645195/dayin-international-youth-hostel" target="_blank" rel="noopener">Trip.com</a></div></li>
+<li><b>汉庭酒店 南京路步行街中心店</b><span class="zh" lang="zh-CN">汉庭酒店(上海南京路步行街中心店)</span><br>南京東路駅 約540m。大手チェーン <span class="num">平均 約¥760〜</span><div class="links"><a href="https://www.trip.com/hotels/shanghai-hotel-detail-5015764/hanting-hotel/" target="_blank" rel="noopener">Trip.com</a></div></li>
+<li><b>如家精选 外滩南京路步行街店</b><span class="zh" lang="zh-CN">如家精选酒店(上海外滩南京路步行街店)</span><br>南京東路駅180m・2025年に改装 <span class="num">平均 約¥900〜</span><div class="links"><a href="https://www.trip.com/hotels/shanghai-hotel-detail-428122/homeinn-plus-hotel" target="_blank" rel="noopener">Trip.com</a></div></li>
+</ul><p class="src">値段は Trip.com の平均の表示。12月の平日なら下がることもあります。日付を入れて確かめてください。</p></div>
+<div><h4>食べる店</h4><ul>
+<li><b>佳家湯包 黄河路店</b><span class="zh" lang="zh-CN">佳家汤包</span><br>蟹みそ入りの小籠包。人民広場の近く。7:30〜20:30 <span class="num">約¥40</span><div class="links"><a href="https://us.trip.com/restaurant/china/shanghai/detail/jia-jia-tang-bao-huang-he-road-11144394/" target="_blank" rel="noopener">Trip.com</a><a class="map" href="https://uri.amap.com/search?keyword=%E4%B8%8A%E6%B5%B7%20%E4%BD%B3%E5%AE%B6%E6%B1%A4%E5%8C%85%20%E9%BB%84%E6%B2%B3%E8%B7%AF&callnative=1" target="_blank" rel="noopener">地図</a></div></li>
+<li><b>南翔饅頭店 豫園店</b><span class="zh" lang="zh-CN">南翔馒头店</span><br>ミシュランのビブグルマン。1階の持ち帰りが安く、上の階ほど高い。10時半前が空いている <span class="num">¥30〜60</span><div class="links"><a href="https://guide.michelin.com/en/shanghai-municipality/shanghai/restaurant/nanxiang-steamed-bun-city-god-temple" target="_blank" rel="noopener">ミシュラン</a><a class="map" href="https://uri.amap.com/search?keyword=%E4%B8%8A%E6%B5%B7%20%E5%8D%97%E7%BF%94%E9%A6%92%E5%A4%B4%E5%BA%97%20%E8%B1%AB%E5%9B%AD&callnative=1" target="_blank" rel="noopener">地図</a></div></li>
+<li><b>大壺春 四川中路店</b><span class="zh" lang="zh-CN">大壶春</span><br>1932年創業の生煎。8:00〜21:00。古いブログの「云南南路」の店は引っ越した <span class="num">¥16〜25</span><div class="links"><a href="https://guide.michelin.com/en/shanghai-municipality/shanghai/restaurant/da-hu-chun-middle-sichuan-road" target="_blank" rel="noopener">ミシュラン</a><a class="map" href="https://uri.amap.com/search?keyword=%E4%B8%8A%E6%B5%B7%20%E5%A4%A7%E5%A3%B6%E6%98%A5%20%E5%9B%9B%E5%B7%9D%E4%B8%AD%E8%B7%AF&callnative=1" target="_blank" rel="noopener">地図</a></div></li>
+</ul></div>
+</div></section>
+
+<section><h4>冬の注意・最新情報</h4><ul class="warn">
+<li><b>夜の渡し船は东复线</b>。东金线は18:30で終わります。</li>
+<li><b>豫園は月曜休み</b>。月曜に着くなら豫園は2日目に。</li>
+<li>上海之巅はパスポートの実物が必要。</li>
+<li>12月31日の外灘は大混雑・規制がありうる。避けるのが無難。</li>
+</ul></section>
+<p class="src">出典：<a href="https://www.wanderinchina.com/transport/intercity/nanjing-shanghai/" target="_blank" rel="noopener">Wander in China 南京→上海（2026-10）</a> · <a href="https://www.travelchinaguide.com/china-trains/shanghai-hongqiao-railway-station-to-nanjing-road.htm" target="_blank" rel="noopener">虹橋駅→南京東路（2025-08）</a> · <a href="https://uk.trip.com/guide/attraction/shanghai-tower-tickets.html" target="_blank" rel="noopener">Trip.com 上海中心の券（2026-02）</a></p>
+</div></details>
+  </article>
+
+  <!-- 揚州 -->
+  <article class="plan" id="yangzhou" style="--scale:1200">
+    <div class="ticket">
+      <div><span class="st">南京南</span><span class="stjp">南京南駅／南京駅</span></div>
+      <div class="via"><b>約1時間</b><i></i>G・D・C列車</div>
+      <div><span class="st">扬州东</span><span class="stjp">揚州東駅／揚州駅</span></div>
+      <div class="fare"><b>¥40〜75</b><small>二等座・片道</small></div>
+    </div>
+    <header class="plan-head">
+      <h3><span class="stamp">一番安い</span>揚州<small lang="zh-CN">扬州</small></h3>
+      <div class="total"><span class="lbl">1泊2日の合計</span><b>¥580〜1,150</b><span class="yen">約1.2〜2.4万円</span></div>
+      <p class="hook">朝はお茶と点心、昼は湖の庭園、夜は銭湯。地元の人の暮らしにまざる、食べてくつろぐ旅です。</p>
+      <ul class="fit"><li>食べるのが好き</li><li>温まりたい</li><li>人混みが苦手</li></ul>
+    </header>
+    <ul class="acts">
+      <li class="act"><span class="seal">見</span><div><b>痩西湖</b><span class="zh" lang="zh-CN">瘦西湖</span><p>細長い湖に沿った庭園。橋と柳と楼閣が続く。12月は閑散期で安い。</p><span class="cost">12月は ¥30〜60 · 2〜3時間</span></div></li>
+      <li class="act"><span class="seal s-food">食</span><div><b>揚州の朝茶</b><span class="zh" lang="zh-CN">扬州早茶</span><p>朝にお茶を頼んで、包子や細切り豆腐を少しずつ。揚州の名物。</p><span class="cost">¥50〜100</span></div></li>
+      <li class="act"><span class="seal">体</span><div><b>揚州の銭湯</b><span class="zh" lang="zh-CN">扬州澡堂 搓澡</span><p>垢すりと足のケアは揚州の伝統の技。冬の夜にちょうどいい。</p><span class="cost">¥80〜200 · 2時間</span></div></li>
+      <li class="act"><span class="seal">歩</span><div><b>東関街</b><span class="zh" lang="zh-CN">东关街</span><p>古い通りの食べ歩き。運河の船着き場から続く町並み。</p><span class="cost">無料 · 1〜2時間</span></div></li>
+      <li class="act"><span class="seal">見</span><div><b>個園</b><span class="zh" lang="zh-CN">个园</span><p>竹と石で四季を表した庭。東関街のすぐ横。</p><span class="cost">冬は ¥30前後 · 1時間</span></div></li>
+      <li class="act"><span class="seal s-night">夜</span><div><b>古運河の夜</b><span class="zh" lang="zh-CN">古运河</span><p>2500年前に掘られた運河。夜はライトアップされる。</p><span class="cost">無料</span></div></li>
+    </ul>
+    <div class="split">
+      <div class="panel"><h4>1日の流れ（例）</h4>
+        <div class="days">
+          <div class="day"><h5>1日目</h5><ol>
+            <li><time>9:00</time>南京を出発</li>
+            <li><time>10:30</time>東関街と個園</li>
+            <li><time>12:30</time>昼ごはん（揚州チャーハン）</li>
+            <li><time>14:00</time>痩西湖</li>
+            <li><time>18:00</time>夕食のあと、銭湯でゆっくり</li>
+          </ol></div>
+          <div class="day"><h5>2日目</h5><ol>
+            <li><time>7:30</time>揚州の朝茶</li>
+            <li><time>10:00</time>古運河沿いを散歩</li>
+            <li><time>12:00</time>昼ごはん</li>
+            <li><time>13:30</time>揚州から南京へ</li>
+          </ol></div>
+        </div>
+      </div>
+      <div class="panel"><h4>お金の内訳（1人）</h4>
+        <div class="money">
+          <div class="m"><span>高鉄 往復</span><div class="bar" style="--lo:80;--hi:150"></div><span class="amt">¥80〜150</span></div>
+          <div class="m"><span>宿 1泊</span><div class="bar" style="--lo:250;--hi:400"></div><span class="amt">¥250〜400</span></div>
+          <div class="m"><span>入場・体験</span><div class="bar" style="--lo:70;--hi:300"></div><span class="amt">¥70〜300</span></div>
+          <div class="m"><span>食事</span><div class="bar" style="--lo:150;--hi:250"></div><span class="amt">¥150〜250</span></div>
+          <div class="m"><span>市内移動</span><div class="bar" style="--lo:30;--hi:50"></div><span class="amt">¥30〜50</span></div>
+        </div>
+        <p class="m-legend"><i class="k1"></i>節約した場合<i class="k2"></i>少しよくした場合</p>
+      </div>
+    </div>
+    <p class="note"><b>冬の注意</b>　朝茶の人気店は朝8時を過ぎると並びます。銭湯は店によって外国人の受付に慣れていないので、パスポートを持って行き、料金表を指さしで選ぶと安心です。</p>
+  <details class="deep" data-deep="yangzhou"><summary>くわしく調べた情報<small>リンク付き・2026-11-29 調べ</small></summary>
+<div class="deep-body">
+<section><h4>行き方</h4><ul class="go">
+<li><b>列車</b>：南京→揚州は高速列車が1日約58本、48〜76分、二等座 ¥34〜75。例（2025年の時刻）：D2855 南京南 6:16→扬州东 7:15、最終 D5517 南京南 20:48→扬州东 21:49。<a href="https://www.travelchinaguide.com/nanjing-to-yangzhou-trains.htm" target="_blank" rel="noopener">時刻の一覧（英語）</a></li>
+<li><b>家の近くから乗れる便</b>：<b>仙林駅から揚州東へ行く便がある</b>（例：D5459 仙林 11:50→扬州东 12:45）。12306 で出発駅を「仙林」にして探すと、南京南まで行かずに済む。</li>
+<li><b>着く駅</b>：南京南からは多くが「扬州东」、南京駅からは「扬州」に着く便もある。</li>
+<li><b>市内の移動</b>：<b>揚州には地下鉄が無い</b>。バス（¥1〜3・Alipay で払える）かタクシー（初乗り ¥7〜10）。揚州東駅から東関街あたりまでは約10km。観光バス「游3」が駅から个园などを通る。</li>
+</ul></section>
+
+<section><h4>スポットごとの時間・料金・予約</h4><div class="spots">
+<div class="spot"><b>痩西湖<span class="zh" lang="zh-CN">瘦西湖风景区</span></b><div><dl>
+<dt>料金</dt><dd><b>12月は閑散期で ¥30〜60</b>（前の資料の¥100〜120は古い値段）。前日に美团で買うと少し安い。船の定番コース ¥50</dd>
+<dt>時間</dt><dd>最終入場18:00ごろ。夜の部（¥120）を12月にやっているかは<span class="chk">未確認</span></dd>
+<dt>予約</dt><dd>公式の WeChat（「瘦西湖」で検索）、入口の窓口、携程でも買える。当日だけ有効</dd>
+<dt>コツ</dt><dd>冬は花と緑が少ないので、船に乗るか、个园・東関街と組み合わせる</dd></dl>
+<div class="links"><a href="https://m.yz.bendibao.com/jingdian/shouxihu/price/" target="_blank" rel="noopener">揚州本地宝 料金</a><a href="https://www.chinabound.cn/s/202605/06/WS69fae331498e36855033c4d7/slender-west-lake-yangzhou.html" target="_blank" rel="noopener">案内（英語・2026-05）</a><a class="map" href="https://uri.amap.com/search?keyword=%E6%89%AC%E5%B7%9E%20%E7%98%A6%E8%A5%BF%E6%B9%96%20%E5%8D%97%E9%97%A8&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+
+<div class="spot"><b>個園<span class="zh" lang="zh-CN">个园</span></b><div><dl>
+<dt>時間</dt><dd>昼 7:15〜17:45 ごろ（冬は早く閉まるという案内も）</dd>
+<dt>料金</dt><dd>閑散期 ¥30前後（確定ではない）</dd></dl>
+<div class="links"><a href="https://hk.trip.com/travel-guide/attraction/yangzhou/geyuan-garden-75735" target="_blank" rel="noopener">Trip.com</a><a class="map" href="https://uri.amap.com/search?keyword=%E6%89%AC%E5%B7%9E%20%E4%B8%AA%E5%9B%AD&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+
+<div class="spot"><b>何園（追加の候補）<span class="zh" lang="zh-CN">何园</span></b><div><dl>
+<dt>時間・料金</dt><dd>7:30〜18:00（発売17:30まで）・¥30前後。洋館と回廊が混ざった清の末の庭</dd></dl>
+<div class="links"><a href="https://nz.trip.com/travel-guide/attraction/yangzhou/ho-family-garden-75736" target="_blank" rel="noopener">Trip.com</a><a class="map" href="https://uri.amap.com/search?keyword=%E6%89%AC%E5%B7%9E%20%E4%BD%95%E5%9B%AD&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+
+<div class="spot"><b>東関街<span class="zh" lang="zh-CN">东关街 · 东关古渡</span></b><div><dl>
+<dt>時間</dt><dd>通りはいつでも・無料。夕方〜夜、川沿いの明かりがつく頃がきれい</dd></dl>
+<div class="links"><a class="map" href="https://uri.amap.com/search?keyword=%E6%89%AC%E5%B7%9E%20%E4%B8%9C%E5%85%B3%E8%A1%97&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+
+<div class="spot"><b>古運河の水上バス（新しい）<span class="zh" lang="zh-CN">古运河 水上巴士</span></b><div><dl>
+<dt>中身</dt><dd>2026年10月に始まった。B線：东关古渡⇄三湾公園 片道約40分・¥20（东关古渡発 8:30〜16:00）。A線：瓜洲古渡まで 片道¥40・往復¥50</dd>
+<dt>注意</dt><dd>昼の便だけ。12月も走るかは<span class="chk">未確認</span></dd></dl>
+<div class="links"><a href="https://www.yzwb.net/news/jiangsu/202610/t20261008_400602.html" target="_blank" rel="noopener">揚子晩報の記事（2026-10）</a><a class="map" href="https://uri.amap.com/search?keyword=%E6%89%AC%E5%B7%9E%20%E4%B8%9C%E5%85%B3%E5%8F%A4%E6%B8%A1&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+
+<div class="spot"><b>揚州の銭湯<span class="zh" lang="zh-CN">扬州澡堂 · 搓背 · 修脚</span></b><div><dl>
+<dt>中身</dt><dd>「朝は皮包水（お茶）、夜は水包皮（お風呂）」の町。名の挙がる老舗＝<span lang="zh-CN">永宁泉浴室</span>・<span lang="zh-CN">双桂泉浴室</span>など</dd>
+<dt>料金</dt><dd><span class="chk">未確認</span>（口コミサイトが開けず）。入る前に「最低いくら？夜は追加？」を聞く</dd></dl>
+<div class="links"><a href="https://m.maigoo.com/top/446044.html" target="_blank" rel="noopener">揚州の銭湯ランキング（参考）</a><a class="map" href="https://uri.amap.com/search?keyword=%E6%89%AC%E5%B7%9E%20%E6%B0%B8%E5%AE%81%E6%B3%89%E6%B5%B4%E5%AE%A4&callnative=1" target="_blank" rel="noopener">地図</a><a class="map" href="https://uri.amap.com/search?keyword=%E6%89%AC%E5%B7%9E%20%E5%8F%8C%E6%A1%82%E6%B3%89%E6%B5%B4%E5%AE%A4&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+</div></section>
+
+<section><div class="places">
+<div><h4>宿の候補（Trip.com に「どの国の人も泊まれる」と表示あり）</h4><ul>
+<li><b>全季酒店 扬州東関街店</b><span class="zh" lang="zh-CN">全季酒店(扬州东关街店)</span><br>个园 700m・東関街 1.4km。評価9.7 <span class="num">約¥390〜</span><div class="links"><a href="https://uk.trip.com/hotels/yangzhou-hotel-detail-912977/ji-hotel-yangzhou-ge-garden" target="_blank" rel="noopener">Trip.com</a></div></li>
+<li><b>和颐酒店 瘦西湖東関街店</b><span class="zh" lang="zh-CN">和颐酒店(扬州瘦西湖东关街店)</span><br>瘦西湖 2.0km。チェックアウト14時でゆっくりできる <span class="num">約¥370〜</span><div class="links"><a href="https://uk.trip.com/hotels/yangzhou-hotel-detail-17278104/yitel-hotel-yangzhou-slender-west-lake-dongguan-street" target="_blank" rel="noopener">Trip.com</a></div></li>
+<li><b>运河晶典酒店 東関街店</b><span class="zh" lang="zh-CN">运河晶典酒店(扬州东关街店)</span><br>運河の近く。東関街 2.9km <span class="num">約¥400〜</span><div class="links"><a href="https://uk.trip.com/hotels/yangzhou-hotel-detail-15329501/yunhe-jingdian-hotel" target="_blank" rel="noopener">Trip.com</a></div></li>
+</ul></div>
+<div><h4>朝茶の店</h4><ul>
+<li><b>冶春茶社 御馬頭店</b><span class="zh" lang="zh-CN">冶春茶社(御马头店)</span><br>蟹みその湯包・細切り豆腐（<span lang="zh-CN">烫干丝</span>）。川沿い・瘦西湖の近く。<b>週末7〜9時は大行列、平日8時前がよい</b> <span class="num">¥82〜86</span><div class="links"><a href="https://sa.trip.com/restaurant/yangzhou-12-detail/yechun-teahouse-10560438.html" target="_blank" rel="noopener">Trip.com</a><a class="map" href="https://uri.amap.com/search?keyword=%E6%89%AC%E5%B7%9E%20%E5%86%B6%E6%98%A5%E8%8C%B6%E7%A4%BE%20%E5%BE%A1%E9%A9%AC%E5%A4%B4&callnative=1" target="_blank" rel="noopener">地図</a></div></li>
+<li><b>富春茶社</b><span class="zh" lang="zh-CN">富春茶社(国庆路店)</span><br>1885年創業の老舗。三丁包・千层油糕。6:30〜13:30／15:30〜19:30 <span class="num">¥60〜70</span><div class="links"><a href="https://uk.trip.com/travel-guide/foods/Yangzhou-12-restaurant/FUCHUN-10560435" target="_blank" rel="noopener">Trip.com</a><a class="map" href="https://uri.amap.com/search?keyword=%E6%89%AC%E5%B7%9E%20%E5%AF%8C%E6%98%A5%E8%8C%B6%E7%A4%BE%20%E5%BE%97%E8%83%9C%E6%A1%A5&callnative=1" target="_blank" rel="noopener">地図</a></div></li>
+<li><b>皮包水茶社 望月路店</b><span class="zh" lang="zh-CN">皮包水茶社</span><br>湯包・揚州チャーハン。朝6:00から <span class="num">予算は未確認</span><div class="links"><a href="https://uk.trip.com/restaurant/china/yangzhou/detail/Pi%20bao%20shui%20cha%20she-25038758" target="_blank" rel="noopener">Trip.com</a><a class="map" href="https://uri.amap.com/search?keyword=%E6%89%AC%E5%B7%9E%20%E7%9A%AE%E5%8C%85%E6%B0%B4%E8%8C%B6%E7%A4%BE%20%E6%9C%9B%E6%9C%88%E8%B7%AF&callnative=1" target="_blank" rel="noopener">地図</a></div></li>
+</ul></div>
+</div></section>
+
+<section><h4>冬の注意・最新情報</h4><ul class="warn">
+<li>12月の瘦西湖は安いぶん花は少ない。船と庭園めぐりで楽しむ。</li>
+<li>冶春の朝茶は週末の朝が大行列。平日の8時前に。</li>
+<li>地下鉄が無いので、移動はタクシー（DiDi）が楽。</li>
+</ul></section>
+<p class="src">出典：<a href="https://www.travelchinaguide.com/nanjing-to-yangzhou-trains.htm" target="_blank" rel="noopener">Travel China Guide 南京→揚州（2025-08）</a> · <a href="https://www.milehacker.com/travel/china/jiangsu/yangzhou/getting-around-yangzhou-public-transport-taxis-car/" target="_blank" rel="noopener">揚州の市内移動</a> · <a href="https://m.yz.bendibao.com/jingdian/shouxihu/price/" target="_blank" rel="noopener">揚州本地宝</a></p>
+</div></details>
+  </article>
+
+  <!-- 黄山 -->
+  <article class="plan" id="huangshan" style="--scale:1400">
+    <div class="ticket">
+      <div><span class="st">南京南</span><span class="stjp">南京南駅</span></div>
+      <div class="via"><b>最速1時間57分</b><i></i>G列車</div>
+      <div><span class="st">黄山北</span><span class="stjp">黄山北駅</span></div>
+      <div class="fare"><b>¥141〜155</b><small>二等座・片道</small></div>
+    </div>
+    <header class="plan-head">
+      <h3><span class="stamp">冬の絶景</span>黄山<small lang="zh-CN">黄山</small></h3>
+      <div class="total"><span class="lbl">1泊2日の合計</span><b>¥960〜2,390</b><span class="yen">約2.0〜5.0万円</span></div>
+      <p class="hook">霧氷と雲海。冬の黄山は水墨画そのものです。早起きと体力が条件ですが、5か所の中で一番「来てよかった」と思える景色です。</p>
+      <ul class="fit"><li>山と景色が好き</li><li>体力に自信がある</li><li>寒さは平気</li></ul>
+    </header>
+    <ul class="acts">
+      <li class="act"><span class="seal">見</span><div><b>雲海と霧氷</b><span class="zh" lang="zh-CN">云海 / 雾凇</span><p>木の枝が白く凍る霧氷は冬だけ。晴れた朝は雲の海が広がる。</p><span class="cost">入山 ¥190（12/1〜19）· 20日から割引の見込み</span></div></li>
+      <li class="act"><span class="seal">見</span><div><b>山頂の日の出</b><span class="zh" lang="zh-CN">光明顶 / 始信峰</span><p>山の上に泊まった人だけが見られる。冬の日の出は7時前。</p><span class="cost">山頂に泊まる場合</span></div></li>
+      <li class="act"><span class="seal">歩</span><div><b>北海〜光明頂の尾根歩き</b><span class="zh" lang="zh-CN">始信峰 / 北海 / 光明顶</span><p>奇岩と松の間の石段。西海大峡谷は12月1日から冬の閉鎖で行けないので、こちらを歩く。</p><span class="cost">無料（歩き）· 3時間</span></div></li>
+      <li class="act"><span class="seal">体</span><div><b>ロープウェイ</b><span class="zh" lang="zh-CN">云谷索道 / 玉屏索道</span><p>上りと下りで別の線を使うと、両側の景色が見られる。</p><span class="cost">片道 ¥80〜90（12/1〜19）</span></div></li>
+      <li class="act"><span class="seal s-night">夜</span><div><b>夕焼けと星空</b><span class="zh" lang="zh-CN">光明顶</span><p>山頂のホテルの近くで、空気が澄んだ冬の夕焼けと星。</p><span class="cost">山頂に泊まる場合</span></div></li>
+      <li class="act"><span class="seal s-food">食</span><div><b>徽州料理</b><span class="zh" lang="zh-CN">臭鳜鱼 / 毛豆腐</span><p>発酵させた魚の煮込みが名物。においは強いが味はやさしい。</p><span class="cost">¥80〜150（麓の店で）</span></div></li>
+    </ul>
+    <div class="split">
+      <div class="panel"><h4>1日の流れ（例・山頂に泊まる）</h4>
+        <div class="days">
+          <div class="day"><h5>1日目</h5><ol>
+            <li><time>8:00</time>南京南駅を出発（9:57 黄山北着）</li>
+            <li><time>10:15</time>駅前からバスで麓の湯口へ（約1時間）</li>
+            <li><time>12:30</time>雲谷ロープウェイで上へ</li>
+            <li><time>13:30</time>始信峰・北海を歩く</li>
+            <li><time>16:30</time>山頂のホテルへ。夕焼け</li>
+          </ol></div>
+          <div class="day"><h5>2日目</h5><ol>
+            <li><time>6:30</time>日の出と雲海</li>
+            <li><time>8:00</time>光明頂から玉屏側へ歩く</li>
+            <li><time>11:30</time>玉屏ロープウェイで下山</li>
+            <li><time>14:30</time>湯口から黄山北駅へ</li>
+            <li><time>16:00</time>黄山北から南京へ（18時ごろ着）</li>
+          </ol></div>
+        </div>
+      </div>
+      <div class="panel"><h4>お金の内訳（1人）</h4>
+        <div class="money">
+          <div class="m"><span>高鉄＋バス</span><div class="bar" style="--lo:330;--hi:390"></div><span class="amt">¥330〜390</span></div>
+          <div class="m"><span>宿 1泊</span><div class="bar" style="--lo:150;--hi:1300"></div><span class="amt">¥150〜1,300（麓〜山頂）</span></div>
+          <div class="m"><span>入山・索道・シャトル</span><div class="bar" style="--lo:330;--hi:400"></div><span class="amt">¥330〜400</span></div>
+          <div class="m"><span>食事</span><div class="bar" style="--lo:150;--hi:300"></div><span class="amt">¥150〜300</span></div>
+        </div>
+        <p class="m-legend"><i class="k1"></i>節約した場合<i class="k2"></i>少しよくした場合</p>
+      </div>
+    </div>
+    <p class="note"><b>冬の注意</b>　<b>西海大峡谷・天都峰は12月1日から冬の閉鎖</b>で行けません。山頂の12月は平均で最低−3℃、寒い朝はもっと下がり、石段が凍ります。靴に付ける簡易の滑り止め（<span lang="zh-CN">冰爪</span>）を持って行ってください。雪や強風の日はロープウェイが止まることがあります。チケットは窓口がなく、「黄山旅游官方平台」の小程序で予約します。山頂のホテルは高いので、麓の湯口に泊まって日帰りで登る手もあります（日の出は見られません）。</p>
+  <details class="deep" data-deep="huangshan"><summary>くわしく調べた情報<small>リンク付き・2026-11-29 調べ</small></summary>
+<div class="deep-body">
+<section><h4>行き方（3回乗り継ぐ）</h4><ul class="go">
+<li><b>① 南京南→黄山北（高鉄）</b>：最速は約1時間53分〜。ただし<b>4時間以上かかる遠回りの便も混ざっている</b>（例：G7313 は4時間38分）。必ず「所要2時間前後」の便を選ぶ。例：G1489 南京南 8:00→黄山北 9:57。<a href="https://www.travelchinaguide.com/china-trains/nanjing-huangshan.htm" target="_blank" rel="noopener">時刻の一覧（英語・2026-07）</a></li>
+<li><b>② 黄山北駅→汤口（麓の町）</b>：駅を出て右へ約200mの「<span lang="zh-CN">黄山旅游客运中心</span>」からバス。<span class="num">¥30〜33</span>・45〜55分・6:55〜18:00ごろ、20〜30分おき。<a href="https://www.hsly.com/guides/huangshan-north-station-scenic-area-transportation/" target="_blank" rel="noopener">乗り方の案内（2026-11）</a></li>
+<li><b>③ 汤口→ロープウェイ乗り場</b>：景区のシャトルバス 片道 <span class="num">¥19</span>（往復¥38）。タクシーは入れないので必ず乗る。12月〜3月4日は 上り 7:40〜16:00／下り 8:10〜17:10。</li>
+<li><b>1日目の目安</b>：8時の便→10時前に黄山北→11時ごろ汤口→正午すぎに山の上。</li>
+</ul></section>
+
+<section><h4>入山・ロープウェイ（2026年12月）</h4><div class="spots">
+<div class="spot"><b>入山券<span class="zh" lang="zh-CN">黄山风景区门票</span></b><div><dl>
+<dt>料金</dt><dd><b>12月1日〜19日は冬の割引なし ¥190</b>。前の冬は12月20日から ¥150 に下がった（今年の冬の料金は12月中旬に発表の見込み）</dd>
+<dt>時間</dt><dd>8:00〜16:40。<b>歩いて登る入口は15:00で締め切り</b></dd>
+<dt>予約</dt><dd>窓口なし。小程序「<span lang="zh-CN">黄山旅游官方平台</span>」で実名予約（中国の電話番号が要ることが多い）。Trip.com でも買える。パスポートの実物を持って行く</dd>
+<dt>3日券</dt><dd>1枚で3日間出入りできる。山頂に1泊なら1枚で足りる</dd>
+<dt>学生</dt><dd>学生証で半額の決まりあり。留学生の学生証で使えるかは<span class="chk">未確認</span>。学生証を持って行って聞く</dd></dl>
+<div class="links"><a href="https://m.gmw.cn/2025-12/19/content_1304270257.htm" target="_blank" rel="noopener">料金の公式発表（2025-12）</a><a href="https://www.sohu.com/a/992925783_121123826" target="_blank" rel="noopener">冬の開いている時間</a><a class="map" href="https://uri.amap.com/search?keyword=%E9%BB%84%E5%B1%B1%E9%A3%8E%E6%99%AF%E5%8C%BA%20%E6%B1%A4%E5%8F%A3%E6%8D%A2%E4%B9%98%E4%B8%AD%E5%BF%83&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+
+<div class="spot"><b>ロープウェイ<span class="zh" lang="zh-CN">云谷索道 · 玉屏索道 · 太平索道</span></b><div><dl>
+<dt>料金</dt><dd>12/1〜19：云谷・太平 <span class="num">¥80</span>、玉屏 <span class="num">¥90</span>（前の冬は20日から ¥65・¥75）</dd>
+<dt>時間</dt><dd>8:00〜16:40</dd>
+<dt>回り方</dt><dd>云谷で上がる→始信峰・北海・光明頂→山頂に泊まる→翌日 迎客松のほうへ歩いて玉屏で下りる</dd></dl>
+<div class="links"><a href="https://www.hsly.com/guides/huangshan-four-cableways-guide/" target="_blank" rel="noopener">ロープウェイの案内</a><a href="https://www.hsly.com/guides/huangshan-two-day-itinerary/" target="_blank" rel="noopener">2日間の回り方</a><a class="map" href="https://uri.amap.com/search?keyword=%E9%BB%84%E5%B1%B1%20%E4%BA%91%E8%B0%B7%E7%B4%A2%E9%81%93&callnative=1" target="_blank" rel="noopener">地図</a><a class="map" href="https://uri.amap.com/search?keyword=%E9%BB%84%E5%B1%B1%20%E7%8E%89%E5%B1%8F%E7%B4%A2%E9%81%93&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+
+<div class="spot"><b>12月に閉まる所<span class="zh" lang="zh-CN">西海大峡谷 · 天都峰 · 莲花峰</span></b><div><dl>
+<dt>中身</dt><dd><b>2026年12月1日から西海大峡谷と天都峰は冬の維持期で閉鎖</b>、莲花峰も休み中。西大門のエリアも閉まる。毎年冬は閉まる</dd>
+<dt>開いている</dt><dd>光明頂・始信峰・北海・迎客松のあたりは閉鎖の対象外</dd>
+<dt>当日の状況</dt><dd>問い合わせ 0559-2590999</dd></dl>
+<div class="links"><a href="https://www.thepaper.cn/newsDetail_forward_34577714" target="_blank" rel="noopener">閉鎖のお知らせ（2026-11-27）</a></div></div></div>
+</div></section>
+
+<section><div class="places">
+<div><h4>山頂の宿（Trip.com に「どの国の人も泊まれる」と表示あり）</h4><ul>
+<li><b>黄山白雲賓館</b><span class="zh" lang="zh-CN">黄山白云宾馆</span><br>天海エリア・光明頂まで約360m。日の出に行きやすい。男性専用の相部屋もある <span class="num">約¥1,300〜</span><div class="links"><a href="https://uk.trip.com/hotels/huangshan-city-hotel-detail-434484/hotel/" target="_blank" rel="noopener">Trip.com</a></div></li>
+<li><b>黄山獅林大酒店</b><span class="zh" lang="zh-CN">黄山狮林大酒店</span><br>北海・始信峰に近い <span class="num">約¥650〜（小さい部屋）</span><div class="links"><a href="https://uk.trip.com/hotels/huangshan-city-hotel-detail-432641/hotel/" target="_blank" rel="noopener">Trip.com</a></div></li>
+<li><b>黄山雲麓北海賓館</b><span class="zh" lang="zh-CN">黄山雲麓北海宾馆</span><br>2025年開業の5つ星・北海 <span class="num">約¥2,000〜</span><div class="links"><a href="https://uk.trip.com/hotels/huangshan-city-hotel-detail-131946275/hotel/" target="_blank" rel="noopener">Trip.com</a></div></li>
+</ul><p class="src">山の上は荷物を人が担いで運ぶので、宿も食事も高めです。値段は 11/30〜12/6 で検索したときの「〜から」の表示。</p></div>
+<div><h4>食べる所</h4><ul>
+<li><b>山頂のホテルのレストラン</b><br>ビュッフェなど。水1本 約¥10 <span class="num">¥50〜150</span><div class="links"><a href="https://www.gochinatravel.org/en/huangshan/mount-huangshan" target="_blank" rel="noopener">案内（英語・2026-10）</a></div></li>
+<li><b>汤口の徽州料理の店</b><span class="zh" lang="zh-CN">小厨王徽菜 · 朴食徽菜 など</span><br>臭鳜鱼・毛豆腐。口コミの平均は1人¥70〜80。今も営業しているかは<span class="chk">未確認</span>。現地で大众点评を見て選ぶのが確実<div class="links"><a class="map" href="https://uri.amap.com/search?keyword=%E6%B1%A4%E5%8F%A3%E9%95%87%20%E5%B0%8F%E5%8E%A8%E7%8E%8B%E5%BE%BD%E8%8F%9C&callnative=1" target="_blank" rel="noopener">地図</a><a class="map" href="https://uri.amap.com/search?keyword=%E6%B1%A4%E5%8F%A3%E9%95%87%20%E6%9C%B4%E9%A3%9F%E5%BE%BD%E8%8F%9C&callnative=1" target="_blank" rel="noopener">地図</a></div></li>
+</ul></div>
+</div></section>
+
+<section><h4>冬の注意・最新情報</h4><ul class="warn">
+<li><b>西海大峡谷・天都峰は12月は行けません</b>。前の資料の予定から外しました。</li>
+<li><b>12月20日より前は割引なし</b>（入山¥190・索道¥80〜90）。20日以降は前の冬なら¥150・¥65〜75。</li>
+<li>山頂（標高1,840m）の12月は、平均の最高3℃・最低−3℃。12月は雪の日が平均6日ほど。日の出待ちはダウン・手袋・帽子・カイロ。</li>
+<li>歩いて登る入口は15:00締め切り。雪の日は運休・閉鎖がありうる。</li>
+</ul></section>
+<p class="src">出典：<a href="https://m.thepaper.cn/newsDetail_forward_32212431" target="_blank" rel="noopener">黄山市人民政府 料金政策（2025-12）</a> · <a href="https://www.thepaper.cn/newsDetail_forward_34577714" target="_blank" rel="noopener">冬の閉鎖の公告（2026-11）</a> · <a href="https://www.hsly.com/guides/huangshan-north-station-scenic-area-transportation/" target="_blank" rel="noopener">黄山北駅からの交通（2026-11）</a> · <a href="https://en.wikipedia.org/wiki/Mount_Huang" target="_blank" rel="noopener">山頂の気候の平年値（Wikipedia）</a></p>
+</div></details>
+  </article>
+</section>
+
+<!-- ================= 温泉つきの1泊 ================= -->
+<section class="part" id="onsen">
+  <h2>温泉つきの1泊</h2>
+  <p class="sub">温泉やお風呂に入れる宿に泊まる1泊2日を4つ。家から一番近いのは、隣の马群駅から地下鉄で行ける汤山です。</p>
+
+  <div class="block">
+    <h3>中国の温泉は、入り方が3つ</h3>
+    <p class="cap">日本と同じつもりで行くと戸惑うところです。誰かと一緒に入りたいなら、1か2を選びます。</p>
+    <div class="ways">
+      <div class="way"><span class="who">男女一緒に入れる</span><b>1　水着で入る大温泉</b><span class="zh" lang="zh-CN">温泉度假区 · 露天泡池</span><p>中国の温泉施設はこれが基本です。プールのように水着で入り、湯船が何十もある。<b>水着は持って行く</b>（現地で買うと高い）。</p></div>
+      <div class="way"><span class="who">2人・家族だけで入れる</span><b>2　部屋に付いた専用の湯船</b><span class="zh" lang="zh-CN">私汤 · 客房带私汤</span><p>部屋のベランダや庭に、自分たち専用の湯船がある。水着は要らない。値段は高め。予約のとき「私汤」の付いた部屋を選ぶ。</p></div>
+      <div class="way"><span class="who">男女別</span><b>3　日本式の大浴場</b><span class="zh" lang="zh-CN">日式大浴场 · 极乐汤</span><p>日本の温泉と同じで、裸で入る男女別のお風呂。上海の極楽湯（日本の会社）など。休憩所は館内着で一緒に過ごせる。</p></div>
+    </div>
+  </div>
+
+  <div class="block">
+    <h3>家から宿まで</h3>
+    <p class="cap">金马路の家を出てから宿に着くまでの、乗り換えを含めた時間のおおよそです。</p>
+    <div class="board" style="--min:0;--max:240">
+      <div class="row"><span class="name"><a href="#tangshan">汤山</a></span><div class="track"><span class="rng" style="--a:50;--b:70"></span></div><span class="val num">約1時間</span></div>
+      <div class="row"><span class="name"><a href="#tianmuhu">天目湖</a></span><div class="track"><span class="rng" style="--a:110;--b:150"></span></div><span class="val num">約2時間〜2時間半</span></div>
+      <div class="row"><span class="name"><a href="#gokurakuyu">上海</a></span><div class="track"><span class="rng" style="--a:180;--b:220"></span></div><span class="val num">約3〜3.5時間</span></div>
+      <div class="row"><span class="name"><a href="#tangkou">黄山</a></span><div class="track"><span class="rng" style="--a:220;--b:240"></span></div><span class="val num">約4時間</span></div>
+      <div class="axis"><span></span><div class="ticks"><span style="left:0">0</span><span style="left:25%">1時間</span><span style="left:50%">2時間</span><span style="left:75%">3時間</span><span style="left:100%">4時間</span></div><span></span></div>
+    </div>
+  </div>
+
+  <div class="block">
+    <h3>どの入り方ができるか</h3>
+    <div class="has">
+      <table>
+        <thead><tr><th>行き先</th><th>1 水着の大温泉</th><th>2 部屋の専用湯船</th><th>3 男女別の大浴場</th><th>1人1部屋の合計</th></tr></thead>
+        <tbody>
+          <tr><td><a href="#tangshan">汤山</a></td><td class="y">できる</td><td class="y">できる（選び放題）</td><td class="n">一部</td><td class="num">¥570〜2,060</td></tr>
+          <tr><td><a href="#tianmuhu">天目湖</a></td><td class="y">できる（竹林の露天）</td><td class="y">一部の部屋</td><td class="n">—</td><td class="num">¥1,350〜2,220</td></tr>
+          <tr><td><a href="#tangkou">黄山</a></td><td class="n">—</td><td class="y">できる</td><td class="n">—</td><td class="num">¥1,680〜2,610</td></tr>
+          <tr><td><a href="#gokurakuyu">上海</a></td><td class="n">一部</td><td class="n">一部の部屋</td><td class="y">できる</td><td class="num">¥830〜1,760</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- 汤山 -->
+  <article class="plan" id="tangshan" style="--scale:1600">
+    <div class="ticket">
+      <div><span class="st">马群</span><span class="stjp">馬群駅（家の隣の駅）</span></div>
+      <div class="via"><b>約30分</b><i></i>地下鉄S6</div>
+      <div><span class="st">汤山</span><span class="stjp">湯山駅</span></div>
+      <div class="fare"><b>¥5前後</b><small>片道・高鉄は使わない</small></div>
+    </div>
+    <header class="plan-head">
+      <h3><span class="stamp">一番近い</span>汤山温泉<small lang="zh-CN">汤山温泉</small></h3>
+      <div class="total"><span class="lbl">1泊2日の合計</span><b>¥570〜2,060</b><span class="yen">約1.2〜4.3万円</span></div>
+      <p class="pair">2人で1部屋なら1人 ¥420〜1,310</p>
+      <p class="hook">南京の温泉地。家の隣の駅から地下鉄1本で行けるので、移動に疲れません。部屋に湯船の付いた宿がたくさんあり、値段も幅広く選べます。</p>
+      <ul class="fit"><li>移動は少なくしたい</li><li>とにかく温泉でゆっくり</li><li>宿を選びたい</li></ul>
+    </header>
+    <ul class="acts">
+      <li class="act"><span class="seal">体</span><div><b>部屋に湯船の付いた宿</b><span class="zh" lang="zh-CN">私汤房</span><p>ベランダや庭に専用の湯船。チェックインしたら、好きな時間に何度でも入れる。</p><span class="cost">1室 ¥600〜1,500</span></div></li>
+      <li class="act"><span class="seal">体</span><div><b>大きな温泉施設</b><span class="zh" lang="zh-CN">汤山一号温泉 / 涵田·臻温泉</span><p>屋外にいくつもの湯船。宿に湯船が無いときや、節約したいときはこちら。水着を持って行く。無料の足湯（金乌温泉公园）もある。</p><span class="cost">¥128〜158 · 足湯は無料</span></div></li>
+      <li class="act"><span class="seal">見</span><div><b>石切り場の跡の庭園</b><span class="zh" lang="zh-CN">江苏园博园</span><p>石灰岩を掘った跡の崖を、そのまま庭と建物にした大きな公園。金马路から4号線で「孟北」まで乗り換えなし約11分。</p><span class="cost">エリアにより無料〜有料 · 2〜3時間</span></div></li>
+      <li class="act"><span class="seal">見</span><div><b>作りかけの巨大な石碑</b><span class="zh" lang="zh-CN">阳山碑材</span><p>明の皇帝が作らせ、大きすぎて運べず山に残された石碑。</p><span class="cost">¥39前後 · 1時間</span></div></li>
+      <li class="act"><span class="seal s-food">食</span><div><b>温泉卵と鶏のスープ</b><span class="zh" lang="zh-CN">温泉蛋 / 土鸡汤</span><p>温泉のお湯で作る卵と、地元の鶏をじっくり煮たスープ。</p><span class="cost">¥50〜120</span></div></li>
+      <li class="act"><span class="seal s-night">夜</span><div><b>夜の湯</b><span class="zh" lang="zh-CN">夜泡</span><p>冬の冷たい空気の中で、部屋の湯船に浸かる。これが一番の目的。</p><span class="cost">宿代に込み</span></div></li>
+    </ul>
+    <div class="split">
+      <div class="panel"><h4>1日の流れ（例）</h4>
+        <div class="days">
+          <div class="day"><h5>1日目</h5><ol>
+            <li><time>11:00</time>马群駅から地下鉄S6で汤山へ</li>
+            <li><time>12:00</time>昼ごはん（鶏のスープ）</li>
+            <li><time>13:30</time>园博园の崖の庭園を歩く</li>
+            <li><time>15:00</time>宿にチェックイン。まず1回入る</li>
+            <li><time>18:00</time>夕食のあと、夜の湯</li>
+          </ol></div>
+          <div class="day"><h5>2日目</h5><ol>
+            <li><time>7:30</time>朝の湯</li>
+            <li><time>10:00</time>阳山碑材</li>
+            <li><time>12:00</time>チェックアウト・昼ごはん</li>
+            <li><time>13:30</time>S6で家へ（14:30ごろ着）</li>
+          </ol></div>
+        </div>
+      </div>
+      <div class="panel"><h4>泊まる宿の候補</h4>
+        <ul class="cands">
+          <li><span>全部屋に私汤（24時間・天然の温泉）。汤山駅から約1.3km<span class="zh" lang="zh-CN">南京汤山一品温泉酒店</span></span><span class="num">¥700〜1,200</span></li>
+          <li><span>私汤付きのスイートあり。前日に電話連絡が要る<span class="zh" lang="zh-CN">南京威斯汀温泉度假酒店</span></span><span class="num">約¥1,415〜</span></li>
+          <li><span>ご褒美なら：崖の上・全部屋ベランダに本物の温泉<span class="zh" lang="zh-CN">南京园博园悦榕庄</span></span><span class="num">約¥5,000〜（表示）</span></li>
+        </ul>
+        <h4 style="margin-top:var(--sp-5)">お金の内訳（1人1部屋）</h4>
+        <div class="money">
+          <div class="m"><span>地下鉄・車</span><div class="bar" style="--lo:20;--hi:60"></div><span class="amt">¥20〜60</span></div>
+          <div class="m"><span>宿 1泊</span><div class="bar" style="--lo:300;--hi:1500"></div><span class="amt">¥300〜1,500（普通の宿〜私汤付き）</span></div>
+          <div class="m"><span>温泉・入場</span><div class="bar" style="--lo:100;--hi:200"></div><span class="amt">¥100〜200</span></div>
+          <div class="m"><span>食事</span><div class="bar" style="--lo:150;--hi:300"></div><span class="amt">¥150〜300</span></div>
+        </div>
+        <p class="m-legend"><i class="k1"></i>節約した場合<i class="k2"></i>少しよくした場合</p>
+      </div>
+    </div>
+    <p class="note"><b>選び方</b>　節約するなら「普通のホテル＋水着の大温泉」、ゆっくりするなら「私汤付きの部屋」。私汤は<b>本物の温泉のお湯か</b>（<span lang="zh-CN">真温泉</span>）、<b>部屋の中か別の建物か</b>を予約前に確かめてください。颐尚温泉は休業中（再開未定）なので外しています。12月の週末は満室になりやすいので早めに予約を。</p>
+  <details class="deep" data-deep="tangshan"><summary>くわしく調べた情報<small>リンク付き・2026-11-29 調べ</small></summary>
+<div class="deep-body">
+<section><h4>行き方</h4><ul class="go">
+<li><b>汤山の町・汤山一品へ</b>：金马路→2号線で隣の马群→<b>S6（句容方面）で「汤山」まで約19分</b>。马群の始発6:00・終電23:00。</li>
+<li><b>帰りの終電に注意</b>：汤山発の最終は <b>22:26</b>。温泉が22時まで開いていても、日帰りだと間に合わないことがある。</li>
+<li><b>近道（新しく分かった）</b>：金马路には<b>4号線も通っている</b>。乗り換えなしで「孟北」まで約11分。園博園・ウェスティン（孟北から約4km）・悦榕庄のほうへはこちらが近い。孟北からはタクシー（料金は<span class="chk">未確認</span>）。</li>
+<li><b>紫清湖へ</b>：S6「南京猿人洞」駅からタクシー（約3.2km）。</li>
+<li><a href="https://www.metroman.cn/cities/nanjing/stations/tangshan" target="_blank" rel="noopener">汤山駅の時刻（metroman）</a> · <a href="https://www.metroman.cn/cities/nanjing/stations/mengbei" target="_blank" rel="noopener">孟北駅の時刻</a></li>
+</ul></section>
+
+<section><h4>温泉・見どころの時間・料金</h4><div class="spots">
+<div class="spot"><b>汤山一号温泉<span class="zh" lang="zh-CN">汤山一号温泉度假区</span></b><div><dl>
+<dt>時間</dt><dd>平日 10:00〜22:00・土日 9:30〜22:00（21:00ごろ入場終わり）</dd>
+<dt>料金</dt><dd>大人 <span class="num">¥128</span>・入場＋ビュッフェ ¥178（2025-09）</dd>
+<dt>水着</dt><dd>決まりは<span class="chk">未確認</span>。中国の大温泉はふつう水着なので持って行く</dd></dl>
+<div class="links"><a href="https://www.dahepiao.com/lvyounews1/20250927532046.html" target="_blank" rel="noopener">料金と時間（中国語）</a><a class="map" href="https://uri.amap.com/search?keyword=%E5%8D%97%E4%BA%AC%20%E6%B1%A4%E5%B1%B1%E4%B8%80%E5%8F%B7%E6%B8%A9%E6%B3%89&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+
+<div class="spot"><b>涵田・臻温泉<span class="zh" lang="zh-CN">汤山涵田臻温泉</span></b><div><dl>
+<dt>料金</dt><dd>大人 <span class="num">¥158</span>（2026-01）</dd>
+<dt>時間</dt><dd>月・火休み、水〜金 13:00〜22:00、土日 10:00〜20:00（2025年の情報・要確認）</dd>
+<dt>場所</dt><dd>金乌温泉公园の向かい。汤山駅から歩ける距離</dd></dl>
+<div class="links"><a href="https://www.yzwb.net/news/yysp/202601/t20260120_313394.html" target="_blank" rel="noopener">揚子晩報 汤山の温泉（2026-01）</a><a class="map" href="https://uri.amap.com/search?keyword=%E6%B1%A4%E5%B1%B1%E6%B6%B5%E7%94%B0%E8%87%BB%E6%B8%A9%E6%B3%89&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+
+<div class="spot"><b>無料の足湯<span class="zh" lang="zh-CN">金乌温泉公园</span></b><div><dl>
+<dt>時間</dt><dd>冬は <b>9:00〜11:00 と 13:30〜16:30</b>（昼休みあり）</dd>
+<dt>料金</dt><dd>無料。2人並んで座れる。午後2時すぎは地元の人で埋まりやすい</dd>
+<dt>場所</dt><dd>汤山駅から歩いて約1.4km</dd></dl>
+<div class="links"><a class="map" href="https://uri.amap.com/search?keyword=%E5%8D%97%E4%BA%AC%20%E9%87%91%E4%B9%8C%E6%B8%A9%E6%B3%89%E5%85%AC%E5%9B%AD&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+
+<div class="spot"><b>紫清湖温泉<span class="zh" lang="zh-CN">紫清湖生态温泉度假区</span></b><div><dl>
+<dt>中身</dt><dd>温泉プール30か所・客室400室の大型施設</dd>
+<dt>料金</dt><dd>前の資料の¥75は2022年の古い値段。2026年1月は温泉＋食事のセットで ¥198。入場だけの値段は<span class="chk">未確認</span></dd></dl>
+<div class="links"><a href="https://uk.trip.com/hotels/nanjing-hotel-detail-3327690/hotel/" target="_blank" rel="noopener">Trip.com（宿）</a><a class="map" href="https://uri.amap.com/search?keyword=%E5%8D%97%E4%BA%AC%20%E7%B4%AB%E6%B8%85%E6%B9%96%E6%B8%A9%E6%B3%89&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+
+<div class="spot"><b>江蘇園博園<span class="zh" lang="zh-CN">江苏园博园</span></b><div><dl>
+<dt>時間</dt><dd>月〜木 9:00〜18:00・金〜日 9:00〜21:00（2024年の案内）</dd>
+<dt>料金</dt><dd><span class="chk">未確認</span>（無料という書き込みもあるが確かでない）</dd>
+<dt>行き方</dt><dd>4号線「孟北」。悦榕庄に泊まると、前日に連絡すれば入園のQRがもらえる（口コミ）</dd></dl>
+<div class="links"><a href="https://gs.ctrip.com/html5/you/sight/nanjing9/115986962.html" target="_blank" rel="noopener">携程</a><a class="map" href="https://uri.amap.com/search?keyword=%E6%B1%9F%E8%8B%8F%E5%9B%AD%E5%8D%9A%E5%9B%AD&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+
+<div class="spot"><b>陽山碑材<span class="zh" lang="zh-CN">阳山碑材</span></b><div><dl>
+<dt>時間・料金</dt><dd>8:30〜17:00（16:30券売終わり）・大人 <span class="num">¥39前後</span>（去哪儿）</dd></dl>
+<div class="links"><a href="https://touch.piao.qunar.com/touch/detail.htm?id=3842" target="_blank" rel="noopener">去哪儿</a><a class="map" href="https://uri.amap.com/search?keyword=%E5%8D%97%E4%BA%AC%20%E9%98%B3%E5%B1%B1%E7%A2%91%E6%9D%90&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+</div></section>
+
+<section><div class="places">
+<div><h4>私汤の宿（Trip.com に「どの国の人も泊まれる」と表示あり）</h4><ul>
+<li><b>汤山一品温泉酒店</b><span class="zh" lang="zh-CN">南京汤山一品温泉酒店</span><br><b>全部屋に私汤</b>・24時間天然の温泉。大浴場（12の湯船）は別料金。汤山駅から約1.3km <span class="num">¥700〜1,200</span><div class="links"><a href="https://uk.trip.com/hotels/nanjing-hotel-detail-16789957/tangshan-yipin-hot-spring-hotel" target="_blank" rel="noopener">Trip.com</a><a class="map" href="https://uri.amap.com/search?keyword=%E5%8D%97%E4%BA%AC%E6%B1%A4%E5%B1%B1%E4%B8%80%E5%93%81%E6%B8%A9%E6%B3%89%E9%85%92%E5%BA%97&callnative=1" target="_blank" rel="noopener">地図</a></div></li>
+<li><b>ウェスティン温泉リゾート</b><span class="zh" lang="zh-CN">南京威斯汀温泉度假酒店</span><br>私汤付きスイート（107㎡）。ほかの部屋に私汤があるかは未確認。<b>前日に電話連絡が要る</b> <span class="num">平均 約¥1,415〜</span><div class="links"><a href="https://uk.trip.com/hotels/nanjing-hotel-detail-76219138/hotel/" target="_blank" rel="noopener">Trip.com</a><a class="map" href="https://uri.amap.com/search?keyword=%E5%8D%97%E4%BA%AC%E5%A8%81%E6%96%AF%E6%B1%80%E6%B8%A9%E6%B3%89%E5%BA%A6%E5%81%87%E9%85%92%E5%BA%97&callnative=1" target="_blank" rel="noopener">地図</a></div></li>
+<li><b>バンヤンツリー 園博園</b><span class="zh" lang="zh-CN">南京园博园悦榕庄</span><br>崖の上・<b>全部屋ベランダに汤山の本物の温泉</b>。保証金 ¥2,000。前日に電話連絡 <span class="num">平均 約¥5,000〜</span><div class="links"><a href="https://uk.trip.com/hotels/nanjing-hotel-detail-79565368/hotel/" target="_blank" rel="noopener">Trip.com</a><a class="map" href="https://uri.amap.com/search?keyword=%E5%8D%97%E4%BA%AC%E5%9B%AD%E5%8D%9A%E5%9B%AD%E6%82%A6%E6%A6%95%E5%BA%84&callnative=1" target="_blank" rel="noopener">地図</a></div></li>
+<li><b>カユマニス（バリ風ヴィラ）</b><span class="zh" lang="zh-CN">南京香樟华苹酒店</span><br>ヴィラに認証付きの温泉の私汤。とても高い <span class="num">約¥6,300〜</span><div class="links"><a href="https://uk.trip.com/hotels/nanjing-hotel-detail-470357/hotel/" target="_blank" rel="noopener">Trip.com</a><a href="https://post.smzdm.com/p/a5r5v0wl/" target="_blank" rel="noopener">体験記</a></div></li>
+</ul></div>
+<div><h4>食べる店</h4><ul>
+<li><b>梓賢閣 汤山店</b><span class="zh" lang="zh-CN">梓贤阁精品菜馆(江宁汤山店)</span><br>南京あたりの料理。アヒルの頭の揚げ物・黒豚の腸詰め。評価4.7 <span class="num">約¥63</span><div class="links"><a href="https://gs.ctrip.com/html5/you/foods/120537.html" target="_blank" rel="noopener">携程 汤山の店</a><a class="map" href="https://uri.amap.com/search?keyword=%E6%A2%93%E8%B4%A4%E9%98%81%20%E6%B1%A4%E5%B1%B1&callnative=1" target="_blank" rel="noopener">地図</a></div></li>
+<li><b>紫清湖の中華レストラン</b><span class="zh" lang="zh-CN">南京紫清湖温泉度假酒店·中餐厅</span><br>火山岩で焼く牛ステーキ・揚州チャーハン <span class="num">約¥197</span></li>
+<li><b>温泉卵・鶏のスープ</b><span class="zh" lang="zh-CN">温泉蛋 · 土鸡汤</span><br>専門店で値段まで確かめられた店は無し。汤山一号温泉の近くに農家料理の店（<span lang="zh-CN">悦来香土菜・平山土菜馆</span>）がある<div class="links"><a href="https://m.tuniu.com/g54112/around-restaurant/" target="_blank" rel="noopener">周りの店（途牛）</a></div></li>
+</ul></div>
+</div></section>
+
+<section><h4>冬の注意・最新情報</h4><ul class="warn">
+<li><b>週末は混む</b>：去年1月の雪のあと、紫清湖は週末の予約率84%、涵田は週末満室。12月の週末も早めに。</li>
+<li>前の資料の「权品七汤」「巴厘原墅沃阁温泉」は見つからなかったので外しました。</li>
+<li>颐尚温泉は休業中（再開未定）の表示。</li>
+<li>値段は Trip.com の「平均の最低価格」で、泊まる日の値段ではありません。</li>
+</ul></section>
+<p class="src">出典：<a href="https://uk.trip.com/toplist/tripbest/tangshan-best-hot-spring-hotels-100200188792" target="_blank" rel="noopener">Trip.com 汤山の温泉ホテル上位10</a> · <a href="https://www.yzwb.net/news/yysp/202601/t20260120_313394.html" target="_blank" rel="noopener">揚子晩報（2026-01）</a> · <a href="https://en.wikipedia.org/wiki/Line_S6_(Nanjing_Metro)" target="_blank" rel="noopener">地下鉄S6の駅</a></p>
+</div></details>
+  </article>
+
+  <!-- 天目湖 -->
+  <article class="plan" id="tianmuhu" style="--scale:1600">
+    <div class="ticket">
+      <div><span class="st">南京南</span><span class="stjp">南京南駅</span></div>
+      <div class="via"><b>最速26分</b><i></i>G・C列車</div>
+      <div><span class="st">溧阳</span><span class="stjp">溧陽駅 → 車で約30分（約27km）</span></div>
+      <div class="fare"><b>¥43〜54</b><small>二等座・片道</small></div>
+    </div>
+    <header class="plan-head">
+      <h3><span class="stamp">竹林の露天</span>天目湖・御水温泉<small lang="zh-CN">天目湖御水温泉</small></h3>
+      <div class="total"><span class="lbl">1泊2日の合計</span><b>¥1,350〜2,220</b><span class="yen">約2.8〜4.7万円</span></div>
+      <p class="pair">2人で1部屋なら1人 ¥925〜1,500</p>
+      <p class="hook">竹の森の中にある露天温泉。湯気の向こうに竹林が揺れます。昼は竹の山と湖、夜は温泉、ごはんは名物の魚の頭の鍋。景色と温泉を両方ほしい人向けです。</p>
+      <ul class="fit"><li>自然の中の温泉がいい</li><li>景色も見たい</li><li>名物を食べたい</li></ul>
+    </header>
+    <ul class="acts">
+      <li class="act"><span class="seal">体</span><div><b>竹林の露天温泉</b><span class="zh" lang="zh-CN">天目湖御水温泉</span><p>竹の森に湯船が点々と並ぶ。水着で入る（持参）。2人で入れる個室の私汤つきの券もある。</p><span class="cost">¥188〜198 · 私汤つき2人券 ¥380〜</span></div></li>
+      <li class="act"><span class="seal">見</span><div><b>竹の海</b><span class="zh" lang="zh-CN">南山竹海</span><p>山一面の竹林。温泉のすぐ隣で、歩いて10分ほど。</p><span class="cost">入場 ¥81〜 · 竹海＋温泉のセット ¥258〜</span></div></li>
+      <li class="act"><span class="seal">歩</span><div><b>竹林の小さな列車</b><span class="zh" lang="zh-CN">南山竹海 小火车</span><p>入口から山の中の広場まで、竹の間を走る列車。</p><span class="cost">片道 ¥15 · 往復 ¥30</span></div></li>
+      <li class="act"><span class="seal">見</span><div><b>天目湖の遊覧船</b><span class="zh" lang="zh-CN">天目湖山水园 游船</span><p>山に囲まれた湖を船でめぐる。冬の朝は湖面に霧が立つ。</p><span class="cost">船だけ ¥90〜 · 入場＋船 ¥162 · 1.5時間</span></div></li>
+      <li class="act"><span class="seal s-food">食</span><div><b>魚の頭の土鍋</b><span class="zh" lang="zh-CN">天目湖砂锅鱼头</span><p>湖の大きな魚の頭を、白く濁るまで煮込んだスープ。2〜3人で1鍋。</p><span class="cost">1鍋 ¥180〜360前後</span></div></li>
+      <li class="act"><span class="seal s-night">夜</span><div><b>夜の露天風呂</b><span class="zh" lang="zh-CN">夜泡温泉</span><p>平日は21:30、土日は22:30まで。宿泊すると夜も朝も入りやすい。</p><span class="cost">宿の券で入れることが多い</span></div></li>
+    </ul>
+    <div class="split">
+      <div class="panel"><h4>1日の流れ（例）</h4>
+        <div class="days">
+          <div class="day"><h5>1日目</h5><ol>
+            <li><time>9:00</time>南京南駅から溧陽へ</li>
+            <li><time>10:30</time>車で南山竹海へ</li>
+            <li><time>11:00</time>竹林の列車と散歩</li>
+            <li><time>14:00</time>宿にチェックイン</li>
+            <li><time>15:00</time>竹林の露天温泉（暗くなるまで）</li>
+            <li><time>18:30</time>魚の頭の土鍋。夜にもう1回温泉</li>
+          </ol></div>
+          <div class="day"><h5>2日目</h5><ol>
+            <li><time>7:30</time>朝の温泉</li>
+            <li><time>9:30</time>天目湖の遊覧船</li>
+            <li><time>12:00</time>昼ごはん</li>
+            <li><time>14:00</time>溧陽駅から南京南へ</li>
+          </ol></div>
+        </div>
+      </div>
+      <div class="panel"><h4>泊まる宿の候補</h4>
+        <ul class="cands">
+          <li><span>温泉まで100m。部屋に私汤は無いので、園の私汤つき2人券を足す<span class="zh" lang="zh-CN">天目湖御水温泉·度假酒店</span></span><span class="num">¥700〜1,200</span></li>
+          <li><span>ヴィラに専用の湯船（90〜100㎡）。南山竹海まで約1.9km<span class="zh" lang="zh-CN">南山竹海安雲·悦南山温泉度假酒店</span></span><span class="num">約¥1,900〜</span></li>
+          <li><span>ご褒美なら：スイートに認証付きの温泉の私汤。英語が通じる<span class="zh" lang="zh-CN">天目湖御水温泉·竹溪谷酒店</span></span><span class="num">高い（要確認）</span></li>
+        </ul>
+        <h4 style="margin-top:var(--sp-5)">お金の内訳（1人1部屋）</h4>
+        <div class="money">
+          <div class="m"><span>高鉄＋車</span><div class="bar" style="--lo:230;--hi:350"></div><span class="amt">¥230〜350</span></div>
+          <div class="m"><span>宿＋温泉</span><div class="bar" style="--lo:890;--hi:1400"></div><span class="amt">¥890〜1,400</span></div>
+          <div class="m"><span>竹海・遊覧船</span><div class="bar" style="--lo:80;--hi:170"></div><span class="amt">¥80〜170</span></div>
+          <div class="m"><span>食事</span><div class="bar" style="--lo:150;--hi:300"></div><span class="amt">¥150〜300</span></div>
+        </div>
+        <p class="m-legend"><i class="k1"></i>節約した場合<i class="k2"></i>少しよくした場合</p>
+      </div>
+    </div>
+    <p class="note"><b>注意</b>　溧陽駅から温泉までは離れているので、車（滴滴）で行くのが楽です。2人なら車代を割れるので、1人あたりがかなり安くなります。宿のプランは「温泉券付き（<span lang="zh-CN">含温泉票</span>）」を選ぶと、別に入場券を買わずに済みます。御水温泉（竹林側）と天目湖（湖側）は車で約25分離れているので、宿は片方にまとめます。</p>
+  <details class="deep" data-deep="tianmuhu"><summary>くわしく調べた情報<small>リンク付き・2026-11-29 調べ</small></summary>
+<div class="deep-body">
+<section><h4>行き方</h4><ul class="go">
+<li><b>南京南→溧陽（高鉄）</b>：1日38本。<b>速い便は26分</b>（例：G7625 6:48→7:14、C3005 16:17発）、ふつうは30〜40分。二等座 <span class="num">¥54</span>（D列車は¥43）。最終は D2256 21:16→21:57。<a href="https://www.gaotie.com.cn/lieche/nanjingnan-liyang.html" target="_blank" rel="noopener">時刻の一覧（中国語）</a></li>
+<li><b>溧陽駅→御水温泉</b>：約27km。DiDi（配車アプリ）で約20〜30分。料金は<span class="chk">未確認</span>（料金表から計算すると¥50前後）。<b>帰りは車が来るまで時間がかかる</b>という口コミあり。早めに呼ぶ。</li>
+<li><b>バス</b>：溧陽の<b>バスターミナル（汽车总站・高鉄の駅とは別）</b>から109路で「御水温泉站」。駅から南山竹海へ観光バス（天目湖旅游专线）がある、という口コミも（時刻・料金は未確認）。</li>
+<li><b>注意</b>：御水温泉（竹林側）と天目湖山水園（湖側）は車で約25分離れている。宿は片方にまとめる。</li>
+</ul></section>
+
+<section><h4>温泉・見どころの時間・料金</h4><div class="spots">
+<div class="spot"><b>天目湖 御水温泉<span class="zh" lang="zh-CN">天目湖御水温泉</span></b><div><dl>
+<dt>時間</dt><dd>平日 13:00〜21:30・土日 12:00〜22:30</dd>
+<dt>料金</dt><dd>入場 大人 <span class="num">¥188〜198</span></dd>
+<dt>2人で</dt><dd><b>入場＋私汤体験の2人券 ¥380〜</b>、入場＋1時間の専用私汤＋鶏スープ鍋の2人券 ¥520〜。部屋に私汤が無い宿でも、2人だけの湯に入れる</dd>
+<dt>水着</dt><dd><b>要る（自分で持って行く）</b>。女性専用の区域もある</dd>
+<dt>予約</dt><dd>前日23:59までに去哪儿・携程で。払い戻しできる商品が多い</dd></dl>
+<div class="links"><a href="https://touch.piao.qunar.com/touch/detail.htm?id=8808" target="_blank" rel="noopener">去哪儿 券の種類</a><a href="https://touch.travel.qunar.com/poi/709046" target="_blank" rel="noopener">去哪儿 時間・行き方</a><a class="map" href="https://uri.amap.com/search?keyword=%E5%A4%A9%E7%9B%AE%E6%B9%96%E5%BE%A1%E6%B0%B4%E6%B8%A9%E6%B3%89&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+
+<div class="spot"><b>南山竹海<span class="zh" lang="zh-CN">天目湖南山竹海</span></b><div><dl>
+<dt>時間</dt><dd>8:30〜17:00（16:00入場終わり）</dd>
+<dt>料金</dt><dd>入場 <span class="num">¥81〜</span>（定価¥90）。小さな列車 片道¥15・往復¥30。<b>竹海＋温泉のセット ¥258〜</b></dd>
+<dt>順番</dt><dd>竹海は17時に閉まるので「昼に竹海→夕方から温泉」</dd></dl>
+<div class="links"><a href="https://touch.piao.qunar.com/touch/detail.htm?id=3543" target="_blank" rel="noopener">去哪儿</a><a href="https://www.dahepiao.com/lvyounews1/20251015533777.html" target="_blank" rel="noopener">案内（2025-10）</a><a class="map" href="https://uri.amap.com/search?keyword=%E5%A4%A9%E7%9B%AE%E6%B9%96%E5%8D%97%E5%B1%B1%E7%AB%B9%E6%B5%B7&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+
+<div class="spot"><b>天目湖山水園と遊覧船<span class="zh" lang="zh-CN">天目湖山水园（含游船）</span></b><div><dl>
+<dt>時間</dt><dd>8:00〜17:00（16:00入場終わり）</dd>
+<dt>料金</dt><dd>入場＋遊覧船 大人 <span class="num">¥162</span>・船だけ ¥90〜</dd>
+<dt>中身</dt><dd>船で湖の島をめぐる（動物の島・お茶の島など）</dd></dl>
+<div class="links"><a href="https://touch.piao.qunar.com/touch/detail.htm?id=4707" target="_blank" rel="noopener">去哪儿</a><a class="map" href="https://uri.amap.com/search?keyword=%E5%A4%A9%E7%9B%AE%E6%B9%96%E5%B1%B1%E6%B0%B4%E5%9B%AD&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+</div></section>
+
+<section><div class="places">
+<div><h4>宿（Trip.com に「どの国の人も泊まれる」と表示あり）</h4><ul>
+<li><b>御水温泉・度假酒店</b><span class="zh" lang="zh-CN">天目湖御水温泉·度假酒店</span><br>温泉まで100m。<b>部屋に私汤は無い</b>（執事に頼むと園の私汤を予約してくれる・口コミ）。温泉券が込みかはプランによる。土曜は高くなる <span class="num">¥700〜1,200</span><div class="links"><a href="https://uk.trip.com/hotels/liyang-hotel-detail-483870/hotel/" target="_blank" rel="noopener">Trip.com</a><a href="https://www.smzdm.com/p/141463659/" target="_blank" rel="noopener">泊まった人の記事</a></div></li>
+<li><b>悦南山温泉度假酒店</b><span class="zh" lang="zh-CN">南山竹海安雲·悦南山温泉度假酒店</span><br><b>ヴィラに専用の温泉の湯船</b>（90〜100㎡・口コミでも確認）。南山竹海まで約1.9km <span class="num">平均 約¥1,900〜</span><div class="links"><a href="https://uk.trip.com/hotels/liyang-hotel-detail-11018896/hotel/" target="_blank" rel="noopener">Trip.com</a><a class="map" href="https://uri.amap.com/search?keyword=%E6%82%A6%E5%8D%97%E5%B1%B1%E6%B8%A9%E6%B3%89%E5%BA%A6%E5%81%87%E9%85%92%E5%BA%97&callnative=1" target="_blank" rel="noopener">地図</a></div></li>
+<li><b>御水温泉・竹渓谷酒店</b><span class="zh" lang="zh-CN">天目湖御水温泉·竹溪谷酒店</span><br>スイートにテラス＋プール＋<b>認証付きの温泉の私汤</b>。スタッフは英語も話す。かなり高い <span class="num">要確認</span><div class="links"><a href="https://uk.trip.com/hotels/liyang-hotel-detail-66827733/hotel/" target="_blank" rel="noopener">Trip.com</a></div></li>
+</ul><p class="src">「涵田度假村」は部屋に私汤が確認できなかったので候補から外しました（温泉は別料金）。</p></div>
+<div><h4>魚の頭の鍋を食べる</h4><ul>
+<li><b>天目湖賓館 風味小館</b><span class="zh" lang="zh-CN">天目湖宾馆·风味小馆</span><br>看板の<span lang="zh-CN">砂锅鱼头王</span>・溧陽の白芹。山水園の正門のほぼ向かい。10:30〜20:00。3〜4人セット¥688 <span class="num">1人 約¥141</span><div class="links"><a href="https://gs.ctrip.com/html5/you/foods/1437/4926011.html" target="_blank" rel="noopener">携程</a><a class="map" href="https://uri.amap.com/search?keyword=%E5%A4%A9%E7%9B%AE%E6%B9%96%E5%AE%BE%E9%A6%86%20%E9%A3%8E%E5%91%B3%E5%B0%8F%E9%A6%86&callnative=1" target="_blank" rel="noopener">地図</a></div></li>
+<li><b>天目湖賓館 魚縁餐庁</b><span class="zh" lang="zh-CN">天目湖宾馆·鱼缘餐厅</span><br>魚の頭の鍋のセット。2人セット ¥988 の表示あり（別の店のページで見た値段）<div class="links"><a class="map" href="https://uri.amap.com/search?keyword=%E5%A4%A9%E7%9B%AE%E6%B9%96%E5%AE%BE%E9%A6%86&callnative=1" target="_blank" rel="noopener">地図</a></div></li>
+<li><b>鍋の値段の目安</b><br>天目湖賓館の鍋は1鍋 ¥300を超えることがある。名物の作り方は2025年に決まり（団体標準）ができた。携程で「掲載終了」の店が多いので、行く前に営業を確かめる</li>
+</ul></div>
+</div></section>
+
+<section><h4>冬の注意・最新情報</h4><ul class="warn">
+<li>温泉の冬の夜は平日21:30・土日22:30まで。竹海は17:00まで。</li>
+<li><b>週末は宿代が上がる</b>（例：土曜は +¥300 前後・2025年の例）。日〜木の夜が安い。</li>
+<li>水着は日本から。園内でも売っているが高い。</li>
+</ul></section>
+<p class="src">出典：<a href="https://uk.trip.com/toplist/tripbest/liyang-best-hot-spring-hotels-100200034388" target="_blank" rel="noopener">Trip.com 溧陽の温泉ホテル上位10</a> · 去哪儿の各券のページ（2026-11-29 表示） · <a href="https://touch.travel.qunar.com/poi/706067" target="_blank" rel="noopener">去哪儿 天目湖の交通</a></p>
+</div></details>
+  </article>
+
+  <!-- 黄山・汤口 -->
+  <article class="plan" id="tangkou" style="--scale:1600">
+    <div class="ticket">
+      <div><span class="st">南京南</span><span class="stjp">南京南駅</span></div>
+      <div class="via"><b>最速1時間57分</b><i></i>G列車</div>
+      <div><span class="st">黄山北</span><span class="stjp">黄山北駅 → バスで汤口へ</span></div>
+      <div class="fare"><b>¥141〜155</b><small>二等座・片道</small></div>
+    </div>
+    <header class="plan-head">
+      <h3><span class="stamp">登ってから浸かる</span>黄山・汤口の温泉宿<small lang="zh-CN">黄山汤口</small></h3>
+      <div class="total"><span class="lbl">1泊2日の合計</span><b>¥1,680〜2,610</b><span class="yen">約3.5〜5.5万円</span></div>
+      <p class="pair">2人で1部屋なら1人 ¥1,245〜1,835</p>
+      <p class="hook">黄山の麓の町、汤口に泊まり、部屋の湯船で温まってから山に登ります。冬の黄山で冷えた体を温泉でほどく、景色と温泉のいいとこ取りです。</p>
+      <ul class="fit"><li>絶景も温泉もほしい</li><li>歩くのが平気</li><li>早起きできる</li></ul>
+    </header>
+    <ul class="acts">
+      <li class="act"><span class="seal">見</span><div><b>雲海と霧氷</b><span class="zh" lang="zh-CN">云海 / 雾凇</span><p>冬だけの白く凍った木と、晴れた朝の雲の海。</p><span class="cost">入山 ¥190（12/1〜19）</span></div></li>
+      <li class="act"><span class="seal">体</span><div><b>ロープウェイ</b><span class="zh" lang="zh-CN">云谷索道 / 玉屏索道</span><p>上りと下りで別の線にすると、両方の景色が見られる。</p><span class="cost">片道 ¥80〜90（12/1〜19）</span></div></li>
+      <li class="act"><span class="seal">歩</span><div><b>山の上の尾根歩き</b><span class="zh" lang="zh-CN">始信峰 → 光明顶</span><p>ロープウェイの間を歩いてつなぐ。石段なので4〜5時間。</p><span class="cost">無料（歩き）</span></div></li>
+      <li class="act"><span class="seal">体</span><div><b>部屋の湯船</b><span class="zh" lang="zh-CN">汤口 私汤酒店</span><p>着いた日の夜と、山から下りたあとに入れる宿を選ぶ。「部屋の中」か「貸切の時間制」かを確かめる。</p><span class="cost">1室 ¥870〜1,550〜</span></div></li>
+      <li class="act"><span class="seal s-night">夜</span><div><b>山の夜の湯</b><span class="zh" lang="zh-CN">夜泡</span><p>麓は南京より寒い。冷えた空気の中の湯船は格別。</p><span class="cost">宿代に込み（時間制の宿もある）</span></div></li>
+      <li class="act"><span class="seal s-food">食</span><div><b>徽州料理</b><span class="zh" lang="zh-CN">臭鳜鱼 / 毛豆腐</span><p>発酵させた魚の煮込みが名物。汤口の町の食堂で。</p><span class="cost">¥80〜150</span></div></li>
+    </ul>
+    <div class="split">
+      <div class="panel"><h4>1日の流れ（例）</h4>
+        <div class="days">
+          <div class="day"><h5>1日目</h5><ol>
+            <li><time>12:00</time>南京南駅を出発</li>
+            <li><time>14:00</time>黄山北駅からバスで汤口へ</li>
+            <li><time>15:30</time>宿にチェックイン・湯船で温まる</li>
+            <li><time>18:00</time>徽州料理の夕食・早めに寝る</li>
+          </ol></div>
+          <div class="day"><h5>2日目</h5><ol>
+            <li><time>6:30</time>景区バスで登山口へ</li>
+            <li><time>7:30</time>雲谷ロープウェイで上へ・雲海</li>
+            <li><time>8:30</time>始信峰から光明頂へ歩く</li>
+            <li><time>12:30</time>玉屏ロープウェイで下山</li>
+            <li><time>13:30</time>宿で汗を流す（チェックアウトの時間を確認）</li>
+            <li><time>16:00</time>黄山北駅から南京へ</li>
+          </ol></div>
+        </div>
+      </div>
+      <div class="panel"><h4>泊まる宿の候補</h4>
+        <ul class="cands">
+          <li><span>中庭＋私汤付きの部屋がある。換乗中心から歩いて数分<span class="zh" lang="zh-CN">黄山莲花山庄温泉度假酒店</span></span><span class="num">約¥870〜</span></li>
+          <li><span>私汤は共有の湯を1時間貸切（無料・予約制）<span class="zh" lang="zh-CN">沁漫度假〡温泉（南大门店）</span></span><span class="num">約¥1,550〜</span></li>
+          <li><span>天然温泉。屋外の湯は別料金。云谷索道の近く<span class="zh" lang="zh-CN">黄山祥源云谷汤泉度假酒店</span></span><span class="num">約¥1,290〜</span></li>
+          <li><span>テラスに私汤のスイート。高いが確実<span class="zh" lang="zh-CN">优昙谷·鹿鸣谷温泉度假民宿</span></span><span class="num">約¥3,070〜</span></li>
+        </ul>
+        <h4 style="margin-top:var(--sp-5)">お金の内訳（1人1部屋）</h4>
+        <div class="money">
+          <div class="m"><span>高鉄＋バス</span><div class="bar" style="--lo:330;--hi:360"></div><span class="amt">¥330〜360</span></div>
+          <div class="m"><span>宿 1泊</span><div class="bar" style="--lo:870;--hi:1550"></div><span class="amt">¥870〜1,550</span></div>
+          <div class="m"><span>入山・索道・シャトル</span><div class="bar" style="--lo:330;--hi:400"></div><span class="amt">¥330〜400</span></div>
+          <div class="m"><span>食事</span><div class="bar" style="--lo:150;--hi:300"></div><span class="amt">¥150〜300</span></div>
+        </div>
+        <p class="m-legend"><i class="k1"></i>節約した場合<i class="k2"></i>少しよくした場合</p>
+      </div>
+    </div>
+    <p class="note"><b>注意</b>　汤口の温泉宿は値段がネットに出ていない所が多く、宿代は低めの確度の目安です。私汤が「時間制」「別料金」の宿があるので、予約の前に確かめてください。山の上は凍るので簡易アイゼン（<span lang="zh-CN">冰爪</span>）を忘れずに。</p>
+  <details class="deep" data-deep="tangkou"><summary>くわしく調べた情報<small>リンク付き・2026-11-29 調べ</small></summary>
+<div class="deep-body">
+<section><h4>行き方・入山</h4><ul class="go">
+<li>行き方・入山券・ロープウェイの料金と時間は「黄山」プランのくわしい欄と同じです（南京南→黄山北→バス¥30で汤口→シャトル¥19）。</li>
+<li>温泉宿に泊まって、<b>翌朝ロープウェイで山の上を見て下りる</b>形にできます。12月は西海大峡谷・天都峰が閉鎖。</li>
+</ul></section>
+
+<section><h4>私汤の宿（ここが大事）</h4><div class="spots">
+<div class="spot"><b>蓮花山荘<span class="zh" lang="zh-CN">黄山莲花山庄温泉度假酒店</span></b><div><dl>
+<dt>私汤</dt><dd><b>専用の中庭＋私汤付きの部屋（60〜70㎡）</b>がある。ほかに屋外の共同温泉が4つ（口コミ）</dd>
+<dt>場所</dt><dd>南大門のふもと。換乗中心から歩いて数分。山に行きやすい</dd>
+<dt>値段</dt><dd>普通の部屋 約¥870〜。私汤付きの部屋は<span class="chk">これより高い・未確認</span></dd></dl>
+<div class="links"><a href="https://us.trip.com/hotels/huangshan-hotel-detail-416237/lianhua-villa/" target="_blank" rel="noopener">Trip.com</a><a class="map" href="https://uri.amap.com/search?keyword=%E9%BB%84%E5%B1%B1%E8%8E%B2%E8%8A%B1%E5%B1%B1%E5%BA%84%E6%B8%A9%E6%B3%89%E5%BA%A6%E5%81%87%E9%85%92%E5%BA%97&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+
+<div class="spot"><b>沁漫度假温泉<span class="zh" lang="zh-CN">沁漫度假〡温泉(黄山风景区南大门店)</span></b><div><dl>
+<dt>私汤</dt><dd>「山景私汤」の部屋あり。ただし口コミでは<b>部屋の中ではなく、共有の湯を1時間貸切</b>（無料・事前予約）</dd>
+<dt>場所</dt><dd>汤口镇 小岭头。換乗中心から車で5分ほど。5つ星・2025年改装</dd>
+<dt>値段</dt><dd>平均 約¥1,550〜</dd></dl>
+<div class="links"><a href="https://www.trip.com/hotels/huangshan-hotel-detail-96662021/qinman-resort-hot-spring/" target="_blank" rel="noopener">Trip.com</a><a class="map" href="https://uri.amap.com/search?keyword=%E6%B2%81%E6%BC%AB%E5%BA%A6%E5%81%87%E6%B8%A9%E6%B3%89%20%E9%BB%84%E5%B1%B1%E5%8D%97%E5%A4%A7%E9%97%A8&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+
+<div class="spot"><b>祥源雲谷湯泉<span class="zh" lang="zh-CN">黄山祥源云谷汤泉度假酒店</span></b><div><dl>
+<dt>温泉</dt><dd>説明に「天然の温泉水」。屋外の温泉は別料金。「私汤」の名のスイートは部屋に温泉の湯船があるか<span class="chk">未確認</span></dd>
+<dt>場所</dt><dd>云谷索道の下の駅から約330m。朝いちばんに山へ上がれる</dd>
+<dt>値段</dt><dd>平均 約¥1,290〜</dd></dl>
+<div class="links"><a href="https://www.trip.com/hotels/huangshan-hotel-detail-6825546/huangshan-xiangyuan-yungu-hot-spring-resort-hotel/" target="_blank" rel="noopener">Trip.com</a><a class="map" href="https://uri.amap.com/search?keyword=%E9%BB%84%E5%B1%B1%E7%A5%A5%E6%BA%90%E4%BA%91%E8%B0%B7%E6%B1%A4%E6%B3%89%E5%BA%A6%E5%81%87%E9%85%92%E5%BA%97&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+
+<div class="spot"><b>鹿鳴谷温泉民宿<span class="zh" lang="zh-CN">优昙谷·鹿鸣谷温泉度假民宿</span></b><div><dl>
+<dt>私汤</dt><dd><b>テラスに私汤のスイート（66㎡）</b>。口コミにも部屋の私汤の話あり</dd>
+<dt>場所</dt><dd>汤口镇 山岔村。換乗中心から車で十数分</dd>
+<dt>値段</dt><dd>平均 約¥3,070〜（高い）</dd></dl>
+<div class="links"><a href="https://uk.trip.com/hotels/huangshan-hotel-detail-107205562/huangshan-luminggu-hot-spring-resort-homestay/" target="_blank" rel="noopener">Trip.com</a><a class="map" href="https://uri.amap.com/search?keyword=%E9%B9%BF%E9%B8%A3%E8%B0%B7%E6%B8%A9%E6%B3%89%E5%BA%A6%E5%81%87%E6%B0%91%E5%AE%BF%20%E6%B1%A4%E5%8F%A3&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+</div></section>
+
+<section><h4>冬の注意・最新情報</h4><ul class="warn">
+<li><b>前の資料の「黄山雲颐汤泉酒店」は温泉宿ではありませんでした</b>（携程に「温泉の商品はありません」。名前は前の道の名から）。候補から外しました。</li>
+<li><b>景区の黄山温泉は改修の計画中</b>で、12月は入れない見込み。</li>
+<li>予約の前に宿へ「私汤は部屋の中？貸切？冬も使える？本物の温泉？」の4つを聞いてください。</li>
+<li>値段は 11/30〜12/6 で検索した「〜から」の表示。私汤付きの部屋はもっと高くなります。</li>
+</ul></section>
+<p class="src">出典：Trip.com の各宿のページ（2026-11-29 に開いた） · <a href="https://hotels.ctrip.com/hotels/130842622.html" target="_blank" rel="noopener">携程 雲颐汤泉酒店</a> · <a href="https://stockmc.xueqiu.com/202603/600054_20260314_1S3C.pdf" target="_blank" rel="noopener">黄山旅游 黄山温泉の改修の公告（2026-03・PDF）</a></p>
+</div></details>
+  </article>
+
+  <!-- 上海 極楽湯 -->
+  <article class="plan" id="gokurakuyu" style="--scale:1600">
+    <div class="ticket">
+      <div><span class="st">南京南</span><span class="stjp">南京南駅</span></div>
+      <div class="via"><b>1時間〜1時間40分</b><i></i>G列車</div>
+      <div><span class="st">上海虹桥</span><span class="stjp">上海虹橋駅 → 地下鉄</span></div>
+      <div class="fare"><b>¥135〜170</b><small>二等座・片道（目安）</small></div>
+    </div>
+    <header class="plan-head">
+      <h3><span class="stamp">日本式</span>上海・極楽湯の宿<small lang="zh-CN">极乐汤</small></h3>
+      <div class="total"><span class="lbl">1泊2日の合計</span><b>¥830〜1,760</b><span class="yen">約1.7〜3.7万円</span></div>
+      <p class="pair">2人で1部屋なら1人 ¥635〜1,320</p>
+      <p class="hook">日本の会社がやっている温泉施設に、宿ごと泊まります。昼は上海の街、夜は日本と同じ作法のお風呂。久しぶりに日本のお風呂に入りたい人向けです。</p>
+      <ul class="fit"><li>日本式のお風呂がいい</li><li>街歩きもしたい</li><li>値段は抑えたい</li></ul>
+    </header>
+    <ul class="acts">
+      <li class="act"><span class="seal">体</span><div><b>日本式の大浴場</b><span class="zh" lang="zh-CN">极乐汤 日式大浴场</span><p>男女別の内湯と露天。泊まる人は入浴券が付くプランが多い。</p><span class="cost">宿代に込み</span></div></li>
+      <li class="act"><span class="seal">体</span><div><b>館内着で休憩</b><span class="zh" lang="zh-CN">岩盘浴 / 休息区</span><p>お風呂のあとは館内着で、一緒に休んだり食事したりできる（店による）。</p><span class="cost">店による</span></div></li>
+      <li class="act"><span class="seal s-night">夜</span><div><b>外灘の夜景</b><span class="zh" lang="zh-CN">外滩</span><p>宿へ行く前に寄る。¥2の渡し船（夜は东复线）で川の上から見るのもいい。</p><span class="cost">無料〜¥2</span></div></li>
+      <li class="act"><span class="seal">見</span><div><b>豫園</b><span class="zh" lang="zh-CN">豫园</span><p>明の時代の庭園と、にぎやかな門前町。庭園は月曜休み。</p><span class="cost">12月は ¥30 · 1.5時間</span></div></li>
+      <li class="act"><span class="seal s-food">食</span><div><b>小籠包</b><span class="zh" lang="zh-CN">小笼包 / 生煎</span><p>豫園のあたりで本場の小籠包。</p><span class="cost">¥30〜80</span></div></li>
+      <li class="act"><span class="seal">歩</span><div><b>武康路の並木道</b><span class="zh" lang="zh-CN">武康路</span><p>2日目の朝、湯上がりの散歩に。洋館とカフェ。</p><span class="cost">無料 · 2時間</span></div></li>
+    </ul>
+    <div class="split">
+      <div class="panel"><h4>1日の流れ（例）</h4>
+        <div class="days">
+          <div class="day"><h5>1日目</h5><ol>
+            <li><time>9:00</time>南京南駅を出発</li>
+            <li><time>11:30</time>豫園で小籠包</li>
+            <li><time>14:30</time>南京東路から外灘へ</li>
+            <li><time>17:30</time>外灘の夜景</li>
+            <li><time>19:00</time>地下鉄で宿へ・お風呂</li>
+          </ol></div>
+          <div class="day"><h5>2日目</h5><ol>
+            <li><time>8:00</time>朝風呂</li>
+            <li><time>10:30</time>武康路を散歩</li>
+            <li><time>12:30</time>昼ごはん</li>
+            <li><time>15:00</time>上海虹橋駅から南京へ</li>
+          </ol></div>
+        </div>
+      </div>
+      <div class="panel"><h4>泊まる宿の候補</h4>
+        <ul class="cands">
+          <li><span>浦東・川沙（ディズニーの近く）。大浴場は無料で使える<span class="zh" lang="zh-CN">上海极乐汤川沙温泉酒店</span></span><span class="num">約¥390〜</span></li>
+          <li><span>浦東・金橋。部屋に入浴券2枚つき・2026年に改装<span class="zh" lang="zh-CN">上海极乐汤碧云温泉酒店</span></span><span class="num">約¥880〜</span></li>
+          <li><span>普陀区。虹橋駅から約8kmで一番近い<span class="zh" lang="zh-CN">上海极乐汤金沙江温泉酒店</span></span><span class="num">約¥930〜</span></li>
+        </ul>
+        <h4 style="margin-top:var(--sp-5)">お金の内訳（1人1部屋）</h4>
+        <div class="money">
+          <div class="m"><span>高鉄＋地下鉄</span><div class="bar" style="--lo:290;--hi:400"></div><span class="amt">¥290〜400</span></div>
+          <div class="m"><span>宿（入浴込み）</span><div class="bar" style="--lo:390;--hi:880"></div><span class="amt">¥390〜880</span></div>
+          <div class="m"><span>入場</span><div class="bar" style="--lo:0;--hi:180"></div><span class="amt">¥0〜180</span></div>
+          <div class="m"><span>食事</span><div class="bar" style="--lo:150;--hi:300"></div><span class="amt">¥150〜300</span></div>
+        </div>
+        <p class="m-legend"><i class="k1"></i>節約した場合<i class="k2"></i>少しよくした場合</p>
+      </div>
+    </div>
+    <p class="note"><b>注意</b>　極楽湯の宿は市の中心から遠く、外灘から地下鉄で1時間ほどかかります。大浴場は男女別で裸で入ります。2人で同じお湯に入りたいなら、部屋の専用露天（別料金）があるかを予約前に確かめてください。値段は Trip.com の平均の表示で、12月の日付の値段ではありません。</p>
+  <details class="deep" data-deep="gokurakuyu"><summary>くわしく調べた情報<small>リンク付き・2026-11-29 調べ</small></summary>
+<div class="deep-body">
+<section><h4>行き方（店ごと）</h4><ul class="go">
+<li><b>川沙</b>（浦東新区川周路7076弄2号）：虹橋駅から地下鉄2号線1本で「川沙」駅→車で約6分（約3.3km）。配車アプリのタクシーがすぐ来る。ディズニーまで約2.7km。</li>
+<li><b>碧雲</b>（浦東新区新金桥路600号）：地下鉄「台儿庄路」駅から約420m。</li>
+<li><b>金沙江</b>（普陀区祁连山南路398号）：地下鉄「祁连山南路」駅から約600m。虹橋駅から約8kmで一番近い。</li>
+<li>南京→上海虹橋の列車は「上海」プランのくわしい欄を参照。</li>
+</ul></section>
+
+<section><h4>店ごとの中身</h4><div class="spots">
+<div class="spot"><b>川沙温泉ホテル<span class="zh" lang="zh-CN">上海极乐汤川沙温泉酒店</span></b><div><dl>
+<dt>お風呂</dt><dd>男女別・裸で入る。屋内の湯船3つ・ジェット・露天・サウナ・水風呂。泊まる人は大浴場が無料</dd>
+<dt>一緒に</dt><dd>漫画コーナー・休憩ホール・岩盤浴のエリアは共用（参考程度の記事）。館内着は無料。部屋の専用露天は別料金</dd>
+<dt>冬</dt><dd>屋外プールとウォーターパーク（水着が要る所）は冬は休み</dd>
+<dt>宿</dt><dd>チェックイン14時・アウト12時。英語は少ないが翻訳アプリで対応してくれる（口コミ）。ディズニーへの無料送迎あり（朝夕）</dd>
+<dt>日帰り</dt><dd>定価 ¥158、ネットの券で ¥118前後（参考程度）</dd></dl>
+<div class="links"><a href="https://au.trip.com/hotels/shanghai-hotel-detail-19590937/gokurakuyu-hot-spring-hotel-shanghai-chuansha" target="_blank" rel="noopener">Trip.com</a><a href="https://uk.trip.com/hotels/shanghai-hotel-detail-19590937/gokurakuyu-hot-spring-hotel-shanghai-chuansha/review.html" target="_blank" rel="noopener">口コミ</a><a class="map" href="https://uri.amap.com/search?keyword=%E4%B8%8A%E6%B5%B7%20%E6%9E%81%E4%B9%90%E6%B1%A4%E5%B7%9D%E6%B2%99%E6%B8%A9%E6%B3%89&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+
+<div class="spot"><b>碧雲温泉ホテル<span class="zh" lang="zh-CN">上海极乐汤碧云温泉酒店</span></b><div><dl>
+<dt>お風呂</dt><dd>男女別の大浴場・3フロアの大きな施設。サウナ4つ（紫水晶・岩塩の部屋）</dd>
+<dt>宿</dt><dd><b>予約に大人2人分の入浴券がつく</b>（2026年の口コミ）。券には飲み物の飲み放題つき。朝食 ¥48</dd>
+<dt>注意</dt><dd>2025年末〜2026年に改装し入口が館内に移った。古いブログの入り方を信じない。営業は 10:00〜翌2:00 の情報（古め）</dd></dl>
+<div class="links"><a href="https://ph.trip.com/hotels/shanghai-hotel-detail-17077522/gokurakuyu-spa-hotel-shanghai-biyun" target="_blank" rel="noopener">Trip.com</a><a href="https://ph.trip.com/hotels/shanghai-hotel-detail-17077522/gokurakuyu-spa-hotel-shanghai-biyun/review.html" target="_blank" rel="noopener">口コミ</a><a class="map" href="https://uri.amap.com/search?keyword=%E4%B8%8A%E6%B5%B7%20%E6%9E%81%E4%B9%90%E6%B1%A4%E7%A2%A7%E4%BA%91%E6%B8%A9%E6%B3%89&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+
+<div class="spot"><b>金沙江温泉ホテル<span class="zh" lang="zh-CN">上海极乐汤金沙江温泉酒店</span></b><div><dl>
+<dt>宿</dt><dd>中国風・日本風の部屋（窓なしの部屋もある）。評価9.1</dd>
+<dt>時間</dt><dd>毎日 10:00〜翌2:00、女性専用エリアあり（参考程度の記事）</dd>
+<dt>入浴</dt><dd>部屋に入浴がつくかは<span class="chk">未確認</span>。予約画面で確かめる</dd></dl>
+<div class="links"><a href="https://au.trip.com/hotels/shanghai-hotel-detail-6761988/shang-hai-ji-le-tang-jin-sha-jiang-wen-quan-jiu-dian" target="_blank" rel="noopener">Trip.com</a><a class="map" href="https://uri.amap.com/search?keyword=%E4%B8%8A%E6%B5%B7%20%E6%9E%81%E4%B9%90%E6%B1%A4%E9%87%91%E6%B2%99%E6%B1%9F%E6%B8%A9%E6%B3%89&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+</div></section>
+
+<section><h4>冬の注意・最新情報</h4><ul class="warn">
+<li><b>前の資料の「极乐汤旅笼（国际旅游度假区店）」は見つかりませんでした</b>。ディズニーの近くで泊まれるのは川沙の店です。候補を差し替えました。</li>
+<li>宝山の店は臨時休業が多いという情報があり、候補から外しました。</li>
+<li>仮眠室の泊まり込み（1人¥50）は「身分証」が要ります。外国人は<b>Trip.com でホテルの部屋を予約するのが確実</b>。</li>
+<li>男女が一緒に入れるお湯は、部屋の専用露天だけと考えてください（岩盤浴が共用かは店に確認）。</li>
+<li>値段は Trip.com の平均の表示で、12月の日付の値段ではありません。</li>
+</ul></section>
+<p class="src">出典：Trip.com の各ホテルのページと口コミ（2026-11-29 に開いた） · <a href="https://www.smartshanghai.com/venue/9080/gokurakuyu" target="_blank" rel="noopener">SmartShanghai 碧雲店（2020・古い）</a> · <a href="https://k.sina.cn/article_7879923679_1d5ae17df06801m3ji.html" target="_blank" rel="noopener">新浪 川沙店の記事（2026-10・AIで書かれたと明記・参考程度）</a></p>
+</div></details>
+  </article>
+
+  <div class="block">
+    <h3>温泉の1泊で気をつけること</h3>
+    <ul class="tips">
+      <li><b>水着</b><span>水着で入る温泉が多いので、日本の水着を持って行ってください。現地で買うと高く、サイズも選べません。タオルと館内着はたいてい施設にあります。</span></li>
+      <li><b>私汤の確認</b><span>「本物の温泉のお湯か（<span lang="zh-CN">真温泉</span>）」「部屋の中にあるか、別の建物か」「時間制か、追加料金か」の3つを、予約画面か口コミで確かめます。</span></li>
+      <li><b>民宿は注意</b><span>私汤付きの民宿（<span lang="zh-CN">民宿</span>）は外国人を泊められないことが多いです。Trip.com で予約できる宿か、ホテル（<span lang="zh-CN">酒店</span>）を選んでください。</span></li>
+      <li><b>週末は高い</b><span>温泉の宿は冬の週末と年末に値段が上がります。日〜木曜の夜に泊まると安くなります。</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= PART 2 ================= -->
+<section class="part" id="p2">
+  <h2>12月下旬　2泊3日</h2>
+  <p class="sub">「中国に来たら一度は」という4か所です。北京と西安は高鉄でも行けます（4〜6時間）。ハルビンと成都は飛行機です。</p>
+
+  <div class="block">
+    <h3>12月下旬の気温</h3>
+    <p class="cap">棒の左端が朝の最低気温、右端が昼の最高気温のおおよそです。縦の線が0℃。比べるために南京も入れています。</p>
+    <div class="board" style="--min:-30;--max:15">
+      <div class="row"><span class="name">南京</span><div class="track"><span class="zero"></span><span class="rng" style="--a:0;--b:8"></span></div><span class="val num">0〜8℃</span></div>
+      <div class="row"><span class="name"><a href="#chengdu">成都</a></span><div class="track"><span class="zero"></span><span class="rng" style="--a:3;--b:11"></span></div><span class="val num">3〜11℃</span></div>
+      <div class="row"><span class="name"><a href="#xian">西安</a></span><div class="track"><span class="zero"></span><span class="rng" style="--a:-2;--b:8"></span></div><span class="val num">−2〜8℃</span></div>
+      <div class="row"><span class="name"><a href="#beijing">北京</a></span><div class="track"><span class="zero"></span><span class="rng" style="--a:-8;--b:3"></span></div><span class="val num">−8〜3℃</span></div>
+      <div class="row"><span class="name"><a href="#harbin">ハルビン</a></span><div class="track"><span class="zero"></span><span class="rng" style="--a:-25;--b:-12"></span></div><span class="val num">−25〜−12℃</span></div>
+      <div class="axis"><span></span><div class="ticks"><span style="left:0">−30℃</span><span style="left:22.2%">−20</span><span style="left:44.4%">−10</span><span style="left:66.7%">0</span><span style="left:100%">15℃</span></div><span></span></div>
+    </div>
+  </div>
+
+  <div class="block">
+    <h3>2泊3日の合計（1人）</h3>
+    <p class="cap">往復の交通・宿2泊・入場料・食事・市内の移動を足した幅です。ハルビンは防寒グッズ代も入っています。</p>
+    <div class="board" style="--min:0;--max:6000">
+      <div class="row"><span class="name"><a href="#xian">西安</a></span><div class="track"><span class="rng" style="--a:1930;--b:3210"></span></div><span class="val num">¥1,930〜3,210</span></div>
+      <div class="row"><span class="name"><a href="#chengdu">成都</a></span><div class="track"><span class="rng" style="--a:2110;--b:4370"></span></div><span class="val num">¥2,110〜4,370</span></div>
+      <div class="row"><span class="name"><a href="#beijing">北京</a></span><div class="track"><span class="rng" style="--a:2320;--b:3710"></span></div><span class="val num">¥2,320〜3,710</span></div>
+      <div class="row"><span class="name"><a href="#harbin">ハルビン</a></span><div class="track"><span class="rng" style="--a:2600;--b:5550"></span></div><span class="val num">¥2,600〜5,550</span></div>
+      <div class="axis"><span></span><div class="ticks"><span style="left:0">¥0</span><span style="left:25%">1,500</span><span style="left:50%">3,000</span><span style="left:75%">4,500</span><span style="left:100%">¥6,000</span></div><span></span></div>
+    </div>
+  </div>
+
+  <!-- 北京 -->
+  <article class="plan" id="beijing" style="--scale:2600">
+    <div class="ticket">
+      <div><span class="st">南京南</span><span class="stjp">南京南駅</span></div>
+      <div class="via"><b>3時間半〜4時間半</b><i></i>G列車</div>
+      <div><span class="st">北京南</span><span class="stjp">北京南駅</span></div>
+      <div class="fare"><b>¥460〜530</b><small>二等座・片道（飛行機なら約2時間）</small></div>
+    </div>
+    <header class="plan-head">
+      <h3><span class="stamp">絶対の1つ</span>北京<small lang="zh-CN">北京</small></h3>
+      <div class="total"><span class="lbl">2泊3日の合計</span><b>¥2,320〜3,710</b><span class="yen">約4.9〜7.8万円</span></div>
+      <p class="hook">万里の長城と故宮。「中国」と聞いて思い浮かべる景色がそろう街です。冬は寒いけれど空が青く、観光客が少ない時期です。</p>
+      <ul class="fit"><li>王道を見たい</li><li>歴史が好き</li><li>高鉄で行きたい</li></ul>
+    </header>
+    <ul class="acts">
+      <li class="act"><span class="seal">見</span><div><b>万里の長城（慕田峪）</b><span class="zh" lang="zh-CN">慕田峪长城</span><p>八達嶺より人が少なく、修復がきれい。ロープウェイで上がれる。</p><span class="cost">¥45＋シャトル¥15＋索道往復¥140 · 半日</span></div></li>
+      <li class="act"><span class="seal">見</span><div><b>故宮</b><span class="zh" lang="zh-CN">故宫博物院</span><p>明と清の皇帝の宮殿。南の午門から入り、北の神武門へ抜ける。</p><span class="cost">¥40（冬の料金）· 3時間</span></div></li>
+      <li class="act"><span class="seal">歩</span><div><b>景山公園から見下ろす</b><span class="zh" lang="zh-CN">景山公园</span><p>故宮のすぐ北の丘。黄色い屋根が一面に並ぶ景色が見える。</p><span class="cost">¥2 · 40分</span></div></li>
+      <li class="act"><span class="seal">見</span><div><b>天壇</b><span class="zh" lang="zh-CN">天坛</span><p>皇帝が豊作を祈った青い屋根の建物。朝は地元の人の太極拳。建物は月曜休み。</p><span class="cost">¥28前後 · 2時間</span></div></li>
+      <li class="act"><span class="seal">体</span><div><b>什刹海と胡同の散歩</b><span class="zh" lang="zh-CN">什刹海 / 胡同</span><p>湖のまわりの古い路地を歩く。氷のスケート場は前の冬は1月10日開業で、12月下旬はまだの可能性が高い。</p><span class="cost">散歩は無料 · スケート場は凍れば ¥100前後</span></div></li>
+      <li class="act"><span class="seal s-food">食</span><div><b>北京ダック</b><span class="zh" lang="zh-CN">北京烤鸭</span><p>目の前で切り分ける皮のパリパリ感。1羽を2〜3人で分けると安い。</p><span class="cost">¥150〜250 / 人</span></div></li>
+    </ul>
+    <div class="split">
+      <div class="panel"><h4>1日の流れ（例）</h4>
+        <div class="days">
+          <div class="day"><h5>1日目</h5><ol>
+            <li><time>7:00</time>南京南駅を出発</li>
+            <li><time>11:00</time>北京南駅着。宿に荷物を置く</li>
+            <li><time>13:30</time>天壇</li>
+            <li><time>16:30</time>前門大街をぶらぶら</li>
+            <li><time>18:30</time>北京ダック</li>
+          </ol></div>
+          <div class="day"><h5>2日目</h5><ol>
+            <li><time>7:30</time>東直門から直通バスで慕田峪へ</li>
+            <li><time>10:00</time>長城を歩く</li>
+            <li><time>15:30</time>市内に戻る</li>
+            <li><time>17:00</time>什刹海と胡同で夕方</li>
+          </ol></div>
+          <div class="day"><h5>3日目</h5><ol>
+            <li><time>8:30</time>故宮（開門すぐが空いている）</li>
+            <li><time>12:00</time>景山公園から故宮を見下ろす</li>
+            <li><time>13:00</time>昼ごはん（炸醤麺）</li>
+            <li><time>15:30</time>北京南駅から南京へ（20時ごろ着）</li>
+          </ol></div>
+        </div>
+      </div>
+      <div class="panel"><h4>お金の内訳（1人）</h4>
+        <div class="money">
+          <div class="m"><span>高鉄 往復</span><div class="bar" style="--lo:920;--hi:1060"></div><span class="amt">¥920〜1,060</span></div>
+          <div class="m"><span>宿 2泊</span><div class="bar" style="--lo:600;--hi:1200"></div><span class="amt">¥600〜1,200</span></div>
+          <div class="m"><span>入場・体験</span><div class="bar" style="--lo:200;--hi:400"></div><span class="amt">¥200〜400</span></div>
+          <div class="m"><span>食事</span><div class="bar" style="--lo:450;--hi:750"></div><span class="amt">¥450〜750</span></div>
+          <div class="m"><span>市内・長城の足</span><div class="bar" style="--lo:150;--hi:300"></div><span class="amt">¥150〜300</span></div>
+        </div>
+        <p class="m-legend"><i class="k1"></i>節約した場合<i class="k2"></i>少しよくした場合</p>
+      </div>
+    </div>
+    <p class="note"><b>冬の注意</b>　故宮は<b>月曜休み</b>（天壇の建物も月曜休み）。入場券は<b>7日前の20:00から</b>公式サイトか小程序「<span lang="zh-CN">故宫博物院</span>」で売り出され、パスポート番号で予約します。当日券はありません。天安門広場も事前予約が要ります。長城の上は風が強く体感−15℃くらいになるので、帽子・手袋・首巻きを。</p>
+  <details class="deep" data-deep="beijing"><summary>くわしく調べた情報<small>リンク付き・2026-11-29 調べ</small></summary>
+<div class="deep-body">
+<section><h4>行き方</h4><ul class="go">
+<li><b>南京南→北京南（高鉄）</b>：最速 約3時間23分（例：G12 南京南 11:01→北京南 14:24、G744 10:57→14:20）。遅い便は4時間20分〜5時間。二等座 <span class="num">¥463〜532</span>（2026年7〜8月のデータ）。この路線は便・日・時間帯で値段が変わるので、<b>往復 ¥930〜1,060</b> を見ておく。<a href="https://in.trip.com/trains/china/route/nanjing-to-beijing" target="_blank" rel="noopener">Trip.com 南京→北京</a></li>
+<li><b>慕田峪長城へ（直通の観光バス）</b>：往復 <span class="num">¥80</span>（景区のシャトルに乗り換えなしで入れる）。東直門の交通ターミナル1階 9:10発（1日1本・8:50集合）、前門 7:00〜11:00に順次、芍药居駅E口 9:30発。帰りは13:00〜16:00に慕田峪のP4駐車場から。<b>「北京旅游集散中心」で前もって予約</b>。12月も毎日走るかは<span class="chk">要確認</span>。<a href="https://m.bj.bendibao.com/news/387317.html" target="_blank" rel="noopener">北京本地宝 直通バス（2026-10）</a></li>
+<li><b>路線バスなら</b>：東直門から916快で「怀柔北大街」（約¥16）→H23・H24などに乗り換え。2〜2.5時間。</li>
+</ul></section>
+
+<section><h4>スポットごとの時間・料金・予約</h4><div class="spots">
+<div class="spot"><b>故宮<span class="zh" lang="zh-CN">故宫博物院</span></b><div><dl>
+<dt>冬の時間</dt><dd>8:30〜16:30（入場15:30まで）。<b>月曜休み</b></dd>
+<dt>料金</dt><dd>冬 <span class="num">¥40</span>（珍宝館・時計館は各¥10）</dd>
+<dt>予約</dt><dd><b>当日券なし。7日前の20:00から</b>。小程序「<span lang="zh-CN">故宫博物院</span>」か公式サイト。パスポート番号で予約し、入口で同じパスポートを見せる。前日24:00まで無料キャンセル。例：12/23に行くなら12/16の20:00</dd></dl>
+<div class="links"><a href="https://intl.dpm.org.cn/visit.html?l=en" target="_blank" rel="noopener">故宮 公式（英語）</a><a href="https://my.trip.com/guide/attraction/forbidden-city-ticket-for-foreigners.html" target="_blank" rel="noopener">外国人の予約のしかた</a><a class="map" href="https://uri.amap.com/search?keyword=%E5%8C%97%E4%BA%AC%20%E6%95%85%E5%AE%AB%E5%8D%9A%E7%89%A9%E9%99%A2%20%E5%8D%88%E9%97%A8&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+
+<div class="spot"><b>慕田峪長城<span class="zh" lang="zh-CN">慕田峪长城</span></b><div><dl>
+<dt>冬の時間</dt><dd>8:00〜17:30（入場は閉門30分前まで）</dd>
+<dt>料金</dt><dd>入場 <span class="num">¥45</span>・シャトル往復¥15・ロープウェイ往復¥140・リフト往復¥140・滑り台（下り）¥100。合計 約¥200。ロープウェイとリフトは別会社で券を使い回せない</dd>
+<dt>予約</dt><dd>実名制のネット予約。<b>パスポートで予約・入場できる</b>（公式）</dd>
+<dt>注意</dt><dd>冬は凍って滑る。帰りのバスの45分前には下り始める</dd></dl>
+<div class="links"><a href="https://www.mutianyugreatwall.com/" target="_blank" rel="noopener">慕田峪 公式</a><a href="https://www.wanderinchina.com/ja/destinations/beijing/great-wall/mutianyu-great-wall/" target="_blank" rel="noopener">日本語の案内</a><a class="map" href="https://uri.amap.com/search?keyword=%E6%85%95%E7%94%B0%E5%B3%AA%E9%95%BF%E5%9F%8E&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+
+<div class="spot"><b>景山公園<span class="zh" lang="zh-CN">景山公园</span></b><div><dl>
+<dt>時間</dt><dd>冬 6:30〜20:00（古い情報）</dd>
+<dt>料金</dt><dd>¥2〜10（<span class="chk">未確認</span>）</dd>
+<dt>予約</dt><dd>「<span lang="zh-CN">畅游公园</span>」（北京の公園の共通予約）で。パスポートを選べる</dd>
+<dt>コツ</dt><dd>故宮の北の出口からそのまま。頂上の万春亭から故宮全体が見える</dd></dl>
+<div class="links"><a href="https://my.trip.com/guide/attraction/beijing-attraction-reservation-foreigners.html" target="_blank" rel="noopener">北京の予約のしかた（外国人向け）</a><a class="map" href="https://uri.amap.com/search?keyword=%E5%8C%97%E4%BA%AC%20%E6%99%AF%E5%B1%B1%E5%85%AC%E5%9B%AD&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+
+<div class="spot"><b>天壇<span class="zh" lang="zh-CN">天坛公园</span></b><div><dl>
+<dt>時間</dt><dd>冬は6:30開門。<b>祈年殿などの建物は2026年9月から月曜休み</b></dd>
+<dt>料金</dt><dd>冬 建物こみの通し券 <span class="num">¥28</span>・入園だけ ¥10</dd>
+<dt>予約</dt><dd>2026年8月から当日買えるという記事あり（公式は<span class="chk">未確認</span>）。「天坛」公众号か「畅游公园」</dd></dl>
+<div class="links"><a href="https://english.beijing.gov.cn/specials/parktours/informationvisitors/focus/202609/t20260904_4850656.html" target="_blank" rel="noopener">北京市 月曜休みのお知らせ</a><a class="map" href="https://uri.amap.com/search?keyword=%E5%8C%97%E4%BA%AC%20%E5%A4%A9%E5%9D%9B%E5%85%AC%E5%9B%AD%20%E4%B8%9C%E9%97%A8&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+
+<div class="spot"><b>什刹海の氷のリンク<span class="zh" lang="zh-CN">什刹海冰场</span></b><div><dl>
+<dt>開業</dt><dd><b>前の冬は前海が1月10日・後海が1月20日</b>。12月下旬は開いていない可能性が高い。「凍っていたら幸運」扱いに</dd>
+<dt>料金（前季）</dt><dd>総合エリア ¥100・スケート靴 ¥30（保証金¥200）。現地でQR払い</dd></dl>
+<div class="links"><a href="https://www.visitbeijing.com.cn/article/4Q29uiePNMt" target="_blank" rel="noopener">北京旅游网（2026-01）</a><a class="map" href="https://uri.amap.com/search?keyword=%E5%8C%97%E4%BA%AC%20%E4%BB%80%E5%88%B9%E6%B5%B7%20%E5%89%8D%E6%B5%B7&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+
+<div class="spot"><b>頤和園（代わりの候補）<span class="zh" lang="zh-CN">颐和园</span></b><div><dl>
+<dt>時間・料金</dt><dd>冬 6:30〜18:00・入園 <span class="num">¥20</span>・通し券 ¥50</dd>
+<dt>予約</dt><dd>1〜7日前（毎晩21時から）。小程序「<span lang="zh-CN">颐和园官方在线购票</span>」か「畅游公园」。前日までに取るのが安全</dd>
+<dt>見どころ</dt><dd>凍った昆明湖と雪の景色。月曜の行き先にちょうどいい</dd></dl>
+<div class="links"><a class="map" href="https://uri.amap.com/search?keyword=%E5%8C%97%E4%BA%AC%20%E9%A2%90%E5%92%8C%E5%9B%AD%20%E5%8C%97%E5%AE%AB%E9%97%A8&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+</div></section>
+
+<section><div class="places">
+<div><h4>宿の候補（Trip.com に「どの国の人も泊まれる」と表示あり）</h4><ul>
+<li><b>桔子水晶 天安門王府井</b><span class="zh" lang="zh-CN">北京天安门王府井桔子水晶酒店</span><br>金鱼胡同駅から140m。故宮まで歩ける。評価9.4（1万件以上） <span class="num">平均 約¥1,240〜</span><div class="links"><a href="https://www.trip.com/hotels/beijing-hotel-detail-35927532/crystal-hotel-beijing-wangfujing-street/" target="_blank" rel="noopener">Trip.com</a></div></li>
+<li><b>景山花園酒店</b><span class="zh" lang="zh-CN">北京景山花园酒店(故宫王府井店)</span><br>胡同の中の四合院。故宮の北門まで数分。高め <span class="num">日付で変わる</span><div class="links"><a href="https://ca.trip.com/hotels/beijing-hotel-detail-443702/jingshan-garden-hotel-beijing-forbidden-city-renovated-courtyard-near-tiananmenwangfujing/" target="_blank" rel="noopener">Trip.com</a></div></li>
+<li><b>北平国際青年旅舎</b><span class="zh" lang="zh-CN">北平国际青年旅舍(北京后海南锣鼓巷地铁站店)</span><br>南锣鼓巷駅から270m。安い枠。部屋の状態は口コミで賛否あり <span class="num">平均 約¥710〜</span><div class="links"><a href="https://us.trip.com/hotels/beijing-hotel-detail-5237826/peking-youth-hostel/" target="_blank" rel="noopener">Trip.com</a></div></li>
+</ul><p class="src">値段は Trip.com の「平均〜」の表示で、12月下旬の値段ではありません。</p></div>
+<div><h4>食べる店</h4><ul>
+<li><b>四季民福 故宮店</b><span class="zh" lang="zh-CN">四季民福烤鸭店(故宫店)</span><br>皮が薄くパリッとした北京ダック。故宮の東門そば。10:30〜21:30。いつも行列なのでネットで先に整理券 <span class="num">¥134〜180</span><div class="links"><a href="https://my.trip.com/travel-guide/foods/beijing-1-restaurant/Siji%20Minfu%20Roast%20Duck%20(Gugong)-25079814" target="_blank" rel="noopener">Trip.com</a><a class="map" href="https://uri.amap.com/search?keyword=%E5%9B%9B%E5%AD%A3%E6%B0%91%E7%A6%8F%E7%83%A4%E9%B8%AD%E5%BA%97%20%E6%95%85%E5%AE%AB%E5%BA%97&callnative=1" target="_blank" rel="noopener">地図</a></div></li>
+<li><b>便宜坊 鮮魚口店</b><span class="zh" lang="zh-CN">便宜坊烤鸭(鲜鱼口店)</span><br>閉じたかまどで焼く北京ダック。前門の近く <span class="num">¥120〜140</span><div class="links"><a href="https://ru.trip.com/blog/peking-duck-restaurants/" target="_blank" rel="noopener">北京ダックの店10選</a><a class="map" href="https://uri.amap.com/search?keyword=%E4%BE%BF%E5%AE%9C%E5%9D%8A%E7%83%A4%E9%B8%AD%20%E9%B2%9C%E9%B1%BC%E5%8F%A3%E5%BA%97&callnative=1" target="_blank" rel="noopener">地図</a></div></li>
+<li><b>聚宝源 牛街総店</b><span class="zh" lang="zh-CN">聚宝源(牛街总店)</span><br>銅鍋の羊肉しゃぶしゃぶ。冬にぴったり。行列の店 <span class="num">¥100〜200</span><div class="links"><a href="https://www.visitbeijing.com.cn/article/4PqefVQlqSe" target="_blank" rel="noopener">北京旅游网（2026-01）</a><a class="map" href="https://uri.amap.com/search?keyword=%E8%81%9A%E5%AE%9D%E6%BA%90%20%E7%89%9B%E8%A1%97%E6%80%BB%E5%BA%97&callnative=1" target="_blank" rel="noopener">地図</a></div></li>
+</ul></div>
+</div></section>
+
+<section><h4>冬の注意・最新情報</h4><ul class="warn">
+<li><b>月曜に注意</b>：故宮と天壇の建物が休み。12月下旬の月曜は12/28。月曜は長城か頤和園に。</li>
+<li><b>故宮は7日前の20:00に取る</b>。当日券はありません。</li>
+<li>什刹海の氷は12月下旬はまだの可能性が高い。</li>
+<li>寒さでスマホの電池が早く減る。モバイルバッテリーを内ポケットに。</li>
+</ul></section>
+<p class="src">出典：<a href="https://intl.dpm.org.cn/visit.html?l=en" target="_blank" rel="noopener">故宮 公式</a> · <a href="https://m.bj.bendibao.com/tour/386591.html" target="_blank" rel="noopener">北京本地宝 故宮の予約（2026-10）</a> · <a href="https://www.trip.com/blog/mutianyu-great-wall" target="_blank" rel="noopener">Trip.com 慕田峪（2026-11）</a> · <a href="https://www.news.cn/photo/20260110/bbb1f58c39d744cd83bb06d35e3000e7/c.html" target="_blank" rel="noopener">新華網 什刹海の開業（2026-01）</a></p>
+</div></details>
+  </article>
+
+  <!-- 西安 -->
+  <article class="plan" id="xian" style="--scale:2600">
+    <div class="ticket">
+      <div><span class="st">南京南</span><span class="stjp">南京南駅</span></div>
+      <div class="via"><b>4時間40分〜6時間</b><i></i>G列車</div>
+      <div><span class="st">西安北</span><span class="stjp">西安北駅</span></div>
+      <div class="fare"><b>¥540〜650</b><small>二等座・片道（飛行機なら約2時間）</small></div>
+    </div>
+    <header class="plan-head">
+      <h3><span class="stamp">安く濃く</span>西安<small lang="zh-CN">西安</small></h3>
+      <div class="total"><span class="lbl">2泊3日の合計</span><b>¥1,930〜3,210</b><span class="yen">約4.1〜6.7万円</span></div>
+      <p class="hook">兵馬俑、城壁、唐の都。歴史の教科書に載っているものが目の前に並びます。食べ物が安くておいしく、4か所の中で一番お金がかかりません。</p>
+      <ul class="fit"><li>歴史が好き</li><li>食べ歩きが好き</li><li>予算を抑えたい</li></ul>
+    </header>
+    <ul class="acts">
+      <li class="act"><span class="seal">見</span><div><b>兵馬俑</b><span class="zh" lang="zh-CN">秦始皇帝陵博物院</span><p>始皇帝の墓を守る8000体の兵士の像。1号坑の大きさに圧倒される。</p><span class="cost">¥120 · 半日</span></div></li>
+      <li class="act"><span class="seal">体</span><div><b>城壁の上を自転車で</b><span class="zh" lang="zh-CN">西安城墙</span><p>1周14kmの城壁の上を走れる。冬の晴れた日は気持ちいい。</p><span class="cost">¥54＋自転車 ¥45 · 2〜3時間</span></div></li>
+      <li class="act"><span class="seal s-food">食</span><div><b>回民街で食べ歩き</b><span class="zh" lang="zh-CN">回民街</span><p>肉夾饃（中国のハンバーガー）、羊肉のスープ、ビャンビャン麺。</p><span class="cost">¥50〜100</span></div></li>
+      <li class="act"><span class="seal s-night">夜</span><div><b>大唐不夜城</b><span class="zh" lang="zh-CN">大唐不夜城</span><p>唐の都を再現した光の通り。夜は漢服（昔の中国の服）を着た人でにぎわう。</p><span class="cost">無料</span></div></li>
+      <li class="act"><span class="seal">見</span><div><b>大雁塔</b><span class="zh" lang="zh-CN">大雁塔 / 大慈恩寺</span><p>三蔵法師がインドから持ち帰った経典を納めた塔。冬は北広場の噴水が止まる。</p><span class="cost">寺 ¥50＋塔に登る ¥30 · 1時間</span></div></li>
+      <li class="act"><span class="seal">見</span><div><b>陝西歴史博物館</b><span class="zh" lang="zh-CN">陕西历史博物馆</span><p>中国屈指の博物館。無料だが予約がすぐ埋まる。取れたら幸運。</p><span class="cost">無料・要予約 · 2時間</span></div></li>
+    </ul>
+    <div class="split">
+      <div class="panel"><h4>1日の流れ（例）</h4>
+        <div class="days">
+          <div class="day"><h5>1日目</h5><ol>
+            <li><time>8:00</time>南京南駅を出発（朝の飛行機でも可）</li>
+            <li><time>13:00</time>西安着。鐘楼のあたりに宿</li>
+            <li><time>15:00</time>大雁塔</li>
+            <li><time>18:00</time>大唐不夜城で夜の散歩</li>
+          </ol></div>
+          <div class="day"><h5>2日目</h5><ol>
+            <li><time>7:30</time>地下鉄9号線「华清池」→602路バスで兵馬俑へ</li>
+            <li><time>9:00</time>兵馬俑 1号坑→2号坑→3号坑</li>
+            <li><time>14:30</time>市内に戻る</li>
+            <li><time>17:30</time>回民街で食べ歩き</li>
+          </ol></div>
+          <div class="day"><h5>3日目</h5><ol>
+            <li><time>9:00</time>城壁の上を自転車で</li>
+            <li><time>12:00</time>ビャンビャン麺の昼ごはん</li>
+            <li><time>14:00</time>西安北駅から南京へ</li>
+          </ol></div>
+        </div>
+      </div>
+      <div class="panel"><h4>お金の内訳（1人）</h4>
+        <div class="money">
+          <div class="m"><span>交通 往復</span><div class="bar" style="--lo:900;--hi:1300"></div><span class="amt">¥900〜1,300</span></div>
+          <div class="m"><span>宿 2泊</span><div class="bar" style="--lo:400;--hi:900"></div><span class="amt">¥400〜900</span></div>
+          <div class="m"><span>入場・体験</span><div class="bar" style="--lo:270;--hi:360"></div><span class="amt">¥270〜360</span></div>
+          <div class="m"><span>食事</span><div class="bar" style="--lo:300;--hi:500"></div><span class="amt">¥300〜500</span></div>
+          <div class="m"><span>市内移動</span><div class="bar" style="--lo:60;--hi:150"></div><span class="amt">¥60〜150</span></div>
+        </div>
+        <p class="m-legend"><i class="k1"></i>節約した場合<i class="k2"></i>少しよくした場合</p>
+      </div>
+    </div>
+    <p class="note"><b>冬の注意</b>　高鉄は片道5時間前後かかるので、行きだけ飛行機にすると1日目が長く使えます。陝西歴史博物館は冬は月曜休館で、予約は5日前の17:00に始まりすぐ埋まります。兵馬俑へは地下鉄9号線が一番確実です。西安駅前で声をかけてくる「ガイド」や「兵馬俑行きバス」は偽物の報告があるので、ついて行かないでください。城壁は冬は20時に閉まります。</p>
+  <details class="deep" data-deep="xian"><summary>くわしく調べた情報<small>リンク付き・2026-11-29 調べ</small></summary>
+<div class="deep-body">
+<section><h4>行き方</h4><ul class="go">
+<li><b>南京南→西安北（高鉄）</b>：G列車は1日約15本・7:40〜18:23ごろ発。<b>4時間38分〜7時間</b>と便で大きく違う。二等座 <span class="num">¥540〜602</span>。高鉄は「南京南」発・「西安北」着（普通列車の「南京」「西安」駅と間違えない）。<a href="https://www.travelchinaguide.com/china-trains/xian-nanjing.htm" target="_blank" rel="noopener">時刻の一覧（英語・2026-05）</a></li>
+<li><b>飛行機</b>：南京禄口→西安咸陽 約2時間〜2時間20分（東方航空・吉祥航空など）。12月下旬の運賃は<span class="chk">未確認</span>。行きだけ飛行機にすると1日目が長く使える。</li>
+<li><b>西安北駅→市内</b>：地下鉄2号線で钟楼・永宁门・小寨まで乗り換えなし。</li>
+<li><b>兵馬俑へ（2026年の一番確実な方法）</b>：地下鉄で「纺织城」→<b>9号線</b>に乗り換え→「<b>华清池</b>」駅C口→約50m先の正式な乗り場から <b>602路</b>（「游5」の表示のバスも）。約¥5・約15分。<b>終点の「秦陵西」で降りると約3km離れている</b>ので注意。DiDi なら市内から ¥120〜160・45〜60分（行き先は「游客服务中心」を含む名前で入れる）。<a href="https://www.wanderinchina.com/ja/destinations/xian/terracotta-warriors/transport/" target="_blank" rel="noopener">日本語の行き方の案内（2026-07）</a></li>
+</ul></section>
+
+<section><h4>スポットごとの時間・料金・予約</h4><div class="spots">
+<div class="spot"><b>兵馬俑<span class="zh" lang="zh-CN">秦始皇帝陵博物院</span></b><div><dl>
+<dt>冬の時間</dt><dd>改札 8:30〜16:30・閉館 18:00</dd>
+<dt>料金</dt><dd>大人 <span class="num">¥120</span>（一年中同じ）。始皇帝陵（丽山园）と、間の無料シャトルも込み</dd>
+<dt>予約</dt><dd><b>ネットの事前予約が必須・当日の窓口なし</b>。公式サイトか WeChat「<span lang="zh-CN">秦始皇帝陵博物院</span>」。パスポートで予約し、原本を改札にかざす（写真では入れない）。7日前の0:00からという案内が多い。中国の電話番号が無ければ Trip.com でも買える</dd>
+<dt>新しい</dt><dd><b>2号坑の展示が新しくなり、2026年10月1日から公開</b>（XRでの再現など）</dd>
+<dt>コツ</dt><dd>朝いちばん。中は約1.5時間、改札は3回。入口は北門だけ</dd></dl>
+<div class="links"><a href="https://www.bmy.com.cn/jingtai/bmyweb/ticketing.html" target="_blank" rel="noopener">公式の購入案内</a><a href="https://chinasurvivalkit.com/blog/terracotta-army-tickets" target="_blank" rel="noopener">券の取り方（英語・2026-11）</a><a class="map" href="https://uri.amap.com/search?keyword=%E7%A7%A6%E5%A7%8B%E7%9A%87%E5%B8%9D%E9%99%B5%E5%8D%9A%E7%89%A9%E9%99%A2%20%E6%B8%B8%E5%AE%A2%E6%9C%8D%E5%8A%A1%E4%B8%AD%E5%BF%83&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+
+<div class="spot"><b>陝西歴史博物館<span class="zh" lang="zh-CN">陕西历史博物馆 本馆</span></b><div><dl>
+<dt>時間</dt><dd>9:00〜17:30（入館16:30まで）。<b>冬は毎週月曜休み</b>（12/28が月曜）。分館の秦汉馆は火曜休み</dd>
+<dt>料金</dt><dd>常設展は無料（唐の壁画の展示室などは別料金）</dd>
+<dt>予約</dt><dd>① WeChat で「<span lang="zh-CN">陕西历史博物馆</span>」を開く（中国語だけ）② 「本馆」を選ぶ ③ <b>5日前の17:00ちょうどに受付開始</b> ④ 名前とパスポート番号をパスポートどおりに入れる ⑤ 1回5人まで。同じ人は30日に1回だけという情報も。すぐ埋まるので、前もって入力してアラームを</dd>
+<dt>行き方</dt><dd>3・4号線「大雁塔」から歩いて約10分</dd></dl>
+<div class="links"><a href="https://www.sxhm.com" target="_blank" rel="noopener">公式サイト</a><a href="https://www.travelchinaguide.com/attraction/shaanxi/xian/provincial_museum/tour-tips.htm" target="_blank" rel="noopener">予約のコツ（英語）</a><a class="map" href="https://uri.amap.com/search?keyword=%E9%99%95%E8%A5%BF%E5%8E%86%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A6%86&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+
+<div class="spot"><b>城壁<span class="zh" lang="zh-CN">西安城墙 永宁门</span></b><div><dl>
+<dt>冬の時間</dt><dd>南門は11〜2月 8:00〜20:00</dd>
+<dt>料金</dt><dd>大人 <span class="num">¥54</span>・学生 ¥27。自転車 1人乗り約¥45／3時間（雨の日は貸し出し停止）</dd>
+<dt>予約</dt><dd>小程序「<span lang="zh-CN">西安城墙景区</span>」でパスポートを使って。窓口でも買える</dd>
+<dt>コツ</dt><dd>夕方〜日の入り。自転車は16時前後に借りる。上は風が強いので手袋必須。2号線「永宁门」</dd></dl>
+<div class="links"><a href="https://www.wanderinchina.com/destinations/xian/city-wall/" target="_blank" rel="noopener">城壁の案内（英語・2026-09）</a><a class="map" href="https://uri.amap.com/search?keyword=%E8%A5%BF%E5%AE%89%E5%9F%8E%E5%A2%99%20%E6%B0%B8%E5%AE%81%E9%97%A8&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+
+<div class="spot"><b>大雁塔・大慈恩寺<span class="zh" lang="zh-CN">大雁塔 · 大慈恩寺</span></b><div><dl>
+<dt>料金</dt><dd>寺 <span class="num">¥50</span>＋塔に登るなら別に ¥30（塔の下の窓口だけで売る・出典1件）</dd>
+<dt>予約</dt><dd>小程序「<span lang="zh-CN">大慈恩寺</span>」「<span lang="zh-CN">西安旅游</span>」か窓口</dd>
+<dt>冬</dt><dd>北広場の音楽噴水は12月〜2月は止まる。寺の行事で臨時に閉まることがある</dd></dl>
+<div class="links"><a href="https://www.wanderinchina.com/zh/destinations/xian/giant-wild-goose-pagoda/" target="_blank" rel="noopener">大雁塔の案内（中国語）</a><a class="map" href="https://uri.amap.com/search?keyword=%E8%A5%BF%E5%AE%89%20%E5%A4%A7%E9%9B%81%E5%A1%94%20%E5%8C%97%E5%B9%BF%E5%9C%BA&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+
+<div class="spot"><b>大唐不夜城<span class="zh" lang="zh-CN">大唐不夜城</span></b><div><dl>
+<dt>時間・料金</dt><dd>無料・予約不要。冬は17:30〜18:00ごろに明かりがつく（出典1件）。12/24〜25と大晦日は混む</dd></dl>
+<div class="links"><a class="map" href="https://uri.amap.com/search?keyword=%E8%A5%BF%E5%AE%89%20%E5%A4%A7%E5%94%90%E4%B8%8D%E5%A4%9C%E5%9F%8E&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+</div></section>
+
+<section><div class="places">
+<div><h4>宿の候補（Trip.com に「どの国の人も泊まれる」と表示あり）</h4><ul>
+<li><b>ラマダ 鐘楼 回民街店</b><span class="zh" lang="zh-CN">西安钟楼华美达酒店(回民街店)</span><br>回民街・鐘楼まで歩ける。北大街駅から約500m <span class="num">約¥490〜</span><div class="links"><a href="https://www.trip.com/hotels/xi-an-hotel-detail-474262/ramada-bell-tower-hotel-xi-an/" target="_blank" rel="noopener">Trip.com</a></div></li>
+<li><b>ノボテル 鐘楼</b><span class="zh" lang="zh-CN">西安钟楼诺富特酒店</span><br>鐘楼の真ん前。評価9.6 <span class="num">約¥400〜740</span><div class="links"><a href="https://www.trip.com/t/GuqE2avB2P2" target="_blank" rel="noopener">Trip.com</a></div></li>
+<li><b>ウィーン国際 大雁塔店</b><span class="zh" lang="zh-CN">维也纳国际酒店(西安大雁塔大唐不夜城店)</span><br>夜の大唐不夜城と陝西歴史博物館に歩ける <span class="num">約¥580〜</span><div class="links"><a href="https://www.trip.com/t/ynrdGIWG8P2" target="_blank" rel="noopener">Trip.com</a></div></li>
+</ul></div>
+<div><h4>回民街で食べる</h4><ul>
+<li><b>老孫家泡馍 西羊市店</b><span class="zh" lang="zh-CN">毅祥斋老孙家泡馍(西羊市店)</span><br>羊肉のスープにパンをちぎって入れる名物。9:00〜21:30 <span class="num">¥30〜50</span><div class="links"><a href="https://us.trip.com/restaurant/china/xian/detail/restaurant-11220080/" target="_blank" rel="noopener">Trip.com</a><a class="map" href="https://uri.amap.com/search?keyword=%E8%80%81%E5%AD%99%E5%AE%B6%E6%B3%A1%E9%A6%8D%20%E8%A5%BF%E7%BE%8A%E5%B8%82&callnative=1" target="_blank" rel="noopener">地図</a></div></li>
+<li><b>老米家 北广济街店</b><span class="zh" lang="zh-CN">果渊斋老米家(北广济街店)</span><br>炒めた泡馍。<b>6:00〜15:30で昼まで</b>。似た名前の店が多いので注意<div class="links"><a href="https://uk.trip.com/restaurant/china/xi'an/detail/Guoyuanzhailaomijia(beiguangjijiedian)-11216455" target="_blank" rel="noopener">Trip.com</a><a class="map" href="https://uri.amap.com/search?keyword=%E8%80%81%E7%B1%B3%E5%AE%B6%20%E5%8C%97%E5%B9%BF%E6%B5%8E%E8%A1%97&callnative=1" target="_blank" rel="noopener">地図</a></div></li>
+<li><b>賈三灌湯包子 北院门総店</b><span class="zh" lang="zh-CN">西安贾三灌汤包</span><br>牛肉のスープ入り包子。鼓楼の近く。8:30〜22:30<div class="links"><a href="https://nz.trip.com/restaurant/china/xi'an/detail/Xi%20an%20Jiasan%20Stuffed%20With%20Juicy%20Pork%20Baoziguan-208275" target="_blank" rel="noopener">Trip.com</a><a class="map" href="https://uri.amap.com/search?keyword=%E8%B4%BE%E4%B8%89%E7%81%8C%E6%B1%A4%E5%8C%85%20%E5%8C%97%E9%99%A2%E9%97%A8&callnative=1" target="_blank" rel="noopener">地図</a></div></li>
+</ul><p class="src">回民街はイスラム教の人の店が多く、豚肉とお酒は出ないのがふつうです。</p></div>
+</div></section>
+
+<section><h4>冬の注意・最新情報</h4><ul class="warn">
+<li>12月の平均は最高7℃・最低−3℃。城壁の上と兵馬俑の館内はとても冷える。</li>
+<li><b>陝西歴史博物館は月曜休み</b>・予約は5日前の17:00。兵馬俑も事前予約が必須。</li>
+<li>西安駅前の偽の「兵馬俑行きバス」・客引きに注意。</li>
+</ul></section>
+<p class="src">出典：<a href="http://www.bmy.com.cn/index.html" target="_blank" rel="noopener">秦始皇帝陵博物院 公式</a> · <a href="https://m.gmw.cn/2026-09/30/content_1304570200.htm" target="_blank" rel="noopener">光明網 2号坑の公開（2026-09）</a> · <a href="https://m.gmw.cn/2025-10/14/content_1304185195.htm" target="_blank" rel="noopener">光明網 陝西歴史博物館の冬の時間</a> · <a href="https://www.wanderinchina.com/destinations/xian/shaanxi-history-museum/" target="_blank" rel="noopener">陝西歴史博物館の案内（2026-09）</a></p>
+</div></details>
+  </article>
+
+  <!-- ハルビン -->
+  <article class="plan" id="harbin" style="--scale:2600">
+    <div class="ticket">
+      <div><span class="st">南京禄口</span><span class="stjp">南京禄口空港</span></div>
+      <div class="via"><b>約3時間</b><i></i>飛行機</div>
+      <div><span class="st">哈尔滨太平</span><span class="stjp">ハルビン太平空港</span></div>
+      <div class="fare"><b>¥600〜1,300</b><small>片道・年末は高め</small></div>
+    </div>
+    <header class="plan-head">
+      <h3><span class="stamp">冬だけ</span>ハルビン<small lang="zh-CN">哈尔滨</small></h3>
+      <div class="total"><span class="lbl">2泊3日の合計</span><b>¥2,600〜5,550</b><span class="yen">約5.5〜11.7万円</span></div>
+      <p class="hook">氷で作った城が夜に光る、12月中旬から2月までしかない景色です。−20℃の世界は、それだけで一生の話の種になります。</p>
+      <ul class="fit"><li>ここでしか見られない物が見たい</li><li>寒さを楽しめる</li><li>夜景が好き</li></ul>
+    </header>
+    <ul class="acts">
+      <li class="act"><span class="seal s-night">夜</span><div><b>氷雪大世界</b><span class="zh" lang="zh-CN">哈尔滨冰雪大世界</span><p>氷のブロックで作った城や滑り台。日が暮れる16時ごろから光り出す。</p><span class="cost">今季は「12月中旬開業」・料金は未発表（昨季 ¥298〜328）· 4時間</span></div></li>
+      <li class="act"><span class="seal">歩</span><div><b>中央大街</b><span class="zh" lang="zh-CN">中央大街</span><p>ロシア風の建物が並ぶ石畳の通り。通りの先は凍った松花江。</p><span class="cost">無料 · 2時間</span></div></li>
+      <li class="act"><span class="seal">見</span><div><b>聖ソフィア大聖堂</b><span class="zh" lang="zh-CN">圣索菲亚教堂</span><p>緑の丸屋根のロシア正教の教会。夜のライトアップがきれい。</p><span class="cost">外から見るなら無料</span></div></li>
+      <li class="act"><span class="seal">体</span><div><b>凍った川で遊ぶ</b><span class="zh" lang="zh-CN">松花江冰雪嘉年华</span><p>川の上の氷で、長い滑り台、雪上自転車、馬そり。昨季は12月25日開業。</p><span class="cost">料金は現地で確認</span></div></li>
+      <li class="act"><span class="seal">見</span><div><b>太陽島の雪の像</b><span class="zh" lang="zh-CN">太阳岛雪博会</span><p>雪で作った巨大な像が並ぶ。昼に見るならこちら。昨季は12月31日開業で、12月下旬はまだの可能性が高い。</p><span class="cost">料金は現地で確認 · 2時間</span></div></li>
+      <li class="act"><span class="seal s-food">食</span><div><b>東北料理とアイス</b><span class="zh" lang="zh-CN">锅包肉 / 马迭尔冰棍</span><p>甘酸っぱい豚の揚げ物と水餃子。−20℃の外で食べる名物のアイス。</p><span class="cost">料理 ¥50〜100 · アイス ¥5〜15</span></div></li>
+    </ul>
+    <div class="split">
+      <div class="panel"><h4>1日の流れ（例）</h4>
+        <div class="days">
+          <div class="day"><h5>1日目</h5><ol>
+            <li><time>9:00</time>南京禄口空港を出発</li>
+            <li><time>12:30</time>ハルビン着。中央大街の近くに宿</li>
+            <li><time>14:30</time>中央大街を歩いてアイス</li>
+            <li><time>16:30</time>聖ソフィア大聖堂のライトアップ</li>
+            <li><time>18:30</time>東北料理の夕食</li>
+          </ol></div>
+          <div class="day"><h5>2日目</h5><ol>
+            <li><time>10:00</time>凍った松花江で遊ぶ</li>
+            <li><time>12:30</time>昼ごはん・宿で一度温まる</li>
+            <li><time>15:00</time>氷雪大世界（明るいうちに入る）</li>
+            <li><time>16:30</time>ライトアップが始まる</li>
+            <li><time>20:00</time>宿へ戻る</li>
+          </ol></div>
+          <div class="day"><h5>3日目</h5><ol>
+            <li><time>9:30</time>太陽島の雪の像（開いていれば）か防洪記念塔</li>
+            <li><time>12:30</time>水餃子の昼ごはん</li>
+            <li><time>15:00</time>空港から南京へ</li>
+          </ol></div>
+        </div>
+      </div>
+      <div class="panel"><h4>お金の内訳（1人）</h4>
+        <div class="money">
+          <div class="m"><span>飛行機 往復</span><div class="bar" style="--lo:1200;--hi:2600"></div><span class="amt">¥1,200〜2,600</span></div>
+          <div class="m"><span>宿 2泊</span><div class="bar" style="--lo:500;--hi:1200"></div><span class="amt">¥500〜1,200</span></div>
+          <div class="m"><span>入場・体験</span><div class="bar" style="--lo:350;--hi:700"></div><span class="amt">¥350〜700</span></div>
+          <div class="m"><span>食事</span><div class="bar" style="--lo:350;--hi:550"></div><span class="amt">¥350〜550</span></div>
+          <div class="m"><span>市内移動</span><div class="bar" style="--lo:100;--hi:200"></div><span class="amt">¥100〜200</span></div>
+          <div class="m"><span>防寒グッズ</span><div class="bar" style="--lo:100;--hi:300"></div><span class="amt">¥100〜300</span></div>
+        </div>
+        <p class="m-legend"><i class="k1"></i>節約した場合<i class="k2"></i>少しよくした場合</p>
+      </div>
+    </div>
+    <p class="note"><b>冬の注意</b>　2026〜27年の氷雪大世界は「12月中旬開業」とだけ発表され、正確な日と料金は11月29日時点で未発表です（昨季は12月17日開業・大人328元）。松花江の遊び場は昨季12月25日、太陽島は12月31日に開いたので、<b>行くなら12月26日以降</b>が全部そろいやすいです。寒さでスマホの電池が急に落ちるので、スマホとモバイルバッテリーは服の内ポケットへ。厚手の手袋・帽子・カイロ・滑りにくい靴は必須で、現地の店でも安く買えます。飛行機は早く買うほど安くなります。</p>
+  <details class="deep" data-deep="harbin"><summary>くわしく調べた情報<small>リンク付き・2026-11-29 調べ</small></summary>
+<div class="deep-body">
+<section><h4>行き方</h4><ul class="go">
+<li><b>南京禄口→哈尔滨太平（直行便）</b>：1日約6本・約2時間40分〜3時間。吉祥航空・九元航空・厦門航空・深圳航空など。便の例：九元 AQ1375 12:55→15:55、東航 MU2679 15:30→18:15（日付不明・参考）。<a href="https://us.trip.com/flights/nanjing-to-harbin/airfares-nkg-hrb/" target="_blank" rel="noopener">Trip.com 南京→ハルビン</a></li>
+<li><b>運賃</b>：12月上旬の最安は片道 約¥580（USD81）。<b>12月下旬の値段は未確認</b>で、冬は高い時期。片道 ¥600〜1,800 の幅で見て、日付を入れて確かめる。</li>
+<li><b>モバイルバッテリー</b>：<b>3Cマークが無いと国内線に持ち込めない</b>（2025年6月から）。預け荷物には入れない。</li>
+<li><b>空港→中央大街</b>：空港バス3号線 <span class="num">¥20</span>（T2 1階7番ドアの外）。「中央大街（朝鮮商店）」で降りる。タクシーなら約¥120・40〜60分。空港に地下鉄は無い。</li>
+</ul></section>
+
+<section><h4>スポットごとの時間・料金・予約</h4><div class="spots">
+<div class="spot"><b>氷雪大世界<span class="zh" lang="zh-CN">哈尔滨冰雪大世界（第28回）</span></b><div><dl>
+<dt>開業</dt><dd><b>「12月中旬」とだけ発表</b>。正確な日・料金・発売日は11/28時点で未発表。「12/15開業・発売中」という投稿はうそ、という注意あり</dd>
+<dt>料金</dt><dd>今季は未発表。昨季は大人 ¥328・開業1週目 ¥298・24歳以下の学生など ¥240（日本の学生証で使えるかは<span class="chk">未確認</span>）</dd>
+<dt>今季</dt><dd>過去最大の125万㎡・氷の建物1000以上・滑り台約100本・120mの観覧車・『アナと雪の女王』のエリア</dd>
+<dt>買い方</dt><dd>実名制のネット購入（Trip.com・携程・Alipay など）。<b>わな</b>：「明日使える」券は屋内の「<span lang="zh-CN">梦幻冰雪馆</span>」のことがある。外の本会場の券と間違えない</dd>
+<dt>コツ</dt><dd>15〜16時に入って夕日→夜のライトアップ。観覧車は風で止まるので先に。地下鉄2号線「冰雪大世界」駅。帰りはタクシーがつかまりにくい</dd></dl>
+<div class="links"><a href="https://gochina.com.tw/harbin-ice-snow-world/" target="_blank" rel="noopener">2026〜27のまとめ（2026-11-28）</a><a href="https://m.21jingji.com/article/20261127/herald/a18c74d52dd2a02bfb049527dc69bdf0.html" target="_blank" rel="noopener">21世紀経済報道 今季の中身</a><a href="https://post.smzdm.com/p/a3m4m9xk/" target="_blank" rel="noopener">開業前の注意</a><a class="map" href="https://uri.amap.com/search?keyword=%E5%93%88%E5%B0%94%E6%BB%A8%E5%86%B0%E9%9B%AA%E5%A4%A7%E4%B8%96%E7%95%8C&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+
+<div class="spot"><b>中央大街<span class="zh" lang="zh-CN">中央大街</span></b><div><dl>
+<dt>時間</dt><dd>通りなので無料・いつでも。夕方〜夜のライトアップがきれい</dd>
+<dt>行き方</dt><dd>地下鉄2号線「中央大街」駅。北の端から防洪記念塔・凍った松花江・濱洲鉄道橋へ歩ける</dd></dl>
+<div class="links"><a href="https://sg.trip.com/guide/transport/harbin-transport.html" target="_blank" rel="noopener">Trip.com ハルビンの交通（2026-11）</a><a class="map" href="https://uri.amap.com/search?keyword=%E5%93%88%E5%B0%94%E6%BB%A8%20%E4%B8%AD%E5%A4%AE%E5%A4%A7%E8%A1%97&callnative=1" target="_blank" rel="noopener">地図</a><a class="map" href="https://uri.amap.com/search?keyword=%E5%93%88%E5%B0%94%E6%BB%A8%20%E9%98%B2%E6%B4%AA%E7%BA%AA%E5%BF%B5%E5%A1%94&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+
+<div class="spot"><b>聖ソフィア大聖堂<span class="zh" lang="zh-CN">圣索菲亚教堂</span></b><div><dl>
+<dt>時間・料金</dt><dd><span class="chk">未確認</span>。外から夜のライトアップを見るなら無料。中央大街から歩ける</dd></dl>
+<div class="links"><a class="map" href="https://uri.amap.com/search?keyword=%E5%93%88%E5%B0%94%E6%BB%A8%20%E5%9C%A3%E7%B4%A2%E8%8F%B2%E4%BA%9A%E6%95%99%E5%A0%82&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+
+<div class="spot"><b>松花江の氷の遊び場<span class="zh" lang="zh-CN">哈尔滨松花江冰雪嘉年华</span></b><div><dl>
+<dt>開業</dt><dd><b>昨季は12月25日開業</b>。12/22〜24 だとまだの可能性</dd>
+<dt>中身</dt><dd>昨季は145万㎡・約60種類（雪の馬車・氷上綱引きなど）。料金は<span class="chk">未確認</span></dd></dl>
+<div class="links"><a href="https://www.news.cn/photo/20251225/80f53e9a013244fb84afc9dc94e43532/c.html" target="_blank" rel="noopener">新華網 昨季の開業</a><a class="map" href="https://uri.amap.com/search?keyword=%E5%93%88%E5%B0%94%E6%BB%A8%E6%9D%BE%E8%8A%B1%E6%B1%9F%E5%86%B0%E9%9B%AA%E5%98%89%E5%B9%B4%E5%8D%8E&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+
+<div class="spot"><b>太陽島の雪の像<span class="zh" lang="zh-CN">太阳岛国际雪雕艺术博览会</span></b><div><dl>
+<dt>開業</dt><dd><b>昨季は12月31日開業</b>。12/22〜30 の旅だと開いていない可能性が高い</dd>
+<dt>料金</dt><dd><span class="chk">未確認</span></dd></dl>
+<div class="links"><a href="https://www.chinanews.com.cn/sh/2025/12-31/10543499.shtml" target="_blank" rel="noopener">中国新聞網 昨季の開業</a><a class="map" href="https://uri.amap.com/search?keyword=%E5%93%88%E5%B0%94%E6%BB%A8%20%E5%A4%AA%E9%98%B3%E5%B2%9B%E9%9B%AA%E5%8D%9A%E4%BC%9A&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+</div></section>
+
+<section><div class="places">
+<div><h4>宿の候補（Trip.com に「どの国の人も泊まれる」と表示あり）</h4><ul>
+<li><b>振寧酒店</b><span class="zh" lang="zh-CN">哈尔滨振宁酒店(中央大街地铁站索菲亚教堂店)</span><br>中央大街駅まで540m・ソフィア教堂も近い。安め。評価9.2 <span class="num">平均 約¥740〜</span><div class="links"><a href="https://sg.trip.com/hotels/harbin-hotel-detail-4398704/harbin-zhenning-hotel/" target="_blank" rel="noopener">Trip.com</a></div></li>
+<li><b>メルキュール 中央大街ソフィア</b><span class="zh" lang="zh-CN">哈尔滨中央大街索菲亚美居酒店</span><br>中央大街駅まで930m。評価9.7 <span class="num">平均 約¥1,150〜</span><div class="links"><a href="https://sg.trip.com/hotels/harbin-hotel-detail-669461/ibis-hotel-harbin-sofia-church/" target="_blank" rel="noopener">Trip.com</a></div></li>
+<li><b>大洋君逸・庭院美景</b><span class="zh" lang="zh-CN">哈尔滨大洋君逸·庭院美景酒店</span><br>中央大街駅まで340m。評価9.8。高め <span class="num">平均 約¥2,100〜</span><div class="links"><a href="https://sg.trip.com/hotels/harbin-hotel-detail-20581822/junyi-hotel-harbin-central-street/" target="_blank" rel="noopener">Trip.com</a></div></li>
+</ul><p class="src">中央大街のあたりに泊まると、地下鉄2号線1本で氷雪大世界へ行け、空港バスも止まります。冰雪大世界の開業後は宿代が上がりやすい。</p></div>
+<div><h4>食べる</h4><ul>
+<li><b>マディエルのアイス</b><span class="zh" lang="zh-CN">马迭尔冰棍</span><br>中央大街の名物。外で食べる。ロシアパンも<div class="links"><a class="map" href="https://uri.amap.com/search?keyword=%E5%93%88%E5%B0%94%E6%BB%A8%20%E9%A9%AC%E8%BF%AD%E5%B0%94%E5%86%B0%E6%A3%8D%20%E4%B8%AD%E5%A4%AE%E5%A4%A7%E8%A1%97&callnative=1" target="_blank" rel="noopener">地図</a></div></li>
+<li><b>道里の夜市</b><span class="zh" lang="zh-CN">道里夜市</span><br>屋台の食べ歩き<div class="links"><a class="map" href="https://uri.amap.com/search?keyword=%E5%93%88%E5%B0%94%E6%BB%A8%20%E9%81%93%E9%87%8C%E5%A4%9C%E5%B8%82&callnative=1" target="_blank" rel="noopener">地図</a></div></li>
+<li><b>锅包肉の店</b><br>店名・予算は<span class="chk">未確認</span>（今回は調べきれず）。現地で大众点评を見て選ぶのが確実</li>
+</ul></div>
+</div></section>
+
+<section><h4>冬の注意・最新情報</h4><ul class="warn">
+<li><b>寒さ</b>：夜は−20〜−30℃、川辺は風で体感−35℃近く。あったか下着＋フリース＋風を通さないダウン。ジーンズは避け、厚い靴下・滑らない雪靴・予備の手袋。40〜50分ごとに室内で温まる。</li>
+<li><b>行く日</b>：氷雪大世界は「12月中旬」、松花江は昨季12/25、太陽島は昨季12/31。<b>正式な発表を待ってから日にちを決める</b>のが安全。</li>
+<li>帰りの飛行機は雪で遅れることがある。氷雪大世界の直後の便は避ける。</li>
+</ul></section>
+<p class="src">出典：<a href="https://gochina.com.tw/harbin-ice-snow-world/" target="_blank" rel="noopener">gochina（2026-11-28）</a> · <a href="https://cn.chinadaily.com.cn/a/202512/17/WS6942bc9ea310942cc4997362.html" target="_blank" rel="noopener">中国日報 昨季の開業</a> · <a href="https://m.maigoo.com/news/656750.html" target="_blank" rel="noopener">空港バス</a> · <a href="https://www.news.cn/fortune/20250626/b6d0700fd15d451bb184933b52ea8b3f/c.html" target="_blank" rel="noopener">新華網 モバイルバッテリーの決まり</a></p>
+</div></details>
+  </article>
+
+  <!-- 成都 -->
+  <article class="plan" id="chengdu" style="--scale:2600">
+    <div class="ticket">
+      <div><span class="st">南京禄口</span><span class="stjp">南京禄口空港</span></div>
+      <div class="via"><b>約2時間40分</b><i></i>飛行機</div>
+      <div><span class="st">成都天府</span><span class="stjp">成都天府空港／双流空港</span></div>
+      <div class="fare"><b>¥500〜1,100</b><small>片道</small></div>
+    </div>
+    <header class="plan-head">
+      <h3><span class="stamp">寒さが苦手なら</span>成都<small lang="zh-CN">成都</small></h3>
+      <div class="total"><span class="lbl">2泊3日の合計</span><b>¥2,110〜4,370</b><span class="yen">約4.4〜9.2万円</span></div>
+      <p class="hook">パンダと火鍋。4か所の中で一番暖かく、ゆったりした街です。茶館でのんびりする時間そのものが、成都の楽しみ方です。</p>
+      <ul class="fit"><li>パンダが見たい</li><li>辛い物が好き</li><li>寒いのは嫌</li></ul>
+    </header>
+    <ul class="acts">
+      <li class="act"><span class="seal">見</span><div><b>パンダ基地</b><span class="zh" lang="zh-CN">成都大熊猫繁育研究基地</span><p>何十頭ものパンダが暮らす研究施設。朝ごはんの時間（8〜10時）が一番よく動く。14日前から予約。</p><span class="cost">¥55 · 半日</span></div></li>
+      <li class="act"><span class="seal s-food">食</span><div><b>本場の火鍋</b><span class="zh" lang="zh-CN">火锅</span><p>しびれる辛さ。辛さが苦手なら「鴛鴦鍋」で半分を白いスープに。</p><span class="cost">¥80〜150</span></div></li>
+      <li class="act"><span class="seal">体</span><div><b>茶館と耳かき</b><span class="zh" lang="zh-CN">鹤鸣茶社 / 采耳</span><p>人民公園の古い茶館。お茶を飲みながら、職人の耳かきを受ける。</p><span class="cost">お茶 ¥20〜40 · 耳かき ¥30〜80</span></div></li>
+      <li class="act"><span class="seal s-night">夜</span><div><b>川劇の変面</b><span class="zh" lang="zh-CN">川剧变脸</span><p>一瞬で顔の面が変わる四川の芸。お茶付きの劇場で1時間半。</p><span class="cost">¥148〜308（蜀风雅韵）</span></div></li>
+      <li class="act"><span class="seal">歩</span><div><b>寛窄巷子と錦里</b><span class="zh" lang="zh-CN">宽窄巷子 / 锦里</span><p>古い路地をきれいに残した通り。屋台の軽食が並ぶ。</p><span class="cost">無料 · 2時間</span></div></li>
+      <li class="act"><span class="seal">見</span><div><b>武侯祠</b><span class="zh" lang="zh-CN">武侯祠</span><p>三国志の諸葛孔明と劉備をまつる場所。錦里のすぐ隣。</p><span class="cost">¥50 · 1.5時間</span></div></li>
+    </ul>
+    <div class="split">
+      <div class="panel"><h4>1日の流れ（例）</h4>
+        <div class="days">
+          <div class="day"><h5>1日目</h5><ol>
+            <li><time>9:00</time>南京禄口空港を出発</li>
+            <li><time>12:30</time>成都着。春熙路のあたりに宿</li>
+            <li><time>14:30</time>人民公園の茶館で耳かき</li>
+            <li><time>16:30</time>寛窄巷子</li>
+            <li><time>19:00</time>火鍋</li>
+          </ol></div>
+          <div class="day"><h5>2日目</h5><ol>
+            <li><time>8:00</time>パンダ基地（冬は8時から。午前の券で入る）</li>
+            <li><time>13:00</time>昼ごはん（担々麺）</li>
+            <li><time>15:00</time>武侯祠と錦里</li>
+            <li><time>19:30</time>川劇の変面</li>
+          </ol></div>
+          <div class="day"><h5>3日目</h5><ol>
+            <li><time>10:00</time>太古里・春熙路を散歩</li>
+            <li><time>12:00</time>四川料理の昼ごはん</li>
+            <li><time>15:00</time>空港から南京へ</li>
+          </ol></div>
+        </div>
+      </div>
+      <div class="panel"><h4>お金の内訳（1人）</h4>
+        <div class="money">
+          <div class="m"><span>飛行機 往復</span><div class="bar" style="--lo:1000;--hi:2200"></div><span class="amt">¥1,000〜2,200</span></div>
+          <div class="m"><span>宿 2泊</span><div class="bar" style="--lo:400;--hi:900"></div><span class="amt">¥400〜900</span></div>
+          <div class="m"><span>入場・体験</span><div class="bar" style="--lo:300;--hi:520"></div><span class="amt">¥300〜520</span></div>
+          <div class="m"><span>食事</span><div class="bar" style="--lo:350;--hi:600"></div><span class="amt">¥350〜600</span></div>
+          <div class="m"><span>市内移動</span><div class="bar" style="--lo:60;--hi:150"></div><span class="amt">¥60〜150</span></div>
+        </div>
+        <p class="m-legend"><i class="k1"></i>節約した場合<i class="k2"></i>少しよくした場合</p>
+      </div>
+    </div>
+    <p class="note"><b>冬の注意</b>　冬の成都は晴れが少なく、どんより曇る日が多いです。パンダは寒いほうが元気なので、冬はむしろ見やすい季節。空港が2つ（天府・双流）あるので、航空券の到着空港を確かめてください。天府空港は市内まで地下鉄で約1時間かかります。</p>
+  <details class="deep" data-deep="chengdu"><summary>くわしく調べた情報<small>リンク付き・2026-11-29 調べ</small></summary>
+<div class="deep-body">
+<section><h4>行き方</h4><ul class="go">
+<li><b>南京禄口→成都（直行便）</b>：「宁蓉快线」で<b>1日平均20便</b>・7:20〜22:15。約2時間25分〜3時間。12月上旬の直行の片道は約¥520〜570。<b>12月下旬は未確認</b>で、年末は上がりやすい。<a href="https://ae.trip.com/flights/nanjing-to-chengdu/airfares-nkg-ctu" target="_blank" rel="noopener">Trip.com 南京→成都</a></li>
+<li><b>空港は2つ</b>：<b>双流（CTU）が市内に近い</b>（地下鉄10号線で約30分→太平园で3号線）。天府（TFU）は遠い（18号線の快速で火车南站まで約37分・終電23:30）。値段が同じなら双流行きを選ぶ。</li>
+<li><b>パンダ基地へ</b>：地下鉄3号線「熊猫大道」駅A口→<b>408路の直通バス</b>で南門へ。数元・60〜90分。DiDi なら市内から ¥50〜80・30〜45分。<a href="https://chinasurvivalkit.com/blog/chengdu-panda-base-guide" target="_blank" rel="noopener">パンダ基地の行き方（英語・2026-11）</a></li>
+</ul></section>
+
+<section><h4>スポットごとの時間・料金・予約</h4><div class="spots">
+<div class="spot"><b>パンダ基地<span class="zh" lang="zh-CN">成都大熊猫繁育研究基地</span></b><div><dl>
+<dt>冬の時間</dt><dd><b>午前の券は8:00〜12:00に入る／午後の券は12:00〜16:30</b>。午後の券の人は早く来ても入れない</dd>
+<dt>料金</dt><dd>大人 <span class="num">¥55</span>。園内カート ¥30（乗り放題・広いので便利）</dd>
+<dt>予約</dt><dd>実名制・<b>14日前から</b>。WeChat、Trip.com／携程など。<b>パスポートで予約・入園できる</b>（公式）。非公式の「優先入場」業者に注意</dd>
+<dt>コツ</dt><dd>午前の券で8:00に入る。8〜10時の朝ごはんが一番動く</dd></dl>
+<div class="links"><a href="https://www.panda.org.cn/en/service/ticket/" target="_blank" rel="noopener">パンダ基地 公式（英語）</a><a href="https://cbgc.scol.com.cn/news/7233620" target="_blank" rel="noopener">冬の時間の公告（2026-01）</a><a class="map" href="https://uri.amap.com/search?keyword=%E6%88%90%E9%83%BD%E5%A4%A7%E7%86%8A%E7%8C%AB%E7%B9%81%E8%82%B2%E7%A0%94%E7%A9%B6%E5%9F%BA%E5%9C%B0%20%E5%8D%97%E9%97%A8&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+
+<div class="spot"><b>川劇の変面<span class="zh" lang="zh-CN">蜀风雅韵（文化公园内）</span></b><div><dl>
+<dt>時間</dt><dd>夜20:00ごろの回が基本・80〜90分。混む時期は18:00と20:00。12月の回は前日に Trip.com で日付を選んで確かめる</dd>
+<dt>料金</dt><dd>C席 <span class="num">¥148</span>・B席 ¥168・A席 ¥208・VIP ¥248（割引後）</dd>
+<dt>受け取り</dt><dd>文化公园の東門の窓口で開演30分前から。宽窄巷子の近く</dd></dl>
+<div class="links"><a href="https://sg.trip.com/things-to-do/detail/100719094" target="_blank" rel="noopener">Trip.com</a><a href="https://www.sichuantravelguide.com/chengdu/attractions/shu-feng-ya-yun-theater.html" target="_blank" rel="noopener">劇場の案内（英語）</a><a class="map" href="https://uri.amap.com/search?keyword=%E6%88%90%E9%83%BD%20%E8%9C%80%E9%A3%8E%E9%9B%85%E9%9F%B5%20%E6%96%87%E5%8C%96%E5%85%AC%E5%9B%AD&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+
+<div class="spot"><b>茶館と耳かき<span class="zh" lang="zh-CN">鹤鸣茶社（人民公园内）</span></b><div><dl>
+<dt>情報</dt><dd>時間・値段は今回<span class="chk">未確認</span>（前の資料のまま：お茶 ¥20〜40・耳かき ¥30〜80）</dd></dl>
+<div class="links"><a class="map" href="https://uri.amap.com/search?keyword=%E6%88%90%E9%83%BD%20%E4%BA%BA%E6%B0%91%E5%85%AC%E5%9B%AD%20%E9%B9%A4%E9%B8%A3%E8%8C%B6%E7%A4%BE&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+
+<div class="spot"><b>武侯祠・錦里・寛窄巷子<span class="zh" lang="zh-CN">武侯祠 · 锦里 · 宽窄巷子</span></b><div><dl>
+<dt>情報</dt><dd>錦里と寛窄巷子は無料で歩ける古い町並み。武侯祠（武侯祠大街231号）の料金・時間は今回<span class="chk">未確認</span>（前の資料では¥50）</dd></dl>
+<div class="links"><a class="map" href="https://uri.amap.com/search?keyword=%E6%88%90%E9%83%BD%E6%AD%A6%E4%BE%AF%E7%A5%A0%E5%8D%9A%E7%89%A9%E9%A6%86&callnative=1" target="_blank" rel="noopener">地図</a><a class="map" href="https://uri.amap.com/search?keyword=%E6%88%90%E9%83%BD%20%E9%94%A6%E9%87%8C&callnative=1" target="_blank" rel="noopener">地図</a><a class="map" href="https://uri.amap.com/search?keyword=%E6%88%90%E9%83%BD%20%E5%AE%BD%E7%AA%84%E5%B7%B7%E5%AD%90&callnative=1" target="_blank" rel="noopener">地図</a></div></div></div>
+</div></section>
+
+<section><div class="places">
+<div><h4>宿の候補（Trip.com に「どの国の人も泊まれる」と表示あり）</h4><ul>
+<li><b>全季酒店 太古里春熙路店</b><span class="zh" lang="zh-CN">全季酒店(成都太古里春熙路店)</span><br>街の中心。天府広場駅から約730m。評価9.7 <span class="num">約¥380〜770</span><div class="links"><a href="https://uk.trip.com/hotels/chengdu-hotel-detail-133457358/ji-hotel/" target="_blank" rel="noopener">Trip.com</a></div></li>
+<li><b>メルキュール 太古里春熙</b><span class="zh" lang="zh-CN">成都太古里春熙美居酒店</span><br>食べ歩き・夜に便利。評価9.7（2.2万件） <span class="num">約¥480〜810</span><div class="links"><a href="https://uk.trip.com/hotels/chengdu-hotel-detail-21132716/mercure-chengdu-chunxi/" target="_blank" rel="noopener">Trip.com</a></div></li>
+<li><b>亜朵酒店 太古里大慈寺</b><span class="zh" lang="zh-CN">成都太古里大慈寺亚朵酒店</span><br>东门大桥駅から約370m <span class="num">約¥490〜840</span><div class="links"><a href="https://uk.trip.com/hotels/chengdu-hotel-detail-134303908/atour-hotel/" target="_blank" rel="noopener">Trip.com</a></div></li>
+</ul><p class="src">春熙路には¥65〜190の安い民宿も多いですが、民宿は外国人を泊められないことがあります。</p></div>
+<div><h4>食べる店</h4><ul>
+<li><b>陳麻婆豆腐 旗艦店</b><span class="zh" lang="zh-CN">陈麻婆豆腐(旗舰店)</span><br>麻婆豆腐の元祖の店。麻婆豆腐¥22。杜甫草堂の近く。11:00〜21:00 <span class="num">約¥65</span><div class="links"><a href="https://www.trip.com/restaurant/china/chengdu/detail/chen-mapo-tofu-11383520/" target="_blank" rel="noopener">Trip.com</a><a class="map" href="https://uri.amap.com/search?keyword=%E9%99%88%E9%BA%BB%E5%A9%86%E8%B1%86%E8%85%90%20%E6%97%97%E8%88%B0%E5%BA%97%20%E9%9D%92%E5%8D%8E%E8%B7%AF&callnative=1" target="_blank" rel="noopener">地図</a></div></li>
+<li><b>吼堂老火鍋 太古里本店</b><span class="zh" lang="zh-CN">吼堂老火锅</span><br>四川の火鍋。評価4.9。11:00〜翌2:00。やや高め<div class="links"><a href="https://www.trip.com/restaurant/china/chengdu/detail/houtang-hot-pot-79473810/" target="_blank" rel="noopener">Trip.com</a><a class="map" href="https://uri.amap.com/search?keyword=%E5%90%BC%E5%A0%82%E8%80%81%E7%81%AB%E9%94%85%20%E5%A4%AA%E5%8F%A4%E9%87%8C&callnative=1" target="_blank" rel="noopener">地図</a></div></li>
+<li><b>翠孃孃老火鍋 春熙路店</b><span class="zh" lang="zh-CN">翠孃孃老火锅(春熙路店)</span><br>火鍋・トマトだれの豚肉。11:00〜翌1:00 <span class="num">約¥90</span><div class="links"><a href="https://www.trip.com/restaurant/china/chengdu/detail/cuiniangniang-old-hot-pot-chunxi-road-store-149617313/" target="_blank" rel="noopener">Trip.com</a><a class="map" href="https://uri.amap.com/search?keyword=%E7%BF%A0%E5%AD%83%E5%AD%83%E8%80%81%E7%81%AB%E9%94%85%20%E6%98%A5%E7%86%99%E8%B7%AF&callnative=1" target="_blank" rel="noopener">地図</a></div></li>
+</ul><p class="src">火鍋は「微辣（ちょっと辛い）」か、辛い・辛くないが半分ずつの「鸳鸯锅」が安心。</p></div>
+</div></section>
+
+<section><h4>冬の注意・最新情報</h4><ul class="warn">
+<li>12月の平均は最高11℃・最低5℃。<b>12月の日照は約38時間だけ</b>で曇りが多く、湿って底冷えする。</li>
+<li>パンダ基地は冬時間（8:00から）。午前の券を取る。</li>
+<li>天府空港に夜遅く着くと18号線の終電（23:30）に間に合わないことがある。</li>
+<li>武侯祠・鶴鳴茶社・寛窄巷子・錦里の今冬の情報は今回確かめきれていません。</li>
+</ul></section>
+<p class="src">出典：<a href="https://www.yzwb.net/news/ch/202603/t20260329_336543.html" target="_blank" rel="noopener">揚子晩報 南京〜成都の便（2026-03）</a> · <a href="https://www.trip.com/guide/destination/chengdu-travel-guide.html" target="_blank" rel="noopener">Trip.com 成都ガイド</a> · <a href="https://www.trip.com/toplist/tripbest/chengdu-best-must-visit-restaurants-100900013987/" target="_blank" rel="noopener">Trip.com 成都の店50</a></p>
+</div></details>
+  </article>
+</section>
+
+<!-- ================= 迷ったら ================= -->
+<section class="part" id="pick">
+  <h2>迷ったら</h2>
+  <p class="sub">目的から選ぶとこうなります。</p>
+  <dl class="pick">
+    <div><dt>1泊で、まず気軽に</dt><dd>蘇州 <small>近い・安い・歩いて回れる</small></dd></div>
+    <div><dt>1泊で、一番すごい景色</dt><dd>黄山 <small>冬の霧氷と雲海。早起きできるなら（12月は西海大峡谷が閉鎖）</small></dd></div>
+    <div><dt>1泊で、温泉にゆっくり浸かる</dt><dd>汤山 <small>家の隣の駅から地下鉄1本・部屋に湯船の宿</small></dd></div>
+    <div><dt>1泊で、温泉も景色も</dt><dd>天目湖 <small>竹林の露天温泉と湖</small></dd></div>
+    <div><dt>2泊3日で「絶対」を1つ</dt><dd>北京 <small>長城と故宮。高鉄で行ける</small></dd></div>
+    <div><dt>12月下旬にしかできないこと</dt><dd>ハルビン <small>氷の城。行くなら12/26以降・寒さとお金の覚悟は要る</small></dd></div>
+    <div><dt>予算を抑えて歴史を濃く</dt><dd>西安 <small>4か所で一番安い</small></dd></div>
+    <div><dt>寒いのが苦手</dt><dd>成都 <small>一番暖かい。パンダと火鍋</small></dd></div>
+  </dl>
+</section>
+
+<!-- ================= 予約のコツ ================= -->
+<section class="part" id="tips">
+  <h2>予約のコツ</h2>
+  <p class="sub">どの行き先でも共通です。</p>
+  <ul class="tips">
+    <li><b>日にち</b><span>12月31日〜1月初めは元旦の休みで、切符も宿も高く混みます。12月下旬なら <span class="num">12/22〜12/30</span> の中で組むのがおすすめ。中国ではクリスマスは休日ではないので、12/25（金）〜27（日）も普通の週末です。</span></li>
+    <li><b>高鉄の切符</b><span>12306（中国鉄道の公式アプリ）か Trip.com で、パスポートで買います。発売は<b>乗る日の15日前</b>から。12月下旬の分は12月上旬に売り出されます。駅ではパスポートを改札にかざして乗ります。</span></li>
+    <li><b>飛行機</b><span>ハルビン・成都は早く買うほど安くなります。年末が近づくと上がるので、日にちが決まったらすぐに。</span></li>
+    <li><b>宿</b><span>中国の宿には外国人を泊められない所があります。Trip.com で予約するか、携程（Ctrip）なら「<span lang="zh-CN">可接待外宾</span>」と書いてある宿を選んでください。着いたら受付でパスポートを出します。</span></li>
+    <li><b>入場の予約</b><span>前もってネット（WeChat の小程序）で予約が要る所が多く、パスポート番号を入れます。いつから取れるかは場所ごとに違います：故宮＝7日前の20:00、陝西歴史博物館＝5日前の17:00、パンダ基地＝14日前、霊隠寺＝7日前から（<b>前日まで・当日は不可</b>）、兵馬俑・拙政園・黄山も事前予約。<b>博物館の多くは月曜休み</b>です。</span></li>
+    <li><b>学生割引</b><span>大学の学生証を見せると半額になる所があります（八達嶺の長城など）。留学生も対象になるかは場所によるので、窓口で学生証とパスポートを一緒に出して聞いてみてください。</span></li>
+    <li><b>支払い</b><span>Alipay か WeChat Pay で全部払えます。VPN をつけたままだと支払いが止まることがあるので、払うときは切ってください。</span></li>
+  </ul>
+</section>
+
+<footer id="src">
+  <h2>出典と確度</h2>
+  <ul>
+    <li>高鉄の時刻と料金：携程（Ctrip）の路線ページ（<a href="https://trains.ctrip.com/trainbooking/nanjing-huangshan/">南京→黄山</a>・<a href="https://trains.ctrip.com/trainbooking/nanjing-suzhou">南京→蘇州</a>・<a href="https://m.ctrip.com/html5/trains/nanjing-yangzhou/">南京→揚州</a>・<a href="https://m.ctrip.com/html5/trains/hangzhoudong-nanjing/">杭州東→南京</a>・<a href="https://trains.ctrip.com/trainbooking/xian-nanjing/dongche/">西安→南京</a>）、<a href="https://sina.cn/detail/niknvwz1517890">新浪（北京⇔南京）</a></li>
+    <li>ハルビン氷雪大世界：<a href="https://www.news.cn/20251217/1cdbbe2d5c074ca49f4d3bab1d31e0b5/c.html">新華網 2025年12月17日</a>・<a href="https://www.dahepiao.com/lvyounews1/20251013533477.html">大河票務 2025年10月</a></li>
+    <li>黄山の冬季料金：<a href="https://m.gmw.cn/2025-12/19/content_1304270257.htm">光明網 2025年12月19日</a>（2025〜26年冬の例）</li>
+    <li>温泉：<a href="https://m.nj.bendibao.com/tour/60037_5.shtm">南京本地宝（南京周辺の私汤）</a>・<a href="https://www.sohu.com/a/1044208305_120159940">捜狐（私汤の宿）</a>・<a href="https://post.smzdm.com/p/a5r5v0wl/">什么值得买（汤山の宿の値段）</a>・<a href="https://www.yzwb.net/news/yw/202605/t20260516_353431.html">揚子晩報（地下鉄S6）</a></li>
+    <li>八達嶺の料金と学生割引：<a href="https://www.bilibili.com/read/cv50847473">bilibili の案内記事</a></li>
+    <li><b>各プランのくわしい出典</b>は、プランの下の「くわしく調べた情報」の最後に載せています（2026年11月29日に調べ直し）。</li>
+  </ul>
+  <p><b>確度</b>　11月29日に、各プランの入場料・開いている時間・予約の方法・宿・店を公式サイト、ニュース、Trip.com などで調べ直しました。確かめられなかったものは「未確認」と書き、それっぽい数字では埋めていません。宿の値段は Trip.com の「〜から」「平均」の表示で、泊まる日の値段ではありません。ハルビンの開業日・料金と、黄山の12月20日以降の冬の料金は、まだ発表されていません。予約の前に、12306・Trip.com・各観光地の公式小程序で最新の値を確かめてください。</p>
+</footer>
+
+</div>
+
+</body>
+</html>
