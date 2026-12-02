@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>쑤저우 1박 2일 · 12/4~5</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@800&family=IBM+Plex+Sans+KR:wght@400;700&display=swap">
+<style>
+/* Hallmark · page: Suzhou 1-night itinerary (Korean) · same tokens as suzhou-ja */
+:root{
+  --paper: oklch(98.4% 0.005 240); --surface: oklch(100% 0 0); --ink: oklch(24% 0.03 255);
+  --muted: oklch(50% 0.02 255); --line: oklch(90.5% 0.012 245); --rail: oklch(50% 0.13 248);
+  --rail-soft: oklch(94.5% 0.028 240); --seal: oklch(54% 0.17 28); --seal-soft: oklch(95.5% 0.025 28);
+  --focus: oklch(55% 0.16 248);
+  --shadow: 0 2px 8px oklch(24% 0.03 255 / .06), 0 1px 2px oklch(24% 0.03 255 / .04);
+  --font-d: "Nanum Myeongjo","Batang",serif;
+  --font: "IBM Plex Sans KR","Malgun Gothic",sans-serif;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark){
+  :root{ color-scheme: dark; --paper: oklch(19% 0.02 255); --surface: oklch(23% 0.022 255); --ink: oklch(93% 0.01 245);
+    --muted: oklch(71% 0.02 250); --line: oklch(33% 0.022 255); --rail: oklch(74% 0.11 240); --rail-soft: oklch(27% 0.045 248);
+    --seal: oklch(69% 0.15 28); --seal-soft: oklch(27% 0.04 28); --focus: oklch(78% 0.11 240); --shadow: 0 2px 10px oklch(0% 0 0 / .35); }
+}
+html,body{overflow-x:clip}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font);line-height:1.75;font-size:1rem;
+  word-break:keep-all;overflow-wrap:anywhere;
+  padding:max(32px, env(safe-area-inset-top,0px)) max(16px, env(safe-area-inset-right,0px)) max(56px, env(safe-area-inset-bottom,0px)) max(16px, env(safe-area-inset-left,0px))}
+main{max-width:720px;margin-inline:auto;display:grid;gap:56px}
+a{color:var(--rail)}
+a:focus-visible,input:focus-visible{outline:2px solid var(--focus);outline-offset:3px;border-radius:4px}
+.top{display:flex;justify-content:space-between;gap:16px;font-size:.875rem}
+.top a{font-weight:700;text-decoration:none}
+header{display:grid;gap:16px}
+h1{margin:0;font-family:var(--font-d);font-weight:800;font-size:clamp(2.4rem,9vw,3.4rem);line-height:1.2}
+h1 .dot{color:var(--seal)}
+.when{margin:0;font-weight:700;font-size:1.0625rem}
+.lead{margin:0;color:var(--muted);max-width:36em}
+.lead b{color:var(--ink)}
+h2{margin:0;font-family:var(--font-d);font-weight:800;font-size:clamp(1.6rem,5.5vw,2rem);line-height:1.3}
+h2 small{display:block;font-family:var(--font);font-weight:400;font-size:.95rem;color:var(--muted);margin-top:4px}
+section{display:grid;gap:24px}
+
+.book{background:var(--surface);box-shadow:var(--shadow);border-radius:14px;padding:24px clamp(16px,4vw,32px)}
+.book ol{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+.book label{display:grid;grid-template-columns:24px minmax(0,1fr);gap:12px;align-items:start;cursor:pointer}
+.book input{width:20px;height:20px;margin:4px 0 0;accent-color:var(--rail)}
+.book b{display:block}
+.book span{color:var(--muted);font-size:.9375rem}
+.book input:checked + div b{text-decoration:line-through;color:var(--muted)}
+.book .sum{margin:0;font-size:.875rem;color:var(--muted)}
+
+.tl{list-style:none;margin:0;padding:0;display:grid}
+.tl li{display:grid;grid-template-columns:5.5rem minmax(0,1fr);gap:0 16px}
+.tl .t{font-weight:700;font-variant-numeric:tabular-nums;color:var(--muted);padding-top:2px;line-height:1.4}
+.tl .t small{display:block;font-weight:400;font-size:.8125rem}
+.tl .b{border-left:2px solid var(--line);padding:0 0 28px 20px;position:relative}
+.tl .b::before{content:"";position:absolute;left:-6px;top:8px;width:10px;height:10px;border-radius:50%;background:var(--paper);border:2px solid var(--line)}
+.tl li:last-child .b{padding-bottom:0}
+.tl .b h3{margin:0;font-size:1.0625rem;line-height:1.5}
+.tl .b p{margin:4px 0 0}
+.tl .zh{color:var(--muted);font-size:.875rem}
+.tl li.key .t{color:var(--seal)}
+.tl li.key .b::before{background:var(--seal);border-color:var(--seal)}
+.map{font-size:.8125rem;white-space:nowrap;margin-left:4px}
+
+.aside{background:var(--rail-soft);border-radius:12px;padding:20px clamp(16px,4vw,24px);display:grid;gap:8px}
+.aside h3{margin:0;font-size:1rem}
+.aside p{margin:0}
+.aside.warn{background:var(--seal-soft)}
+
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.facts div{border-top:2px solid var(--rail);padding-top:12px}
+.facts dt{font-weight:700}
+.facts dd{margin:4px 0 0;color:var(--muted);font-size:.9375rem}
+.facts .big{display:block;font-family:var(--font-d);font-weight:800;font-size:1.75rem;color:var(--ink);line-height:1.3}
+
+footer{font-size:.8125rem;color:var(--muted);border-top:1px solid var(--line);padding-top:16px;display:grid;gap:8px}
+footer ul{margin:0;padding-left:1.2em}
+@media (max-width:480px){
+  .tl li{grid-template-columns:4.4rem minmax(0,1fr);gap:0 12px}
+  .tl .b{padding-left:16px}
+  .facts{grid-template-columns:minmax(0,1fr)}
+}
+</style>
+</head>
+<body>
+<main>
+  <div>
+    <p class="top"><a href="./">← 여행 플랜 처음으로</a><a href="suzhou-ja.html" hreflang="ja" lang="ja">日本語</a></p>
+    <header>
+      <h1>쑤저우 1박 2일<span class="dot">.</span></h1>
+      <p class="when">12월 4일(금) ~ 5일(토) · 난징에서 고속철 · 苏州站 16:00 도착</p>
+      <p class="lead">핵심은 두 가지입니다. <b>금요일 밤에는 등불이 켜지는 시간의 平江路(핑장루)</b>, <b>토요일에는 아침 일찍 拙政园(졸정원)과 지금이 절정인 天平山(톈핑산) 단풍</b>. 올해 톈핑산 단풍은 "최근 3년 중 가장 좋다"는 보도가 있었고, 절정은 12월 중순까지입니다.</p>
+      <p class="lead">숙소: 泊云居(拙政园平江路店). Ctrip에서는 "泊云居酒店(苏州观前街平江路店)", 因果巷 9号로 나오는 곳입니다. <a class="map" href="https://uri.amap.com/search?keyword=苏州%20泊云居酒店&callnative=1" target="_blank" rel="noopener">지도</a></p>
+    </header>
+  </div>
+
+  <section class="book" aria-labelledby="book-h">
+    <h2 id="book-h">미리 예약할 4가지<small>토요일 자리는 빨리 찹니다. 모두 합쳐 약 20분이면 됩니다.</small></h2>
+    <ol>
+      <li><label><input type="checkbox" data-k="1"><div><b>拙政园(졸정원) 12/5(토) 7:30</b><span>WeChat "苏州园林旅游"에서 여권으로 실명 예약합니다(1~7일 전까지). 입구에서 여권 실물을 보여 줍니다. 70위안</span></div></label></li>
+      <li><label><input type="checkbox" data-k="2"><div><b>苏州博物馆(쑤저우 박물관) 12/5(토) 9:00~ 회차</b><span>WeChat 미니프로그램 "苏州博物馆全预约"에서 예약합니다. 신분증 종류는 "护照(여권)"를 고릅니다. 별관인 "西馆"과 헷갈리지 마세요. 무료</span></div></label></li>
+      <li><label><input type="checkbox" data-k="3"><div><b>돌아오는 고속철 12/5(토) 苏州→南京 17~18시대</b><span>12306이나 Trip.com에서 삽니다. 토요일 저녁은 붐빕니다. 톈핑산에서 苏州站까지 40분 정도 걸립니다.</span></div></label></li>
+      <li><label><input type="checkbox" data-k="4"><div><b>평탄 찻집 자리 (또는 밤의 拙政问雅)</b><span>琵琶语评弹茶馆의 저녁 공연은 인기 회차가 찹니다. 전날까지 예약하세요.</span></div></label></li>
+    </ol>
+    <p class="sum">체크 표시는 이 기기에만 저장됩니다.</p>
+  </section>
+
+  <section aria-labelledby="d1">
+    <h2 id="d1">금요일 12/4<small>도착한 날 밤. 운하와 불빛의 핑장루</small></h2>
+    <ol class="tl">
+      <li><span class="t">16:00</span><div class="b"><h3>苏州站 도착</h3><p>지하철 4호선으로 "察院场"까지 가서 1호선으로 갈아타고 한 정거장인 "临顿路"에서 내립니다. 거기서 걸어서 몇 분입니다. 약 30분, 2~4위안. 금요일 저녁에는 역 택시 승강장이 붐비므로 지하철이 확실합니다.</p></div></li>
+      <li><span class="t">16:45</span><div class="b"><h3>숙소 체크인, 짐 맡기기</h3></div></li>
+      <li class="key"><span class="t">17:00<small>~18:00</small></span><div class="b"><h3>핑장루를 남쪽으로 걷기 <span class="zh">平江路</span><a class="map" href="https://uri.amap.com/search?keyword=苏州%20平江路&callnative=1" target="_blank" rel="noopener">지도</a></h3><p>해는 17시 조금 전에 집니다. 운하에 등불이 비치는, 가장 아름다운 시간대입니다.</p></div></li>
+      <li><span class="t">18:00</span><div class="b"><h3>저녁은 쑤저우 요리 <span class="zh">松鹤楼 平江路店</span><a class="map" href="https://uri.amap.com/search?keyword=松鹤楼%20平江路&callnative=1" target="_blank" rel="noopener">지도</a></h3><p>대표 메뉴는 생선을 튀겨 새콤달콤한 소스를 끼얹은 "松鼠桂鱼"(140~170위안). 겨울에만 먹는 "藏书羊肉"(양고기 수프)도 이 계절 쑤저우다운 한 그릇입니다.</p></div></li>
+      <li class="key"><span class="t">19:00<small>~21:00</small></span><div class="b"><h3>찻집에서 쑤저우 전통 이야기 공연 "평탄" 듣기 <span class="zh">琵琶语评弹茶馆</span><a class="map" href="https://uri.amap.com/search?keyword=琵琶语评弹茶馆&callnative=1" target="_blank" rel="noopener">지도</a></h3><p>저녁 공연은 19:00~21:00, 차 포함 58위안 안팎입니다. 쑤저우 사투리로 공연하므로 말보다는 분위기를 즐기는 것입니다.</p></div></li>
+      <li><span class="t">21:00~</span><div class="b"><h3>밤의 핑장루를 거닐다가 숙소로</h3></div></li>
+    </ol>
+    <div class="aside">
+      <h3>더 특별한 밤을 원한다면: 拙政问雅 (+218~228위안)</h3>
+      <p>밤의 졸정원을 소수 인원으로 걸으며, 바로 앞에서 곤곡(중국 전통 가극)을 보는 프로그램입니다. 18:30부터 시간 지정 입장이고 약 1시간 걸립니다. 이걸 고르면 저녁을 17:30으로 당기고 평탄은 빼세요. 토요일 아침에는 졸정원 대신 <b>狮子林(사자림)</b>(바위 미로 같은 정원)에 가면 같은 정원에 두 번 들어가지 않아도 됩니다. <a class="map" href="https://uri.amap.com/search?keyword=苏州%20拙政园&callnative=1" target="_blank" rel="noopener">지도</a></p>
+    </div>
+    <div class="aside warn">
+      <p>자주 추천되는 "网师园 야간 정원(夜花园)"은 <b>11월 15일로 올해 운영이 끝났습니다</b>.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="d2">
+    <h2 id="d2">토요일 12/5<small>아침의 명원에서 단풍의 산으로</small></h2>
+    <ol class="tl">
+      <li><span class="t">6:45</span><div class="b"><h3>아침은 성젠 <span class="zh">哑巴生煎 临顿路</span><a class="map" href="https://uri.amap.com/search?keyword=哑巴生煎%20临顿路&callnative=1" target="_blank" rel="noopener">지도</a></h3><p>바닥을 구운 작은 고기만두(生煎)와 훈툰으로 약 20위안입니다. 아침 6시부터 엽니다.</p></div></li>
+      <li class="key"><span class="t">7:30<small>~9:30</small></span><div class="b"><h3>졸정원 <span class="zh">拙政园</span><a class="map" href="https://uri.amap.com/search?keyword=苏州%20拙政园&callnative=1" target="_blank" rel="noopener">지도</a></h3><p>문을 연 직후인 이 시간이 가장 한산합니다. 16:30에 입장이 마감되므로 아침에 갑니다. 70위안</p></div></li>
+      <li><span class="t">9:30<small>~11:00</small></span><div class="b"><h3>쑤저우 박물관 <span class="zh">苏州博物馆 本馆</span><a class="map" href="https://uri.amap.com/search?keyword=苏州博物馆%20本馆&callnative=1" target="_blank" rel="noopener">지도</a></h3><p>졸정원 바로 옆입니다. 루브르 박물관의 유리 피라미드를 설계한 건축가의 작품입니다. 무료, 예약 필수</p></div></li>
+      <li><span class="t">11:00<small>~12:00</small></span><div class="b"><h3>숙소에서 짐 찾고 점심</h3><p>临顿路나 핑장루에서 "苏式汤面"(맑은 국물의 가는 국수, 20~40위안)을 먹습니다.</p></div></li>
+      <li><span class="t">12:00<small>~13:00</small></span><div class="b"><h3>톈핑산으로 이동</h3><p>지하철 1호선으로 "临顿路"에서 "木渎"까지 환승 없이 갑니다. 5번 출구에서 4번 버스(4路)를 타고 "天平山"에서 내립니다. <a class="map" href="https://uri.amap.com/search?keyword=苏州%20木渎站&callnative=1" target="_blank" rel="noopener">지도</a></p></div></li>
+      <li class="key"><span class="t">13:00<small>~15:30</small></span><div class="b"><h3>톈핑산 단풍 <span class="zh">天平山</span><a class="map" href="https://uri.amap.com/search?keyword=苏州%20天平山风景名胜区&callnative=1" target="_blank" rel="noopener">지도</a></h3><p>望枫台·古枫林·연못에 비친 단풍이 볼거리입니다. 30위안. 주말에는 10~15시가 붐비므로, 사진은 사람이 적은 안쪽에서 찍는 것을 추천합니다.</p></div></li>
+      <li><span class="t">15:45</span><div class="b"><h3>DiDi로 苏州站까지</h3><p>차량 호출 앱으로 40분 안팎, 60위안 정도 예상됩니다.</p></div></li>
+      <li><span class="t">17:00<small>~18시대</small></span><div class="b"><h3>고속철로 난징으로</h3></div></li>
+    </ol>
+    <div class="aside">
+      <h3>단풍보다 거리 산책을 원한다면</h3>
+      <p>톈핑산 대신 <b>留园(유원)</b>(45위안)에서 <b>山塘街(산탕제)</b>로 갑니다. 돌아가는 열차가 18시 이후라면 산탕제에서 어두워질 때까지 머물 수 있습니다. <a class="map" href="https://uri.amap.com/search?keyword=苏州%20留园&callnative=1" target="_blank" rel="noopener">留园</a><a class="map" href="https://uri.amap.com/search?keyword=苏州%20山塘街&callnative=1" target="_blank" rel="noopener">山塘街</a></p>
+    </div>
+  </section>
+
+  <section aria-labelledby="mo">
+    <h2 id="mo">비용과 옷차림</h2>
+    <dl class="facts">
+      <div><dt>이틀 동안 드는 돈 (1인)</dt><dd><span class="big">약 470위안</span>입장료 100위안·평탄 58위안·식사 250위안 안팎·시내 교통 60위안 안팎. 숙소와 가는 기차표는 포함하지 않았습니다. 拙政问雅를 더하면 약 700위안입니다.</dd></div>
+      <div><dt>옷차림</dt><dd><span class="big">5~12℃</span>예년 이맘때 기준입니다. 밤의 핑장루와 아침 정원은 춥습니다. 장갑이 있으면 좋습니다.</dd></div>
+    </dl>
+  </section>
+
+  <footer>
+    <p>금액은 모두 중국 위안입니다. 2026년 12월 2일에 조사한 정보입니다. 시간과 요금은 바뀔 수 있으니 예약할 때 확인하세요.</p>
+    <ul>
+      <li><a href="https://www.thepaper.cn/newsDetail_forward_34554381" target="_blank" rel="noopener">톈핑산 단풍은 12월 중순까지 절정 (澎湃新闻)</a></li>
+      <li><a href="https://suzhou.bendibao.com/tour/20261112/139929.shtm" target="_blank" rel="noopener">톈핑산 가는 법·요금 (苏州本地宝)</a></li>
+      <li><a href="https://you.ctrip.com/sight/suzhou11/134063442.html" target="_blank" rel="noopener">拙政问雅 (携程)</a></li>
+      <li><a href="https://sight.qunar.com/720230425" target="_blank" rel="noopener">网师园 야간 정원은 3/20~11/15 (去哪儿)</a></li>
+      <li><a href="https://hk.trip.com/moments/theme/poi-pipayu-pingtan-art-museum-119379991-comprehensive-guides-993136/" target="_blank" rel="noopener">琵琶语评弹茶馆 (Trip.com)</a></li>
+      <li><a href="https://hotels.ctrip.com/hotels/60664635.html" target="_blank" rel="noopener">泊云居酒店 (携程)</a></li>
+    </ul>
+  </footer>
+</main>
+<script>
+(function(){
+  var KEY = "suzhou-book-";
+  document.querySelectorAll('.book input[type=checkbox]').forEach(function(cb){
+    try { cb.checked = localStorage.getItem(KEY + cb.dataset.k) === "1"; } catch(e) {}
+    cb.addEventListener('change', function(){
+      try { localStorage.setItem(KEY + cb.dataset.k, cb.checked ? "1" : "0"); } catch(e) {}
+    });
+  });
+})();
+</script>
+</body>
+</html>

@@ -39,6 +39,9 @@ p.lead{margin:0;color:var(--muted)}
 .langs b{font-size:1.5rem;color:var(--rail)}
 .langs span{font-size:.875rem;color:var(--muted)}
 .langs a[lang="ko"]{font-family:var(--font-ko);word-break:keep-all}
+.trip{display:grid;gap:16px;border-top:1px solid var(--line);padding-top:32px}
+.trip h2{margin:0;font-family:var(--font-ja-d);font-weight:800;font-size:clamp(1.5rem,5vw,1.9rem);line-height:1.35}
+.trip h2 span{display:block;font-family:var(--font-ko-d);font-size:.7em;color:var(--muted);margin-top:4px}
 footer{font-size:.75rem;color:var(--muted);border-top:1px solid var(--line);padding-top:16px}
 @media (max-width:480px){ .langs{grid-template-columns:minmax(0,1fr)} }
 </style>
@@ -51,7 +54,15 @@ footer{font-size:.75rem;color:var(--muted);border-top:1px solid var(--line);padd
     <a href="ja.html" lang="ja" hreflang="ja"><b>日本語</b><span>日本語で読む</span></a>
     <a href="ko.html" lang="ko" hreflang="ko"><b>한국어</b><span>한국어로 보기</span></a>
   </nav>
-  <footer>2026年11月29日時点の情報 · 2026년 11월 29일 기준</footer>
+  <section class="trip" aria-labelledby="trip-h">
+    <h2 id="trip-h">決まった旅：苏州 1泊2日<span lang="ko">확정된 여행: 쑤저우 1박 2일</span></h2>
+    <p class="lead">12月4日（金）〜5日（土）の時間割。<span lang="ko">12월 4일(금)~5일(토) 일정표.</span></p>
+    <nav class="langs" aria-label="苏州の予定 / 쑤저우 일정">
+      <a href="suzhou-ja.html" lang="ja" hreflang="ja"><b>日本語</b><span>苏州の予定を見る</span></a>
+      <a href="suzhou-ko.html" lang="ko" hreflang="ko"><b>한국어</b><span>쑤저우 일정 보기</span></a>
+    </nav>
+  </section>
+  <footer>2026年11月29日時点の情報（苏州の予定は12月2日）· 2026년 11월 29일 기준 (쑤저우 일정은 12월 2일)</footer>
 </main>
 </body>
 </html>
